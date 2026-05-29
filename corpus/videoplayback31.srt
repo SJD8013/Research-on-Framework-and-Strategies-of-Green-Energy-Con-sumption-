@@ -1,0 +1,1580 @@
+1
+00:00:00,000 --> 00:00:05,200
+LNG and gas have a critical role to play in the energy transition not only in meeting
+
+2
+00:00:05,200 --> 00:00:10,480
+you know that increased energy demand but also in helping to decarbonize and over time
+
+3
+00:00:10,480 --> 00:00:15,520
+defossilize. We start with actually taking the gas from the ground, liquefying it,
+
+4
+00:00:15,520 --> 00:00:20,320
+shipping it, regasifying it and then selling it. Tariffs, trading routes, you know shipping
+
+5
+00:00:20,320 --> 00:00:24,560
+routes that can't be used. It's a big thing that's on you know our customers minds having
+
+6
+00:00:24,560 --> 00:00:28,480
+that global diversified portfolio. So LNG is pretty cool right?
+
+7
+00:00:35,440 --> 00:00:40,480
+Hello and welcome back to the energy podcast from Shell, the home of conversation
+
+8
+00:00:40,480 --> 00:00:44,320
+about the energy that powers our world. I'm Bryony McKenzie.
+
+9
+00:00:44,320 --> 00:00:45,520
+And I'm Eddie Ville.
+
+10
+00:00:45,520 --> 00:00:48,240
+And this is our second episode together.
+
+11
+00:00:48,240 --> 00:00:49,520
+Yeah season pros at this point.
+
+12
+00:00:49,520 --> 00:00:54,160
+Season pros at this point. I mean how did you find the first episode or have you found it?
+
+13
+00:00:54,160 --> 00:00:57,760
+What about your colleagues in trading? What do they think of you doing the podcast?
+
+14
+00:00:57,760 --> 00:01:02,080
+You know it's very different from my day job. I think it's been fun to see the reaction.
+
+15
+00:01:02,080 --> 00:01:05,920
+I got an email that somebody had captioned the video and they sent it back and said
+
+16
+00:01:05,920 --> 00:01:07,920
+I guess it's misrevealed now. So then that was...
+
+17
+00:01:07,920 --> 00:01:08,640
+Absolutely.
+
+18
+00:01:08,640 --> 00:01:10,800
+Yeah getting my own office now I think.
+
+19
+00:01:10,800 --> 00:01:11,680
+Wardrobe, wardrobe?
+
+20
+00:01:12,640 --> 00:01:17,120
+That would be great. A dream. But I think what was also really cool is within an hour
+
+21
+00:01:17,120 --> 00:01:21,360
+or two of the video going out or our first episode some of our interns from last summer,
+
+22
+00:01:21,440 --> 00:01:24,560
+Caitlin and Stephanie sent me an email and they were like hey it's really cool to talk
+
+23
+00:01:24,560 --> 00:01:27,760
+about the energy transition and see Texas being involved. So that was awesome.
+
+24
+00:01:27,760 --> 00:01:30,720
+And that was right because our last guest, Peter Wood,
+
+25
+00:01:31,840 --> 00:01:36,800
+we had a great conversation about the energy transition and where things stand and how
+
+26
+00:01:36,800 --> 00:01:41,920
+that's going to change as global demand goes up as well. But today we're kind of
+
+27
+00:01:41,920 --> 00:01:44,800
+going narrow and deep into something different.
+
+28
+00:01:44,800 --> 00:01:49,520
+That's right. Liquified natural gas or LNG as we sometimes refer to it as
+
+29
+00:01:49,520 --> 00:01:54,560
+is playing a really crucial role in that energy transition. It provides energy security
+
+30
+00:01:54,560 --> 00:01:58,880
+but it's also something that can help displace coal in industry and also in power generation.
+
+31
+00:01:58,880 --> 00:02:04,080
+LNG also provides flexibility as renewable generation grows as well.
+
+32
+00:02:04,720 --> 00:02:09,360
+Yeah it's certainly got a lot of upsides but it's not without its critics,
+
+33
+00:02:09,360 --> 00:02:14,640
+especially as it relates to emissions from producing, moving and using LNG.
+
+34
+00:02:14,640 --> 00:02:18,320
+And I think today we're going to get into all of this right. We're going to get into the
+
+35
+00:02:18,320 --> 00:02:23,360
+outlook for LNG and of course the challenges that come with its use as well.
+
+36
+00:02:23,360 --> 00:02:27,680
+But before we do that, a quick note to say when we say Shell or WE,
+
+37
+00:02:27,680 --> 00:02:32,720
+we're talking about Shell PLC and its subsidiaries in general. The companies
+
+38
+00:02:32,720 --> 00:02:39,040
+in which Shell PLC directly and indirectly owns investments are separate legal entities.
+
+39
+00:02:39,040 --> 00:02:43,280
+So let's get to it. So today we've brought in a heavyweight voice
+
+40
+00:02:43,280 --> 00:02:45,120
+to help talk us through LNG.
+
+41
+00:02:45,120 --> 00:02:46,400
+As only we can, right?
+
+42
+00:02:46,400 --> 00:02:52,080
+As only we can. He's the head of a world-leading integrated gas business.
+
+43
+00:02:52,080 --> 00:02:55,360
+He's also going to talk us through what LNG actually is.
+
+44
+00:02:55,360 --> 00:02:58,960
+It's Shell's president of integrated gas, Cedric Cremers.
+
+45
+00:03:01,280 --> 00:03:05,280
+Welcome to the podcast Cedric Cremers. Great to have you here Cedric.
+
+46
+00:03:06,640 --> 00:03:11,040
+Let's start with a bit about you. How do you get to where you are today at Shell?
+
+47
+00:03:11,040 --> 00:03:16,160
+Thanks, Brian. It's great to be here today. How did I get to where I am here at Shell?
+
+48
+00:03:16,880 --> 00:03:21,520
+Long story, but I'll try to keep it short. I actually, by degree,
+
+49
+00:03:22,160 --> 00:03:25,760
+I studied economics and business. I'm from the Netherlands.
+
+50
+00:03:25,760 --> 00:03:30,640
+I actually spent a short time in London looking at whether or not I enjoyed things
+
+51
+00:03:30,640 --> 00:03:34,800
+like investment banking, which I figured out I didn't. And I wanted to work for a company
+
+52
+00:03:34,800 --> 00:03:38,400
+that really built things that made an impact, that served customers.
+
+53
+00:03:38,400 --> 00:03:40,880
+Ended up going back to the Netherlands and ended up joining Shell.
+
+54
+00:03:41,200 --> 00:03:42,400
+I'm still here today.
+
+55
+00:03:42,400 --> 00:03:46,880
+And president of integrated gas is actually a new role, isn't it? So how are you finding that?
+
+56
+00:03:47,840 --> 00:03:50,560
+It's still early days, just about two months in.
+
+57
+00:03:51,600 --> 00:03:56,880
+I think you have that early phase of drinking from the fire hose and I actually have a
+
+58
+00:03:56,880 --> 00:04:01,680
+feeling like I'm drinking a little bit of the water right now. But it's great. It's a
+
+59
+00:04:01,680 --> 00:04:07,440
+real privilege to be in this kind of role, to represent that massive amount of people that
+
+60
+00:04:07,520 --> 00:04:11,840
+have passion for gas and that are running our business around the world in integrated gas.
+
+61
+00:04:11,840 --> 00:04:17,120
+Absolutely. And it's obviously hugely important. And we're going to get into the kind of
+
+62
+00:04:17,120 --> 00:04:22,720
+to the details of why that's the case, but specifically around LNG. But let's talk about
+
+63
+00:04:22,720 --> 00:04:27,920
+natural gas briefly. So for listeners who might not know or might not follow it,
+
+64
+00:04:27,920 --> 00:04:32,160
+give us a sense of the role that natural gas firstly is playing in the energy system.
+
+65
+00:04:32,160 --> 00:04:38,800
+Yeah, I think natural gas plays a huge part in helping us decarbonize and reduce emissions
+
+66
+00:04:38,800 --> 00:04:44,640
+in our energy system, both in terms of the role that it plays in terms of helping our
+
+67
+00:04:44,640 --> 00:04:50,000
+customers shift away from higher emitting alternatives, whether that's coal, or even
+
+68
+00:04:50,000 --> 00:04:56,960
+biomass or liquid fuels that they use in certain areas. But also how it helps support
+
+69
+00:04:56,960 --> 00:05:01,840
+renewables, actually, maybe things that we can explore more during the podcast today.
+
+70
+00:05:01,840 --> 00:05:08,560
+If we look at gas, we actually see in the next 15 years that we expect it to be the second fastest
+
+71
+00:05:08,560 --> 00:05:15,120
+growing energy source. And that's second after what we would call non-hydro renewables. So all
+
+72
+00:05:15,120 --> 00:05:21,040
+the renewables other than hydro energy. So that's wind, that's solar, etc. So those are
+
+73
+00:05:21,040 --> 00:05:24,720
+absolutely number one in terms of expected growth, but we actually expect gas to be
+
+74
+00:05:24,720 --> 00:05:28,400
+second after that. Just tell us as well, just for people, again, who might not know,
+
+75
+00:05:28,640 --> 00:05:33,440
+what do we use natural gas for? We use it for lots of things. Traditionally, we use it in heavy
+
+76
+00:05:33,440 --> 00:05:39,520
+industry, for example, it's used to produce electricity to generate power. But it's also
+
+77
+00:05:39,520 --> 00:05:44,720
+used in a lot of places for, for example, residential heating, or commercial heating of
+
+78
+00:05:44,720 --> 00:05:49,120
+buildings, etc. So a lot of different uses that it has. Yeah, Cedric, it's really interesting
+
+79
+00:05:49,120 --> 00:05:53,920
+to hear that commentary on the broader gas picture, focusing a little bit now on LNG or
+
+80
+00:05:53,920 --> 00:05:59,040
+liquefied natural gas. Well, what that is tangibly, right, is we chill the natural gas
+
+81
+00:05:59,040 --> 00:06:02,400
+that you've been talking about to a really cold temperature to induce a phase change to get a
+
+82
+00:06:02,400 --> 00:06:07,600
+liquid, which is easier to store, it's easier to transport. And it gives us the ability to
+
+83
+00:06:07,600 --> 00:06:11,280
+bring it to different parts of the world that may not be connected to a pipeline or
+
+84
+00:06:11,280 --> 00:06:18,160
+a natural gas source. But it's still a relatively it being LNG is a relatively small
+
+85
+00:06:18,160 --> 00:06:22,800
+percentage of that broader natural gas picture that you've been painting in the energy system.
+
+86
+00:06:22,800 --> 00:06:28,720
+So can you maybe speak to why LNG is important? Yeah, yeah. So LNG just to be corny for a minute
+
+87
+00:06:28,720 --> 00:06:34,000
+and a year, it's pretty cool, right? Yeah, exactly. So so cool. And and you know, it is
+
+88
+00:06:34,000 --> 00:06:39,520
+it is something that just to people know, it's cooled down to minus 160 degrees. And that's
+
+89
+00:06:39,520 --> 00:06:44,320
+in order to, as you say, Celsius actually doesn't matter too much when you get that cold,
+
+90
+00:06:44,320 --> 00:06:49,440
+whether it's Celsius or Fahrenheit, but that Celsius indeed, so that we can ship it around
+
+91
+00:06:49,440 --> 00:06:53,520
+the world, because it is in a gaseous form normally, and we make it liquid by by doing
+
+92
+00:06:53,520 --> 00:06:58,160
+that. So that's liquefied natural gas. If you look at gas back to it, it's you know,
+
+93
+00:06:58,160 --> 00:07:02,880
+and you look at a large country, it would typically source its gas from three places,
+
+94
+00:07:02,880 --> 00:07:08,400
+it either produces itself in the country. So that's what we would call domestic production,
+
+95
+00:07:08,400 --> 00:07:13,360
+or imports it through pipelines from one country to another. Of course, that's something
+
+96
+00:07:13,360 --> 00:07:17,600
+that we've seen in the past happen a lot across the European continent, for example.
+
+97
+00:07:17,600 --> 00:07:21,680
+And the third one is is that it would import LNG. So it comes in by vessel,
+
+98
+00:07:21,680 --> 00:07:26,720
+and then through what we call a regas terminal, it's regasified and turned into gas again,
+
+99
+00:07:26,720 --> 00:07:31,120
+before customers use it. Are there any specific regions that do that more than others?
+
+100
+00:07:31,120 --> 00:07:36,640
+Yeah, so I think if you look at it in terms of the key growth and the demand traditionally,
+
+101
+00:07:36,640 --> 00:07:41,920
+maybe let's start there in the past, has been countries such as Japan, Korea, Taiwan,
+
+102
+00:07:41,920 --> 00:07:46,400
+those were the traditional consumers of LNG, because they didn't have any of their own
+
+103
+00:07:46,400 --> 00:07:54,640
+natural gas. Nowadays, Europe is also a big importer of LNG, and across the Asian continent,
+
+104
+00:07:54,640 --> 00:08:01,040
+actually. China is a big importer, India is growing, Southeast Asian countries, etc.
+
+105
+00:08:01,760 --> 00:08:06,080
+Now, as you said, LNG is actually not the largest out of those three,
+
+106
+00:08:06,720 --> 00:08:11,440
+but it is the fastest growing. So out of that gas growth that we see, we actually expect
+
+107
+00:08:11,440 --> 00:08:18,160
+about two thirds to be from LNG. There's a very simple reason why, where the most of the gas is
+
+108
+00:08:18,160 --> 00:08:22,160
+in the world, in terms of where it comes out of the ground and where it's stored underneath
+
+109
+00:08:22,160 --> 00:08:26,880
+the ground, is not actually where it's consumed. And so the big areas where there is gas are
+
+110
+00:08:26,880 --> 00:08:32,000
+places like the Middle East and North America, and the demand is in places like Asia. So it's
+
+111
+00:08:32,000 --> 00:08:36,240
+around, you know, and that would be a pretty long pipeline to send one from North America
+
+112
+00:08:36,240 --> 00:08:41,040
+all the way over to Asia. So it's much more efficient and ultimately economic for our customers
+
+113
+00:08:41,760 --> 00:08:44,560
+to liquefy it and then ship it across those long distances.
+
+114
+00:08:44,560 --> 00:08:50,400
+And give us an idea of that LNG and the difference that it makes to people's everyday lives.
+
+115
+00:08:50,400 --> 00:08:56,640
+Yeah, so I think, first of all, in many places, actually having access to reliable energy
+
+116
+00:08:56,640 --> 00:09:02,160
+is where it starts. Fueling lives, fueling economies, being able to have lights in the
+
+117
+00:09:02,160 --> 00:09:07,680
+evening, being able to heat their homes, these kinds of things, etc. But also, very
+
+118
+00:09:07,760 --> 00:09:12,320
+importantly, because when we globally think about this, Briony, it's emissions, you know,
+
+119
+00:09:12,320 --> 00:09:16,960
+it's climate change that we often, and carbon that we think about. But in many of the places
+
+120
+00:09:16,960 --> 00:09:22,880
+where our customers consume LNG, actually local air quality is also a huge impact in terms of
+
+121
+00:09:22,880 --> 00:09:28,720
+making sure that people actually have healthy air to breathe and that they can go out without,
+
+122
+00:09:28,720 --> 00:09:33,920
+you know, large haze in the cities, etc. We've seen a number of Asian countries that LNG and
+
+123
+00:09:33,920 --> 00:09:39,440
+gas have really played a role in shifting away, for example, from coal, not just for generating
+
+124
+00:09:39,440 --> 00:09:44,080
+power, but also for large industry close to these cities. And it's therefore ultimately
+
+125
+00:09:44,080 --> 00:09:47,360
+improving and contributing to improving people's lives around the world.
+
+126
+00:09:47,360 --> 00:09:52,560
+So let's talk about market outlook and confidence in LNG. And in our own outlook,
+
+127
+00:09:52,560 --> 00:09:59,600
+we've projected 60% global growth in demand by 2040. Shell shareholders have asked Shell
+
+128
+00:09:59,600 --> 00:10:03,520
+to provide more insight into our assumptions and that future demand.
+
+129
+00:10:03,520 --> 00:10:05,680
+What makes you so confident in Shell's outlook?
+
+130
+00:10:06,240 --> 00:10:10,720
+So actually, indeed, I think it's really great that our shareholders are taking that deep
+
+131
+00:10:10,720 --> 00:10:16,560
+interest in LNG. And they see the plans that we have to grow in LNG. And I think rightfully,
+
+132
+00:10:16,560 --> 00:10:20,560
+as a shareholder, they say, hey, help us understand why that would be the right thing
+
+133
+00:10:20,560 --> 00:10:25,040
+to do. So I welcome that querying and that debate. And I think it's healthy.
+
+134
+00:10:25,920 --> 00:10:30,720
+I think, ultimately, if we look at the drivers of these economies and the growth,
+
+135
+00:10:30,720 --> 00:10:36,240
+it starts with population growth in still large parts of Asia. And then from there,
+
+136
+00:10:36,240 --> 00:10:42,400
+it goes into people moving up the income curve. And there, the amount of energy
+
+137
+00:10:42,400 --> 00:10:46,240
+that somebody consumes as you go along that curve grows actually quite rapidly.
+
+138
+00:10:46,960 --> 00:10:52,960
+So that's fundamentally what's underneath the energy demand growth in Asia and in
+
+139
+00:10:52,960 --> 00:10:57,600
+many places still there. Now, first and foremost, again, back to where we started,
+
+140
+00:10:57,600 --> 00:11:02,480
+wherever we can is trying to meet that with renewables. And in areas where energy is
+
+141
+00:11:02,480 --> 00:11:08,720
+consumed as electricity, whether that's the lights that we have on, or whether that's for
+
+142
+00:11:08,720 --> 00:11:14,080
+more and more cars, what we would call light mobility using electric vehicles would be the
+
+143
+00:11:14,080 --> 00:11:18,320
+right way to go. I think it's not always well understood when we think about energy.
+
+144
+00:11:18,320 --> 00:11:24,080
+We very often, as just a normal human being, we would think about electricity. But did you
+
+145
+00:11:24,080 --> 00:11:28,880
+know that only 20% of worldwide energy is actually consumed as electricity today,
+
+146
+00:11:29,520 --> 00:11:36,080
+if we look at it worldwide? And that percentage only grows by a few percent every decade,
+
+147
+00:11:36,080 --> 00:11:41,840
+if we look back. Now, that has to grow massively if we want to achieve our
+
+148
+00:11:41,840 --> 00:11:46,000
+ambitions of energy transition and electrification. But there are so many parts
+
+149
+00:11:46,000 --> 00:11:51,520
+of the economy that will just not be able to do that. Large industrial processes, they need
+
+150
+00:11:51,520 --> 00:11:57,520
+high energy densities, which they simply can't get from electricity, or heavy transport,
+
+151
+00:11:57,520 --> 00:12:01,680
+large ships, for example, you know, they just can't do that with electricity and they need
+
+152
+00:12:01,680 --> 00:12:06,320
+the cleanest possible source of energy. But they also need it as a molecule. And we see
+
+153
+00:12:06,320 --> 00:12:10,000
+that our customers are more and more turning to gas to help them do that.
+
+154
+00:12:10,000 --> 00:12:16,000
+So if we look at the flip side of that coin, so talking about demand, if we look at global
+
+155
+00:12:16,000 --> 00:12:22,480
+supply, so currently it's dominated by a handful of countries, I think US, Qatar, Australia,
+
+156
+00:12:23,120 --> 00:12:29,280
+perhaps some others, is that diverse enough in terms of supply to provide the world with
+
+157
+00:12:29,280 --> 00:12:36,160
+that security of supply that you've been talking about? Yeah. So this is a hugely
+
+158
+00:12:36,160 --> 00:12:40,240
+important question. And it is a challenge that we hear back from our customers often,
+
+159
+00:12:40,960 --> 00:12:47,040
+is when they are looking to buy LNG from us, they want to be sure that they're getting it
+
+160
+00:12:47,040 --> 00:12:52,560
+when they need it, and when we've promised it to them. Because ultimately, they ensure that
+
+161
+00:12:52,560 --> 00:12:58,480
+their factories can run, that their homes can stay warm in the winter, and that the lights
+
+162
+00:12:58,480 --> 00:13:03,600
+stay on for all of their customers. So they rely on that LNG being there when they need it.
+
+163
+00:13:04,080 --> 00:13:08,000
+One of the big things they do look at us for to say is, is how can you make sure
+
+164
+00:13:08,000 --> 00:13:12,960
+that you have a global portfolio, a company like Shell, to be able to provide that reliably?
+
+165
+00:13:13,920 --> 00:13:18,160
+And as you say, Bryony, with let's just think about the geopolitical tensions we have in the
+
+166
+00:13:18,160 --> 00:13:25,440
+world, tariffs, other things, trading routes, shipping routes that can't be used. So it's a
+
+167
+00:13:25,440 --> 00:13:30,960
+big thing that's on our customers' minds around having that global diversified portfolio.
+
+168
+00:13:31,840 --> 00:13:37,760
+We work hard to keep that as diverse as possible. We have plans, as you say,
+
+169
+00:13:37,760 --> 00:13:44,320
+in where we source our LNG in the Middle East, in Asia, in Australia, in Africa,
+
+170
+00:13:44,880 --> 00:13:51,200
+even in places like Trinidad and Tobago and Peru. But it is also about balancing that against
+
+171
+00:13:51,200 --> 00:13:55,280
+one of the other needs of our customers, which is that it's affordable. And so the
+
+172
+00:13:55,280 --> 00:13:59,760
+balance between those two is what we try to strike in our portfolio. And one of the
+
+173
+00:13:59,760 --> 00:14:06,000
+realities is that often places like North America and the Middle East are the most
+
+174
+00:14:06,000 --> 00:14:10,480
+competitive sources in terms of producing LNG and bringing it to the customer.
+
+175
+00:14:11,280 --> 00:14:18,800
+Cedric, I really appreciate the picture that you painted on the compelling future that LNG has.
+
+176
+00:14:18,800 --> 00:14:23,200
+And you mentioned a little bit there around some of the geopolitical implications of what's
+
+177
+00:14:23,200 --> 00:14:27,840
+going on in the world. I think that we would be remiss if we didn't talk about one of those
+
+178
+00:14:27,840 --> 00:14:31,840
+factors that's going on right now, and that's Russia's large-scale invasion of Ukraine
+
+179
+00:14:31,840 --> 00:14:35,200
+and the disruption that it's had to the global LNG supply chain.
+
+180
+00:14:35,200 --> 00:14:39,600
+So I guess my question there to you is, how has that conflict itself
+
+181
+00:14:39,600 --> 00:14:41,600
+influenced that global LNG picture?
+
+182
+00:14:43,120 --> 00:14:46,800
+So I think it's a great question, Eddie, just linking back to what I just mentioned,
+
+183
+00:14:46,800 --> 00:14:51,440
+right? How customers don't want to be dependent on just one supply source,
+
+184
+00:14:51,440 --> 00:14:54,880
+right? Even when it comes to LNG. And I think one of the things that
+
+185
+00:14:55,360 --> 00:14:59,760
+the crisis, the war and then the crisis, the energy crisis that followed showed us
+
+186
+00:14:59,760 --> 00:15:05,680
+that Europe was actually too dependent on one source of gas, namely Russia as a continent.
+
+187
+00:15:06,400 --> 00:15:11,040
+And that drove prices up massively in that time period of 22 and 23.
+
+188
+00:15:11,600 --> 00:15:16,800
+Now, a lot of that has been backfilled by LNG right now, coming from places like the US,
+
+189
+00:15:16,800 --> 00:15:23,120
+but also other things. And Europe is kind of reinventing its gas portfolio right now to make
+
+190
+00:15:23,120 --> 00:15:28,960
+sure that it is reliable. I was actually this morning with one of our large gas customers
+
+191
+00:15:30,480 --> 00:15:35,520
+in Germany, and their CEO was talking about making sure that they had
+
+192
+00:15:35,520 --> 00:15:39,840
+product coming from the north, the south and the west, and less so from the east.
+
+193
+00:15:39,840 --> 00:15:42,800
+But really, they're looking at multiple sources. And a lot of it,
+
+194
+00:15:42,800 --> 00:15:47,680
+it's not just LNG, by the way, they're also looking at pipeline gas from North Africa,
+
+195
+00:15:47,680 --> 00:15:52,960
+for example, or Norway. But increasingly, we see that LNG is the one that steps into
+
+196
+00:15:52,960 --> 00:15:57,760
+fill the final gap in terms of demand and available supply in a place like Europe.
+
+197
+00:15:57,760 --> 00:16:02,000
+So as the world looks to those alternative sources, there's been some that have said,
+
+198
+00:16:02,000 --> 00:16:05,280
+we're actually going to get to a point where we have excess of LNG.
+
+199
+00:16:05,280 --> 00:16:06,640
+Do you have any comments there?
+
+200
+00:16:06,640 --> 00:16:11,760
+We've actually come out of a period of very low new supply, if you look at the last few
+
+201
+00:16:11,760 --> 00:16:18,080
+years. Now, why is that? You have to think of an LNG plant takes about five years to build
+
+202
+00:16:18,080 --> 00:16:23,840
+from when you start until it starts producing LNG. Now, let's go back five years. Where were
+
+203
+00:16:23,840 --> 00:16:26,960
+we in 2020? COVID.
+
+204
+00:16:26,960 --> 00:16:28,240
+Inside our house, probably.
+
+205
+00:16:28,240 --> 00:16:32,480
+We're very low. There wasn't a lot of investment in our industry. There was a
+
+206
+00:16:32,480 --> 00:16:36,800
+lot of distraction, other things that were more important at the time in COVID. And so
+
+207
+00:16:36,800 --> 00:16:40,960
+there weren't a lot of new projects being started in that time period. And that's why
+
+208
+00:16:40,960 --> 00:16:46,000
+we see low supply now. And then, Eddie, what you just mentioned, what happened in 2022
+
+209
+00:16:46,000 --> 00:16:52,720
+and 2023 when prices went up? A lot of LNG sellers suddenly were bringing a lot of cash
+
+210
+00:16:52,720 --> 00:16:56,160
+in. So what did they do with that money? They started reinvesting it to meet that future
+
+211
+00:16:56,160 --> 00:17:00,640
+demand. But because it all tends to happen at the same time, what we do see is that
+
+212
+00:17:00,640 --> 00:17:04,800
+there's now, in the next few years, a lot of new plants coming on, particularly
+
+213
+00:17:04,800 --> 00:17:09,120
+in places like the US. It may mean that we have a period where we have a little
+
+214
+00:17:09,120 --> 00:17:13,360
+bit more supply than where demand and demand will take a few years to catch up
+
+215
+00:17:13,360 --> 00:17:18,240
+to that. But I think that is something that is part of the nature of our business.
+
+216
+00:17:18,800 --> 00:17:22,640
+Shell, we're very much a long-term investor. We don't look just at what's going to happen
+
+217
+00:17:22,640 --> 00:17:26,320
+in the next two to three years, but pretty much what happens over the next decade,
+
+218
+00:17:26,320 --> 00:17:30,080
+the next 15 years. And those are the long-term trends that we look at. And that
+
+219
+00:17:30,080 --> 00:17:32,640
+give us the confidence to continue to invest in LNG.
+
+220
+00:17:32,640 --> 00:17:36,800
+So we've talked about market and we've talked about confidence. So on top of that bigger
+
+221
+00:17:36,880 --> 00:17:43,600
+picture, let's layer on what Shell does and its impact that that has on producing
+
+222
+00:17:43,600 --> 00:17:46,480
+and transporting and delivering LNG around the world.
+
+223
+00:17:47,600 --> 00:17:54,960
+Yeah, so we've been a pioneer in LNG for decades now. And we're about one fifth of
+
+224
+00:17:54,960 --> 00:18:00,480
+the global market in terms of LNG that is supplied to customers. We've done that
+
+225
+00:18:00,480 --> 00:18:05,840
+through investing in plants around the world in terms of where we produce the LNG,
+
+226
+00:18:05,840 --> 00:18:12,320
+but also in regas terminals, whether that's in places like our Dragon Terminal in Wales
+
+227
+00:18:12,320 --> 00:18:17,120
+or in Hazira in India. So that's also throughout the value chain.
+
+228
+00:18:17,920 --> 00:18:22,080
+You referred to my title at the start. That's why we call it integrated gas,
+
+229
+00:18:22,080 --> 00:18:26,880
+because we're present in that full chain. We start with actually taking the gas from
+
+230
+00:18:26,880 --> 00:18:31,600
+the ground, liquefying it, shipping it, regasifying it, and then selling it to
+
+231
+00:18:31,600 --> 00:18:35,200
+customers integrated across the value chain.
+
+232
+00:18:35,200 --> 00:18:38,080
+So Cedric, it's exciting times for LNG Canada.
+
+233
+00:18:38,080 --> 00:18:38,640
+Absolutely.
+
+234
+00:18:38,640 --> 00:18:38,880
+Yeah.
+
+235
+00:18:38,880 --> 00:18:42,160
+Could you speak to where those cargos are going and how they fit into the
+
+236
+00:18:42,160 --> 00:18:43,360
+broader energy picture?
+
+237
+00:18:43,920 --> 00:18:49,840
+It is indeed super exciting time to see a project like LNG Canada startup. I've
+
+238
+00:18:49,840 --> 00:18:56,240
+been there quite a lot recently supporting that project. Maybe one fact, it's actually
+
+239
+00:18:56,240 --> 00:19:00,800
+if you look at the pipeline plus the plant, it's the largest foreign investment in Canada
+
+240
+00:19:00,800 --> 00:19:08,320
+ever. So it's not only bringing a lot of benefit to British Columbians in a place like
+
+241
+00:19:08,320 --> 00:19:12,320
+the west coast of Canada, but exactly as you said, in terms of if you think of it from
+
+242
+00:19:12,320 --> 00:19:16,480
+North America or the gases, it's actually the shortest chipping route to all of those
+
+243
+00:19:16,480 --> 00:19:22,640
+customers in Asia across the continent who are looking for more gas to help their livelihoods
+
+244
+00:19:22,640 --> 00:19:26,880
+and to help them decarbonize. So we're pretty excited about that starting up.
+
+245
+00:19:27,520 --> 00:19:33,440
+Yeah. I mean, what a picture growth, expansion, but fundamentally we're still talking about
+
+246
+00:19:33,440 --> 00:19:38,240
+a fossil fuel to those questioning why we need more LNG to advance the energy transition.
+
+247
+00:19:38,240 --> 00:19:39,040
+What do you say?
+
+248
+00:19:39,040 --> 00:19:45,120
+Eddie, I think there's a number of studies, the IEA, the International Energy Agency,
+
+249
+00:19:45,120 --> 00:19:50,320
+very well renowned, for example, repeatedly has looked at this and says that if you use
+
+250
+00:19:50,880 --> 00:19:55,600
+natural gas, including LNG to generate electricity, that it's about half the
+
+251
+00:19:55,600 --> 00:20:00,800
+emissions that when you use coal. And of course, it's a little bit different depending on
+
+252
+00:20:00,800 --> 00:20:05,360
+exactly what that percentage is based on what you use it for. But it's pretty similar when
+
+253
+00:20:05,360 --> 00:20:10,800
+you use it for different industrial sources, etc. So that it's really a major difference that
+
+254
+00:20:10,800 --> 00:20:15,920
+it can make in terms of transitioning to gas today, in terms of the impact that it makes
+
+255
+00:20:15,920 --> 00:20:21,040
+to help our customers decarbonize. There's one additional point that I would make though,
+
+256
+00:20:21,040 --> 00:20:27,040
+in terms of the role that gas plays to decarbonize, which is actually in many places that have seen
+
+257
+00:20:27,040 --> 00:20:33,680
+a remarkably fast play out of renewable energy. And faster actually than even I would have believed
+
+258
+00:20:33,680 --> 00:20:38,560
+maybe going five to 10 years back, is that actually they've also been continuing to use
+
+259
+00:20:38,560 --> 00:20:45,040
+or sometimes even increasing their uses of gas as a way that complements renewable energy.
+
+260
+00:20:45,040 --> 00:20:49,520
+Why? The simple reason is that renewable energy tends to be intermittent.
+
+261
+00:20:50,160 --> 00:20:55,600
+The wind doesn't always blow at the same pace. The sun doesn't always shine across 24 hours,
+
+262
+00:20:55,600 --> 00:21:00,320
+of course, at the same degree. And so to be able to manage the peaks and the troughs
+
+263
+00:21:00,320 --> 00:21:06,240
+of that energy generation, to have a stable energy supply, a stable grid, as we call it,
+
+264
+00:21:06,240 --> 00:21:10,800
+often gas provides, you know, that stability that actually allows more renewables to come
+
+265
+00:21:10,800 --> 00:21:14,880
+into our energy mix as well. Yeah, I think that for me being a part of our trading,
+
+266
+00:21:14,880 --> 00:21:18,320
+one of the things that's been really interesting for us as we talk about those flexible assets,
+
+267
+00:21:18,320 --> 00:21:24,960
+like a CCGT or a combined cycle gas turbine. And when you look at those CCGTs, the flexibility
+
+268
+00:21:24,960 --> 00:21:31,120
+that it provides these energy grids to be able to ramp up or ramp down when those renewables
+
+269
+00:21:31,120 --> 00:21:34,800
+do, the sun shines a little bit less or the wind blows not quite as hard.
+
+270
+00:21:34,800 --> 00:21:39,040
+But to Shell's strategy, if we have a strategy that's largely built on gas,
+
+271
+00:21:40,400 --> 00:21:46,800
+is that really compatible, do you think, with our overall climate targets and our ambition?
+
+272
+00:21:46,800 --> 00:21:53,200
+I think for me, there's three elements to that. Number one is the role that LNG plays today in
+
+273
+00:21:53,200 --> 00:21:56,880
+helping our customers decarbonize. We've talked about that a little bit already,
+
+274
+00:21:56,880 --> 00:22:02,000
+switching away from sources like coal, supporting renewables, etc. So that's a real
+
+275
+00:22:02,000 --> 00:22:07,040
+world impact already being made today in terms of helping, you know, to lower emissions.
+
+276
+00:22:07,040 --> 00:22:12,640
+I think secondly, what's important and is core part of our strategy is that we make sure
+
+277
+00:22:12,640 --> 00:22:18,640
+that the LNG that we produce into the future will have a lower footprint, a lower carbon emission
+
+278
+00:22:18,640 --> 00:22:25,120
+than it does today. We do that in a number of places. For example, when we build new LNG
+
+279
+00:22:25,120 --> 00:22:30,560
+plants by making sure that they have a lower carbon footprint, how do we do that? Sometimes
+
+280
+00:22:30,560 --> 00:22:36,880
+by utilizing carbon capture and storage. So rather than admitting the carbon into the air,
+
+281
+00:22:36,880 --> 00:22:41,120
+is to actually capturing it, storing it underground. We're doing that together with
+
+282
+00:22:41,120 --> 00:22:46,160
+our partners for the new plants that we're building in Qatar, for example. In other places,
+
+283
+00:22:46,160 --> 00:22:52,240
+we will use as much as we can renewable energy to actually power the LNG plant. So you know,
+
+284
+00:22:52,240 --> 00:22:58,160
+a lot of energy is also consumed in cooling the gas. So in the Emirates, for example,
+
+285
+00:22:58,160 --> 00:23:02,960
+where a project called Ruwais LNG is where we will use renewable power to power the plant.
+
+286
+00:23:02,960 --> 00:23:07,920
+One of the really important things is referred to as methane emissions, making sure that
+
+287
+00:23:07,920 --> 00:23:14,480
+all of that actually stays in the process. So it stays either in the plant in the pipe
+
+288
+00:23:14,480 --> 00:23:20,000
+and gets liquefied. Reducing that to really near zero is also a really important part of
+
+289
+00:23:20,000 --> 00:23:25,360
+in reducing the emissions of the LNG production. I think that methane was a really interesting
+
+290
+00:23:25,360 --> 00:23:28,800
+point that we were actually discussing. Yeah, absolutely. I was going to say we were talking
+
+291
+00:23:28,800 --> 00:23:33,920
+about it right before we actually sat down to film this. But speaking about those methane
+
+292
+00:23:33,920 --> 00:23:39,760
+emissions specifically, what are we doing to reduce the emissions that come from methane
+
+293
+00:23:39,760 --> 00:23:45,440
+as we produce, process and transport the broader gas that we process at Shell?
+
+294
+00:23:45,440 --> 00:23:51,680
+Yeah. So there's lots of things that we do in terms of changing the equipments that we use
+
+295
+00:23:51,680 --> 00:23:58,240
+that have basically ensure that we don't have any what's called slippage of methane,
+
+296
+00:23:58,240 --> 00:24:03,600
+making sure that we have newer vessels, for example, that we have the most modern
+
+297
+00:24:03,600 --> 00:24:09,280
+engines. Sometimes it's also how we change the way that we execute processes on our plants,
+
+298
+00:24:09,280 --> 00:24:13,840
+et cetera. But probably the most important thing that I've personally been working on for
+
+299
+00:24:13,840 --> 00:24:18,080
+the last few years is making sure that they are across the entire industry,
+
+300
+00:24:18,080 --> 00:24:23,520
+we're equally focused on this issue. And also very importantly, in the upstream production of
+
+301
+00:24:23,520 --> 00:24:28,560
+gas, making sure that there is no routine flaring, for example, and really bringing
+
+302
+00:24:28,560 --> 00:24:32,560
+that down to zero and making sure that when there's oil production is that all the gas
+
+303
+00:24:32,640 --> 00:24:38,240
+is actually captured and used to either consume through a pipeline or brought to an LNG plant
+
+304
+00:24:38,240 --> 00:24:42,400
+to be liquefied. I think that's really important way how as a total industry,
+
+305
+00:24:42,400 --> 00:24:45,040
+we end up reducing methane emissions to near zero.
+
+306
+00:24:45,840 --> 00:24:49,040
+Briefly, before we started talking about methane as well, that you were talking about
+
+307
+00:24:49,040 --> 00:24:55,200
+decarbonising and that pathway of decarbonising LNG. And give us an example or give us an
+
+308
+00:24:55,200 --> 00:24:59,840
+idea of what that looks like. Yeah. So, so, so brownie, three things
+
+309
+00:24:59,840 --> 00:25:03,680
+role it plays today, maybe back to what I mentioned earlier, how we ensure that LNG
+
+310
+00:25:04,560 --> 00:25:09,680
+is lower carbon into the future. And then the third one is how do we provide a pathway
+
+311
+00:25:09,680 --> 00:25:14,560
+towards even defossilisation. So back to what you said, Eddie, you know, it is still a fossil
+
+312
+00:25:14,560 --> 00:25:21,200
+fuel. One of the ways is that actually, at the end of the day, gas is primarily produced
+
+313
+00:25:21,200 --> 00:25:26,000
+from fossil fuel today, but it can be produced from other sources into the future,
+
+314
+00:25:26,080 --> 00:25:32,240
+from bio sources, for example, a bio gas, or even further into the future, perhaps from synthetic
+
+315
+00:25:32,240 --> 00:25:37,200
+sources is something we can already technically do today, but it's still quite expensive.
+
+316
+00:25:37,200 --> 00:25:44,000
+But why is this important is it actually allows our customers to use those defossilised
+
+317
+00:25:44,000 --> 00:25:49,440
+sources of gas without changing any of their infrastructure. So you can use the same engine
+
+318
+00:25:49,440 --> 00:25:52,960
+on one of these vessels that we talked about, you know, that would be using LNG.
+
+319
+00:25:53,680 --> 00:25:58,880
+And actually, if they in future use bio LNG, as we call it, so coming from a bio source,
+
+320
+00:25:58,880 --> 00:26:03,600
+they can continue to reduce over time, their carbon footprint and continue to one of the
+
+321
+00:26:03,600 --> 00:26:08,800
+ways how we continue to help our customers decarbonize. It's interesting, you mentioned
+
+322
+00:26:08,800 --> 00:26:13,440
+pricing for some of those biofuels. When you look at LNG compared to your traditional
+
+323
+00:26:13,440 --> 00:26:19,760
+natural gas, LNG itself is can be considered expensive. And I guess there's a risk there
+
+324
+00:26:19,760 --> 00:26:24,720
+that because it is more expensive, people are inclined to move back towards a traditional
+
+325
+00:26:24,720 --> 00:26:31,040
+source like coal. Is that a big issue that LNG is facing? I think Eddie, if you look at our
+
+326
+00:26:31,040 --> 00:26:36,480
+customers, affordability is certainly one of the things that they look at. But they also
+
+327
+00:26:36,480 --> 00:26:42,480
+look at the reliability, the flexibility, and the confidence that an energy source provides.
+
+328
+00:26:42,480 --> 00:26:47,040
+And I think it's that combination of things that our customers look at. And of course,
+
+329
+00:26:47,040 --> 00:26:51,200
+very importantly, also, then their carbon footprint of what they're using.
+
+330
+00:26:52,000 --> 00:26:56,720
+What we've seen is that customers are price sensitive. You know, we do see that
+
+331
+00:26:56,720 --> 00:27:00,480
+if prices increase a lot that maybe for some customers, it becomes unaffordable,
+
+332
+00:27:00,480 --> 00:27:04,320
+because they also have to meet their commitments, of course, in terms of what
+
+333
+00:27:04,320 --> 00:27:08,240
+their product costs for their, you know, whichever customer is next in the chain.
+
+334
+00:27:09,280 --> 00:27:14,320
+But when prices drop, we do normally see a sharp demand response. So we see
+
+335
+00:27:14,320 --> 00:27:18,800
+more people buying LNG when prices drop in places like India, when we mentioned.
+
+336
+00:27:19,440 --> 00:27:24,480
+And we see that much earlier than what I would call the equivalent price of coal.
+
+337
+00:27:25,120 --> 00:27:30,640
+So while price matters, what maybe is one of the misconceptions is that people will only
+
+338
+00:27:30,640 --> 00:27:34,640
+buy LNG when it's the same price as coal. That's not what we actually see from our
+
+339
+00:27:34,640 --> 00:27:40,480
+customers. Some people in the industry still refer to LNG as a bridging fuel. And I know
+
+340
+00:27:40,480 --> 00:27:45,360
+that you were at World Gas Conference in Beijing quite recently. And I got the sense that now this
+
+341
+00:27:45,360 --> 00:27:50,320
+is kind of we've moved on from using that term. And I just wondered, you know, what you thought
+
+342
+00:27:50,320 --> 00:27:56,480
+about that? Yeah, I don't like the analogy of a bridge, because an analogy of a bridge means
+
+343
+00:27:56,480 --> 00:28:00,800
+you're in one place, there's a big divide in the middle, and you move to the other side,
+
+344
+00:28:00,800 --> 00:28:05,440
+right? And I don't think that that's the way that in reality, the energy transition works.
+
+345
+00:28:06,000 --> 00:28:12,320
+It's a much more gradual process. And if we've looked at energy transitions in the past as well,
+
+346
+00:28:12,320 --> 00:28:19,120
+you know, even going back over a century, it's often that the new energy that we're transitioning
+
+347
+00:28:19,120 --> 00:28:25,120
+to, it gets added to the mix. But actually, the existing sources are also still very much
+
+348
+00:28:25,120 --> 00:28:31,360
+needed in continuing to play a role in terms of providing affordable, reliable energy to
+
+349
+00:28:31,360 --> 00:28:36,000
+the world and meeting that energy demand. So I don't expect it to be a bridge where it stops,
+
+350
+00:28:36,000 --> 00:28:42,000
+but that LNG continues to play a role for a longer period of time. And again, I think at
+
+351
+00:28:42,000 --> 00:28:47,360
+the end of the day, it's gas that we're talking about, which will also come from sources other
+
+352
+00:28:47,360 --> 00:28:55,600
+than fossil fuels. That fact that parts of our economy that need a high energy density source,
+
+353
+00:28:56,400 --> 00:29:01,600
+which is often a molecule. So what do I mean by molecule? Power is an electron,
+
+354
+00:29:01,600 --> 00:29:07,360
+something like a gas or a liquid is a molecule, which has a higher energy density, which some
+
+355
+00:29:07,360 --> 00:29:12,400
+hard to electrify sectors of our economy need. And it will continue to need something like
+
+356
+00:29:12,400 --> 00:29:18,400
+that. But even in the future, if it's coming from bio or synthetic, and so really being
+
+357
+00:29:18,400 --> 00:29:23,840
+low carbon, it's still that same gas type of solution. So I believe that a company like
+
+358
+00:29:23,840 --> 00:29:29,040
+ours will still have the competitive advantages to continue to provide an energy source like that
+
+359
+00:29:29,040 --> 00:29:34,800
+to our customers for decades to come, really. And so not just a bridge from one place to another,
+
+360
+00:29:34,800 --> 00:29:38,880
+but something that will continue. And that point of addition was something that Peter would
+
+361
+00:29:38,880 --> 00:29:42,720
+actually mentioned in that in our first episode talking about the energy transition as well.
+
+362
+00:29:43,440 --> 00:29:46,160
+But I've heard it in some other places as well. Interesting.
+
+363
+00:29:46,880 --> 00:29:50,320
+Cedric, we've covered quite a lot of ground today. I think we've talked about
+
+364
+00:29:50,320 --> 00:29:56,640
+Shell's role, price volatility, market outlook, and confidence. And thank you so much for coming
+
+365
+00:29:56,640 --> 00:29:59,680
+in. So it's been a really interesting conversation, Eddie, I don't know what you think.
+
+366
+00:29:59,680 --> 00:30:04,800
+Yeah, definitely, Briony. I've learned so much as we've sat here today. And then I guess for
+
+367
+00:30:04,800 --> 00:30:10,880
+you, Cedric, as we bring it all together, for those people that are wondering if LNG more
+
+368
+00:30:10,880 --> 00:30:15,920
+broadly is holding back the energy transition, or something that enables it going forward,
+
+369
+00:30:16,000 --> 00:30:20,400
+a final word. Yeah, thanks as well. I've really enjoyed the conversation and hopefully the
+
+370
+00:30:20,400 --> 00:30:26,240
+listeners have enjoyed it as well. Eddie, I think absolutely LNG and gas have a critical
+
+371
+00:30:26,240 --> 00:30:31,040
+role to play in the energy transition, not only in meeting that increased energy demand,
+
+372
+00:30:31,040 --> 00:30:36,240
+that's about people's livelihoods and improving their lives, but also in helping to
+
+373
+00:30:36,240 --> 00:30:42,560
+decarbonize and over time, defossilize. I'm actually convinced personally that for our company
+
+374
+00:30:42,560 --> 00:30:47,680
+in the next 10 years, this will be the biggest impact that we can make on the energy transition
+
+375
+00:30:47,680 --> 00:30:52,320
+is being able to supply more LNG to those customers that need it. It's a critical part
+
+376
+00:30:52,320 --> 00:30:56,800
+of us being the world leading integrated energy company. Thanks so much for joining
+
+377
+00:30:56,800 --> 00:30:59,360
+us today, Cedric. Thanks as well. Good to have you. Thanks.
+
+378
+00:31:03,280 --> 00:31:07,280
+Thanks again to Cedric for joining us today. And Eddie, there was so much to take away from
+
+379
+00:31:07,280 --> 00:31:12,080
+that conversation, wasn't there? Absolutely. I think for me it was, if you look back to
+
+380
+00:31:12,080 --> 00:31:16,080
+the first episode, we talked so much with Peter Wood about the global energy system.
+
+381
+00:31:16,080 --> 00:31:20,240
+It was really cool to see how LNG fits into that and the crucial role that it's playing
+
+382
+00:31:20,240 --> 00:31:25,440
+in the energy transition. And today we talked about the bigger picture, but next we're going
+
+383
+00:31:25,440 --> 00:31:30,080
+to be bringing that to life really on the ground. So in our upcoming bonus episode,
+
+384
+00:31:30,080 --> 00:31:35,280
+which I had the pleasure of doing, we'll be heading to LNG Canada, which is a major new gas
+
+385
+00:31:35,280 --> 00:31:41,280
+project. And we're going to be going behind the scenes of what LNG, growing LNG, in fact,
+
+386
+00:31:41,280 --> 00:31:47,360
+looks like in action. And if you're into big engineering projects and innovation,
+
+387
+00:31:47,360 --> 00:31:51,360
+this is definitely the episode for you. I'm not going to have any spoilers,
+
+388
+00:31:51,360 --> 00:31:55,440
+but it does involve a ski lift and no skiers. It's really, really interesting.
+
+389
+00:31:55,440 --> 00:31:59,440
+A ski lift, we don't get to play with those very often in the engineering world. So that's
+
+390
+00:31:59,440 --> 00:32:02,480
+going to be really cool. And to see that you're going to want to make sure that you
+
+391
+00:32:02,480 --> 00:32:05,920
+follow and subscribe wherever you get your podcast, or you can watch us on YouTube.
+
+392
+00:32:06,560 --> 00:32:09,760
+And if you're enjoying the series, of course, you can leave us a rating
+
+393
+00:32:09,840 --> 00:32:15,920
+and you can also share it. And just a reminder, you'll find Shell's cautionary note and
+
+394
+00:32:15,920 --> 00:32:21,440
+references from today's show below in the show notes. Thanks so much for watching.
+
+395
+00:32:21,440 --> 00:32:33,920
+Thanks for listening. Bye.
+

@@ -1,0 +1,744 @@
+1
+00:00:00,000 --> 00:00:06,240
+Energy is not just another commodity. It's absolutely fundamental to our modern civilization.
+
+2
+00:00:06,240 --> 00:00:11,440
+Everything we do, from feeding ourselves to staying warm to manufacturing medicines,
+
+3
+00:00:11,440 --> 00:00:17,680
+requires energy input. And not all energy sources are created equal. A barrel of oil
+
+4
+00:00:17,680 --> 00:00:23,680
+contains about 50 times more energy than the most advanced viable battery of the same weight.
+
+5
+00:00:23,680 --> 00:00:30,080
+This gap is never going to close significantly. It can't. The energy a battery can supply is
+
+6
+00:00:30,080 --> 00:00:35,840
+dependent on the flow of electrons between different materials, each of which can provide
+
+7
+00:00:35,840 --> 00:00:41,200
+a certain number of electrons for any given weight. You can improve the battery's charging
+
+8
+00:00:41,200 --> 00:00:46,960
+time or durability or the number of times it can be charged before it starts to fail,
+
+9
+00:00:46,960 --> 00:00:51,360
+but you can't change the fundamental composition of the materials available
+
+10
+00:00:51,360 --> 00:00:56,640
+any more than you can change lead into gold. Batteries then are heavy and they're going to
+
+11
+00:00:56,640 --> 00:01:01,920
+remain that way. This is not a problem for many applications including phones,
+
+12
+00:01:01,920 --> 00:01:08,720
+laptops and small household devices. In these cases the lower energy density isn't a major
+
+13
+00:01:08,720 --> 00:01:14,160
+drawback since the devices are small and frequently rechargeable and weight isn't a
+
+14
+00:01:14,160 --> 00:01:19,760
+limiting factor in their performance. But for things that need energy input to move,
+
+15
+00:01:19,840 --> 00:01:25,760
+cars, trucks, planes, the extra weight creates a cascading series of problems.
+
+16
+00:01:25,760 --> 00:01:30,880
+A heavier vehicle needs more energy to move, which means that it needs bigger batteries,
+
+17
+00:01:30,880 --> 00:01:36,160
+which means adding yet more weight, which means that more energy is needed to move it.
+
+18
+00:01:36,160 --> 00:01:41,920
+Thanks to this weight penalty, electric vehicles often require significantly more raw
+
+19
+00:01:41,920 --> 00:01:47,040
+materials in their construction and more energy in their day-to-day operation
+
+20
+00:01:47,040 --> 00:01:53,200
+than their advocates admit. Aircraft face uniquely stringent weight considerations.
+
+21
+00:01:53,200 --> 00:01:59,840
+Every kilogram of battery reduces payload capacity, while, unlike fuel, batteries don't
+
+22
+00:01:59,840 --> 00:02:05,280
+become lighter during flight. So the reduced payload that would result from using batteries
+
+23
+00:02:05,280 --> 00:02:10,640
+means fewer passengers or less cargo per flight, which in turn means we would need
+
+24
+00:02:10,640 --> 00:02:15,280
+to schedule more flights to move the same number of people or amount of goods.
+
+25
+00:02:15,280 --> 00:02:20,480
+In addition, aircraft combustion engines operate at relatively steady speeds.
+
+26
+00:02:20,480 --> 00:02:23,760
+There's not much acceleration or deceleration,
+
+27
+00:02:23,760 --> 00:02:28,480
+no sitting in traffic, and no braking from which energy can be recouped.
+
+28
+00:02:28,480 --> 00:02:32,960
+Since there is a direct relationship between weight and range or payload,
+
+29
+00:02:33,520 --> 00:02:38,320
+aircraft are naturally incentivized to be as efficient as possible.
+
+30
+00:02:38,320 --> 00:02:43,280
+So battery-powered aircraft are unlikely to work well in the foreseeable future.
+
+31
+00:02:43,280 --> 00:02:46,960
+But what about cars? It's the policy in many developed
+
+32
+00:02:46,960 --> 00:02:52,880
+countries to shift to electric vehicles. In the UK, they're planning to ban new sales
+
+33
+00:02:52,880 --> 00:03:00,960
+of internal combustion cars from 2035. And in Norway, almost 90% of new car sales
+
+34
+00:03:00,960 --> 00:03:04,400
+are electric due to carrot-and-stick policies.
+
+35
+00:03:04,400 --> 00:03:09,280
+But from a full-system environmental perspective, this doesn't make sense.
+
+36
+00:03:09,280 --> 00:03:14,960
+Since not only are there weight penalties, batteries make cars heavier and heavier cars
+
+37
+00:03:14,960 --> 00:03:18,480
+then require even bigger, heavier batteries to move,
+
+38
+00:03:18,480 --> 00:03:22,560
+but there are issues of energy efficiency to take into account.
+
+39
+00:03:22,560 --> 00:03:27,520
+In any sort of combustion engine, you can convert no more than about 40%
+
+40
+00:03:27,520 --> 00:03:31,440
+of the overall energy and fuel into usable energy.
+
+41
+00:03:31,440 --> 00:03:36,480
+That means that even though petrol has 50 times the energy of a battery,
+
+42
+00:03:36,480 --> 00:03:40,480
+you're only going to be able to use 20 times that energy.
+
+43
+00:03:40,480 --> 00:03:47,040
+Batteries are different. You can convert about 90% of the energy in batteries to usable energy.
+
+44
+00:03:47,040 --> 00:03:51,920
+And there are no tailpipe emissions. But first you have to charge the batteries.
+
+45
+00:03:51,920 --> 00:03:58,000
+And we're currently mainly using fossil fuels to generate the electricity to charge batteries.
+
+46
+00:03:58,000 --> 00:04:03,200
+So we burn fossil fuels in big stationary engines to generate electricity.
+
+47
+00:04:03,200 --> 00:04:08,800
+And despite being more efficient than car engines, since weight isn't a factor,
+
+48
+00:04:08,800 --> 00:04:13,840
+these stationary engines are still only around 40-50% efficient.
+
+49
+00:04:13,840 --> 00:04:18,880
+And by the time this electricity gets to your plug socket, charges your car,
+
+50
+00:04:18,880 --> 00:04:24,720
+and is then converted back into motion, you're looking at an efficiency very similar to that
+
+51
+00:04:24,720 --> 00:04:28,720
+of an internal combustion engine. And that's without factoring in the
+
+52
+00:04:28,720 --> 00:04:34,720
+extremely energy-intensive refining processes used in the production of battery materials
+
+53
+00:04:35,280 --> 00:04:41,120
+or the battery's limited lifespans. Hybrid vehicles done properly maximize
+
+54
+00:04:41,120 --> 00:04:46,240
+the strengths of both combustion engines and electric systems while minimizing their
+
+55
+00:04:46,240 --> 00:04:52,160
+weaknesses. The key point is that most vehicles spend their time operating far from their
+
+56
+00:04:52,160 --> 00:04:57,600
+optimal efficiency point, such as when they're idling in traffic or accelerating from a
+
+57
+00:04:57,600 --> 00:05:03,760
+standstill. A hybrid system allows each power source to operate when it's most efficient.
+
+58
+00:05:03,760 --> 00:05:08,400
+A well-designed hybrid system can use regenerative braking to capture the
+
+59
+00:05:08,400 --> 00:05:12,800
+same proportion of energy as that of a fully electric vehicle.
+
+60
+00:05:12,800 --> 00:05:18,160
+And because hybrids don't need to carry hundreds of miles worth of battery capacity,
+
+61
+00:05:18,160 --> 00:05:23,200
+they can achieve this with battery packs a fraction of the size of those used in fully
+
+62
+00:05:23,200 --> 00:05:28,640
+electric vehicles. These smaller batteries can still provide enough power to allow the
+
+63
+00:05:28,640 --> 00:05:34,080
+combustion engine to continue to run in its most efficient range. When we consider the
+
+64
+00:05:34,080 --> 00:05:40,720
+full life cycle environmental impact from manufacturing to operation to eventual disposal,
+
+65
+00:05:40,720 --> 00:05:45,680
+hybrids, when optimized for efficiency, have some serious advantages.
+
+66
+00:05:45,680 --> 00:05:50,000
+The dramatically smaller battery requires far less mining of rare
+
+67
+00:05:50,080 --> 00:05:56,160
+energy-intensive materials like lithium and cobalt. The reduced weight means less energy
+
+68
+00:05:56,160 --> 00:06:01,600
+is needed for everyday operation, regardless of whether that energy comes from the battery
+
+69
+00:06:01,600 --> 00:06:07,200
+or fuel tank. And because the battery isn't subjected to deep discharge cycles,
+
+70
+00:06:07,200 --> 00:06:12,640
+it's more likely to last the lifetime of the vehicle rather than requiring replacement.
+
+71
+00:06:12,640 --> 00:06:17,120
+And the battery pack and resulting car will be significantly cheaper
+
+72
+00:06:17,120 --> 00:06:22,000
+and therefore more attractive to consumers. Yet current environmental policies,
+
+73
+00:06:22,000 --> 00:06:28,320
+focused exclusively on tailpipe emissions, effectively penalize hybrid systems.
+
+74
+00:06:28,320 --> 00:06:34,160
+By treating any combustion engine emissions as inherently problematic, regardless of overall
+
+75
+00:06:34,160 --> 00:06:41,280
+system efficiency, these policies push manufacturers toward either fully electric vehicles
+
+76
+00:06:41,280 --> 00:06:47,680
+or hybrids with much larger battery packs, which will have larger total environmental impacts
+
+77
+00:06:47,680 --> 00:06:53,840
+when manufacturing, charging, and lifespan are considered. The hybrid approach acknowledges
+
+78
+00:06:53,840 --> 00:07:00,160
+and works within fundamental physical constraints rather than trying to overcome them. Instead of
+
+79
+00:07:00,160 --> 00:07:06,720
+fighting against the superior energy density of liquid fuels, it leverages this advantage
+
+80
+00:07:06,720 --> 00:07:13,280
+while using electric systems to compensate for combustion engine's weaknesses. This kind of
+
+81
+00:07:13,280 --> 00:07:19,680
+engineering optimization, working with physical laws rather than against them, should be at
+
+82
+00:07:19,680 --> 00:07:26,320
+the heart of our environmental policies. Unfortunately, it is not. Then there's the
+
+83
+00:07:26,320 --> 00:07:32,240
+peculiar cost structure of renewable energy. With electricity generated from fossil fuels
+
+84
+00:07:32,240 --> 00:07:39,760
+and nuclear, the major driver of cost is the fuel itself. But renewable energy is different.
+
+85
+00:07:39,760 --> 00:07:45,600
+There's no fuel cost, so the generated electricity cost depends on the price of the equipment.
+
+86
+00:07:45,600 --> 00:07:52,480
+Manufacturing solar panels, wind turbines, and batteries requires energy intensive processes,
+
+87
+00:07:52,480 --> 00:07:58,800
+enormous amounts of capital investment, and industrial ecosystems. To make our domestic
+
+88
+00:07:58,800 --> 00:08:04,560
+industries economically competitive, we need energy costs that are comparable to those of
+
+89
+00:08:04,560 --> 00:08:10,320
+our competitors. And if we're using renewable energy, that means the equipment costs must
+
+90
+00:08:10,320 --> 00:08:16,560
+be as low as possible. So as we pursue aggressive renewable targets, we become increasingly
+
+91
+00:08:16,560 --> 00:08:22,160
+dependent on countries where the equipment can be manufactured more cheaply than it can in the
+
+92
+00:08:22,160 --> 00:08:28,320
+West, especially in the case of electric vehicles. It's a vicious cycle. We buy from
+
+93
+00:08:28,320 --> 00:08:33,440
+countries where equipment is cheapest, helping those countries develop their manufacturing
+
+94
+00:08:33,440 --> 00:08:40,880
+expertise, industrial ecosystems, and economies of scale. It becomes increasingly unreasonable
+
+95
+00:08:40,880 --> 00:08:46,400
+for us to try to build our own equipment as we lack the resources to do it for anything
+
+96
+00:08:46,400 --> 00:08:52,720
+near the cost we can buy it for. And since our energy costs are now tied to equipment prices,
+
+97
+00:08:52,720 --> 00:08:58,800
+and energy costs are a major factor in industrial competitiveness, and are politically sensitive
+
+98
+00:08:58,800 --> 00:09:05,200
+in a democracy, any attempt to adopt higher priced domestically produced equipment would
+
+99
+00:09:05,200 --> 00:09:11,520
+result in higher energy costs, and further undermine our industrial competitiveness and
+
+100
+00:09:11,600 --> 00:09:16,960
+economic stability. One country appears to understand the dynamic perfectly.
+
+101
+00:09:16,960 --> 00:09:22,720
+China has used its cheap coal powered manufacturing base and massive subsidies
+
+102
+00:09:22,720 --> 00:09:28,160
+to become the dominant producer of green technology. They seem to have recognized
+
+103
+00:09:28,160 --> 00:09:34,240
+that paradoxically, the more aggressively Western nations pursue renewable energy targets,
+
+104
+00:09:34,800 --> 00:09:41,040
+the more dependent they become on fossil fuel powered Chinese manufacturing. So while we in
+
+105
+00:09:41,040 --> 00:09:46,800
+the West pursue aggressive renewable targets and shut down dirty industries like oil and steel
+
+106
+00:09:46,800 --> 00:09:52,640
+production, we're not necessarily reducing global emissions, but we are becoming increasingly
+
+107
+00:09:52,640 --> 00:09:59,360
+dependent on nations like China, with fewer environmental controls. This numbers are stark.
+
+108
+00:09:59,360 --> 00:10:07,520
+China currently produces over 80% of solar panels, around 65% of wind turbine components,
+
+109
+00:10:07,520 --> 00:10:13,680
+and over 75% of lithium batteries. Western manufacturers are increasingly struggling to
+
+110
+00:10:13,680 --> 00:10:20,160
+compete. So how did we get here? Why does the UK government think it is ecologically sound
+
+111
+00:10:20,160 --> 00:10:26,080
+to shutter their oil industry with its extremely stringent environmental regulations
+
+112
+00:10:26,640 --> 00:10:32,080
+just to import oil from countries with laxer standards? Why are we being forced to adopt
+
+113
+00:10:32,080 --> 00:10:37,280
+electric cars at the expense of our automobile industries, our environment,
+
+114
+00:10:37,280 --> 00:10:43,680
+and poor Congolese miners? Why did Germany abandon energy diversity and security
+
+115
+00:10:43,680 --> 00:10:50,240
+in favor of imported Russian gas, with the predictable consequence of geopolitical imbalance
+
+116
+00:10:50,240 --> 00:10:55,680
+and the decimation of their industrial base? I think there are a few reasons for our energy
+
+117
+00:10:55,680 --> 00:11:02,880
+policy failures. A misguided wish to do good is one, and total ineptitude is another.
+
+118
+00:11:02,880 --> 00:11:08,640
+But there may also be some powerful financial incentives involved. Imagine you're managing a
+
+119
+00:11:08,640 --> 00:11:15,840
+massive investment fund. Traditional industries, oil, automotive, manufacturing, are stable,
+
+120
+00:11:15,840 --> 00:11:22,400
+but provide only small returns, 8% annually, if you're lucky. Then you notice something
+
+121
+00:11:22,400 --> 00:11:28,240
+interesting. There are a host of green technology companies. They're not yet profitable.
+
+122
+00:11:28,240 --> 00:11:33,360
+Maybe they're making electric cars that cost too much, or solar panels that can't compete
+
+123
+00:11:33,360 --> 00:11:39,120
+with coal. But unlike traditional companies whose success is unpredictable, these companies'
+
+124
+00:11:39,120 --> 00:11:44,880
+success depends almost entirely on government policy. You can invest heavily in these
+
+125
+00:11:44,880 --> 00:11:50,080
+companies while their stocks are cheap, then use your financial influence to push for
+
+126
+00:11:50,080 --> 00:11:55,600
+policies that would make their products mandatory. This is not even that expensive.
+
+127
+00:11:55,600 --> 00:12:01,040
+All it will take is a few strategic political donations, funding for friendly research
+
+128
+00:12:01,040 --> 00:12:07,440
+institutes, aggressive PR campaigns about climate urgency. Maybe you can start a few
+
+129
+00:12:07,440 --> 00:12:12,720
+environmental investment funds, and write some stern letters to other companies about
+
+130
+00:12:12,720 --> 00:12:18,400
+their carbon footprints. And suddenly, magic happens. Governments start mandating
+
+131
+00:12:18,400 --> 00:12:24,240
+electric vehicles. They ban gas heating in new homes. They require utilities to buy
+
+132
+00:12:24,240 --> 00:12:29,760
+renewable energy. They create carbon credit markets out of thin air. They give people
+
+133
+00:12:29,760 --> 00:12:35,440
+tax credits for buying your company's products. Now those unprofitable companies you invested in
+
+134
+00:12:35,440 --> 00:12:41,360
+are sitting on government-mandated markets. Their stock prices soar. You point to these
+
+135
+00:12:41,360 --> 00:12:46,720
+returns to attract more investor money, which gives you even more influence to push
+
+136
+00:12:46,720 --> 00:12:51,840
+for more favorable policies. Traditional companies, seeing the writing on the wall,
+
+137
+00:12:51,840 --> 00:12:57,600
+start investing in green technology too, often by buying from or partnering with your
+
+138
+00:12:57,600 --> 00:13:02,640
+companies. Better yet, you've created a politically bulletproof position.
+
+139
+00:13:02,640 --> 00:13:07,440
+Anyone who questions these policies can be dismissed as a climate denier.
+
+140
+00:13:07,440 --> 00:13:13,280
+The environmental movement provides grassroots support. The companies you've invested in hire
+
+141
+00:13:13,360 --> 00:13:19,040
+armies of lobbyists to protect and expand their advantages. The more money piles in,
+
+142
+00:13:19,040 --> 00:13:24,640
+the more people become dependent on keeping the cycle going. It's self-reinforcing.
+
+143
+00:13:24,640 --> 00:13:30,160
+Investment drives policy. Policy drives profits. Profits drive more investment.
+
+144
+00:13:30,160 --> 00:13:34,480
+Traditional energy companies are increasingly starved of capital,
+
+145
+00:13:34,480 --> 00:13:39,840
+making their products more expensive, which makes alternatives look more attractive,
+
+146
+00:13:39,840 --> 00:13:43,040
+driving more investment into those alternatives.
+
+147
+00:13:43,040 --> 00:13:46,480
+And you, the investor, are not even doing anything illegal.
+
+148
+00:13:46,480 --> 00:13:51,840
+You're just investing responsibly and advocating for sustainable policies.
+
+149
+00:13:52,640 --> 00:13:56,960
+The fact that you happen to own the companies that benefit from these policies,
+
+150
+00:13:56,960 --> 00:14:01,360
+well, that's just good business sense. This isn't to suggest that green technology
+
+151
+00:14:01,360 --> 00:14:07,280
+is unimportant, but it helps explain why certain solutions get pushed so aggressively
+
+152
+00:14:07,280 --> 00:14:13,360
+despite being environmentally dubious at best. Follow the money, and suddenly a lot of environmental
+
+153
+00:14:13,360 --> 00:14:19,440
+policy starts making more sense. These companies trumpet their responsible transition
+
+154
+00:14:19,440 --> 00:14:25,040
+and sustainable energy initiatives with elaborate promises about hydrogen projects
+
+155
+00:14:25,040 --> 00:14:30,800
+and carbon capture schemes, schemes that often make little sense. They have no choice.
+
+156
+00:14:30,800 --> 00:14:35,840
+Without the right ESG, environmental social and governance credentials,
+
+157
+00:14:35,920 --> 00:14:41,920
+and green initiatives on their websites, they won't win contracts or secure financing.
+
+158
+00:14:41,920 --> 00:14:47,280
+Even traditional energy companies, whose core business is simply drilling wells
+
+159
+00:14:47,280 --> 00:14:53,120
+or laying pipelines, must now wrap themselves in the language of sustainability
+
+160
+00:14:53,120 --> 00:14:58,080
+and transition to stay in business. It's a good illustration of how thoroughly this
+
+161
+00:14:58,080 --> 00:15:03,760
+green investment cycle has captured the entire energy sector, forcing even the most
+
+162
+00:15:03,760 --> 00:15:09,280
+practical industrial companies to play along with and lend credibility to initiatives they
+
+163
+00:15:09,280 --> 00:15:15,600
+must know are fundamentally flawed. The only way to truly minimize our impact on the planet
+
+164
+00:15:15,600 --> 00:15:22,400
+is to reduce energy consumption, not CO2 or methane emissions, but energy consumption
+
+165
+00:15:22,400 --> 00:15:28,240
+full stop. But not only would no one profit from that, but it collides with our fundamental
+
+166
+00:15:28,240 --> 00:15:34,480
+desire for progress. After all, who doesn't want a better life for themselves and their children?
+
+167
+00:15:34,480 --> 00:15:40,720
+Throughout history, increased energy use has meant better health care, more comfortable homes,
+
+168
+00:15:40,720 --> 00:15:47,360
+greater mobility, and access to technologies that make our lives easier and more enjoyable.
+
+169
+00:15:47,360 --> 00:15:53,440
+It's not practical, reasonable, or fair to reduce consumption significantly. Instead,
+
+170
+00:15:53,440 --> 00:16:00,560
+we must take a more nuanced approach, maintaining our fossil fuel and nuclear operations to ensure
+
+171
+00:16:00,560 --> 00:16:06,640
+reliable, affordable energy. This will help preserve our economic and industrial strength,
+
+172
+00:16:07,200 --> 00:16:13,200
+while allowing us to pursue our environmental priorities and continue to independently
+
+173
+00:16:13,200 --> 00:16:19,200
+develop green technologies at a pace that makes sense. Otherwise, the West is likely
+
+174
+00:16:19,200 --> 00:16:25,040
+to become ever more dependent on nations that prioritize practical policies over
+
+175
+00:16:25,040 --> 00:16:30,480
+environmental concerns. There are fundamental physical limits to battery technology,
+
+176
+00:16:30,480 --> 00:16:36,720
+energy storage, and renewables. A sensible path forward would mean keeping our existing
+
+177
+00:16:36,720 --> 00:16:42,880
+energy infrastructure running while gradually adopting renewables where they make practical
+
+178
+00:16:42,960 --> 00:16:49,440
+and economic sense, not based on arbitrary targets. An energy transition will happen naturally
+
+179
+00:16:49,440 --> 00:16:55,440
+when alternatives become genuinely competitive, but forcing it prematurely through policy will
+
+180
+00:16:55,440 --> 00:17:01,920
+create far more problems than it solves. The current approach to energy and environmental policy
+
+181
+00:17:01,920 --> 00:17:07,440
+isn't just unsustainable. It has put us on a collision course with reality.
+
+182
+00:17:07,440 --> 00:17:13,040
+When that collision happens, the economic and social disruption will be far more severe
+
+183
+00:17:13,040 --> 00:17:18,720
+than it would have been had we taken a more measured, reality-based approach from the start.
+
+184
+00:17:18,720 --> 00:17:23,520
+Nature doesn't care about our policy targets, investment strategies,
+
+185
+00:17:23,520 --> 00:17:28,480
+or collective wishful thinking. We ignore its laws at our peril.
+
+186
+00:17:37,440 --> 00:17:38,480
+you
+

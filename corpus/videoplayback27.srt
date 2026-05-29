@@ -1,0 +1,840 @@
+1
+00:00:00,000 --> 00:00:13,280
+Engineers are transforming the way we power the world, replacing old carbon-intensive technologies
+
+2
+00:00:13,280 --> 00:00:16,240
+with clean, renewable sources of energy.
+
+3
+00:00:16,240 --> 00:00:21,420
+And the speed of change is unprecedented.
+
+4
+00:00:21,420 --> 00:00:26,200
+The energy transition that's happening at the moment is a complete paradigm shift.
+
+5
+00:00:26,200 --> 00:00:33,040
+Rather than big, centralized thermal generation, burning coal, burning oil, burning gas,
+
+6
+00:00:33,040 --> 00:00:38,360
+we're now decentralized solar, PV, all over the place.
+
+7
+00:00:38,360 --> 00:00:42,840
+Wind and solar, which are now commonplace really, they were almost non-existent.
+
+8
+00:00:42,840 --> 00:00:47,240
+They were just a minority thing 20 years ago.
+
+9
+00:00:47,240 --> 00:00:54,760
+But the meteoric rise of renewable energy has consequences for our electricity supply.
+
+10
+00:00:54,760 --> 00:01:00,680
+While coal and gas-fired power stations can generate electricity whenever you need it,
+
+11
+00:01:00,680 --> 00:01:04,600
+renewables are intermittent by nature.
+
+12
+00:01:04,600 --> 00:01:10,600
+So we need a backup plan for when the wind stops or the sun goes down.
+
+13
+00:01:10,600 --> 00:01:15,920
+So the solution to intermittent power provided by renewable energy is to provide power
+
+14
+00:01:15,920 --> 00:01:20,160
+quickly using energy storage devices.
+
+15
+00:01:20,160 --> 00:01:27,320
+Teams of engineers are searching for ways to store green energy with mechanical batteries,
+
+16
+00:01:27,320 --> 00:01:32,640
+so that when extra power is needed, these devices can bridge the gap
+
+17
+00:01:32,640 --> 00:01:38,960
+instead of relying on more polluting sources of electricity.
+
+18
+00:01:38,960 --> 00:01:45,160
+The ultimate solution really is to have much, much more energy storage built into the grid
+
+19
+00:01:45,160 --> 00:01:50,240
+so that at times when there's a surplus of energy, such as when the wind's blowing very strongly
+
+20
+00:01:50,240 --> 00:01:55,920
+and the sun is also shining, one can save energy and store it.
+
+21
+00:01:55,920 --> 00:02:00,360
+We're going to need a lot of innovation for new technologies to be able to store this energy
+
+22
+00:02:00,360 --> 00:02:07,960
+so that renewable can generate and we can utilize that when the grid needs it, when the demand is.
+
+23
+00:02:08,000 --> 00:02:16,120
+The success of the green energy revolution depends on these engineers and their marvelous machines.
+
+24
+00:02:16,120 --> 00:02:20,160
+If we were to keep increasing the amount of renewables on the grid,
+
+25
+00:02:20,160 --> 00:02:24,600
+but we didn't implement energy storage at the same time, our grids will start to get unstable.
+
+26
+00:02:24,600 --> 00:02:30,960
+We'll start to have more and more frequently periods where power wasn't available to us.
+
+27
+00:02:30,960 --> 00:02:39,920
+Already, there are ominous signs of what our future might look like without enough energy storage.
+
+28
+00:02:39,920 --> 00:02:48,120
+In August 2020, California was about to experience a glimpse of this potentially devastating future.
+
+29
+00:02:48,120 --> 00:02:55,440
+The most extreme heat wave of recent decades was wreaking havoc on the Western United States.
+
+30
+00:02:55,480 --> 00:03:03,160
+Elliot Mainzer, CEO of the California Independent System Operator, was paying close attention to the weather.
+
+31
+00:03:03,160 --> 00:03:08,920
+August of 2020 saw a heating event that hadn't been seen in many, many years.
+
+32
+00:03:08,920 --> 00:03:15,760
+It was simultaneously extremely hot in just about every part of the Western United States,
+
+33
+00:03:15,760 --> 00:03:21,560
+with temperatures well into the 100 degrees in California and in many parts of the region.
+
+34
+00:03:21,560 --> 00:03:27,840
+It was what we've referred to as a heat dome that sat over basically the entire Western United States.
+
+35
+00:03:30,000 --> 00:03:36,240
+Then, sweltering Californians were suddenly confronted with another rare event.
+
+36
+00:03:36,240 --> 00:03:44,080
+From 6.30 p.m. on the 14th of August, their electricity was suddenly cut off.
+
+37
+00:03:44,080 --> 00:03:48,920
+It was the first time that California had experienced any types of rotating outages
+
+38
+00:03:48,960 --> 00:03:53,440
+from a shortage of electricity in 20 years.
+
+39
+00:03:53,440 --> 00:04:00,600
+This shortage may seem surprising, as California has invested heavily in green energy generation.
+
+40
+00:04:00,600 --> 00:04:07,080
+In fact, during the spring, they have so much solar power, they export it to neighboring states.
+
+41
+00:04:07,080 --> 00:04:13,640
+California is first and foremost very blessed to have a very significant solar energy resource.
+
+42
+00:04:13,680 --> 00:04:19,040
+We've had over 15,000 megawatts of solar operating on the high-voltage grid,
+
+43
+00:04:19,040 --> 00:04:23,040
+and also behind the meter, a lot of rooftop solar in California.
+
+44
+00:04:25,360 --> 00:04:29,800
+So, with enough solar panels to power nearly every household,
+
+45
+00:04:29,800 --> 00:04:36,200
+why did California run out of electricity during a heat wave, when there was plenty of sunshine?
+
+46
+00:04:36,200 --> 00:04:38,640
+The answer was all in the timing.
+
+47
+00:04:38,640 --> 00:04:43,720
+As the sun went down, power-hungry air-conditioning systems stayed on,
+
+48
+00:04:43,720 --> 00:04:50,160
+so the supply of solar power fell while demand for electricity remained high.
+
+49
+00:04:50,160 --> 00:04:54,960
+In the evenings, California often imports surplus electricity from neighbors,
+
+50
+00:04:54,960 --> 00:04:58,840
+but this time, they couldn't rely on other states.
+
+51
+00:05:00,800 --> 00:05:06,600
+It was so hot in these other areas that they needed that electricity for their own customers
+
+52
+00:05:06,600 --> 00:05:10,840
+and didn't have as much surplus to sell into California.
+
+53
+00:05:10,840 --> 00:05:14,960
+And that put us into a really stressed situation during a time of the day
+
+54
+00:05:14,960 --> 00:05:19,640
+when we simply don't have enough capability to ride through those types of conditions.
+
+55
+00:05:21,760 --> 00:05:25,600
+Planned energy shutdowns were the only solution.
+
+56
+00:05:25,600 --> 00:05:31,160
+The result was hours of blackouts for two days, affecting nearly half a million people.
+
+57
+00:05:32,160 --> 00:05:38,680
+If California could have stored more of the solar power generated during the day to use in the evening,
+
+58
+00:05:38,680 --> 00:05:41,600
+the crisis could have been averted.
+
+59
+00:05:43,160 --> 00:05:48,440
+When solar panels produce more electricity than is being used by homes and businesses,
+
+60
+00:05:48,440 --> 00:05:52,320
+the surplus energy can instead charge batteries.
+
+61
+00:05:52,320 --> 00:05:56,920
+Then, when solar panels are generating less power than is needed,
+
+62
+00:05:57,120 --> 00:05:59,880
+the batteries can discharge their electricity to the grid,
+
+63
+00:05:59,880 --> 00:06:03,200
+making sure there's always enough for everyone.
+
+64
+00:06:04,920 --> 00:06:09,240
+Since the blackouts, Elliot has been investing heavily in batteries.
+
+65
+00:06:09,240 --> 00:06:11,480
+But that won't be enough.
+
+66
+00:06:11,480 --> 00:06:18,080
+Today, the primary battery storage resource on our grid are four-hour lithium-ion batteries,
+
+67
+00:06:18,080 --> 00:06:23,080
+and they are going to continue to grow in scale and scope here in California.
+
+68
+00:06:23,280 --> 00:06:28,800
+But they are not going to be sufficient on their own to carry all of the load of the transformation.
+
+69
+00:06:28,800 --> 00:06:34,280
+The state's capacity has increased tenfold, to 2.5 gigawatts.
+
+70
+00:06:34,280 --> 00:06:38,240
+But Los Angeles alone uses 6.5 gigawatts,
+
+71
+00:06:38,240 --> 00:06:42,760
+and lithium batteries can't provide power for long enough to get through the night.
+
+72
+00:06:42,760 --> 00:06:46,280
+We are going to need longer-duration storage.
+
+73
+00:06:46,280 --> 00:06:48,680
+You want a diversity of supply.
+
+74
+00:06:48,680 --> 00:06:52,880
+You know, you don't want to have all of the energy you need to get through the night.
+
+75
+00:06:52,880 --> 00:06:56,040
+We don't have such a dependence on a single technology.
+
+76
+00:06:57,440 --> 00:07:00,280
+California is ahead of the curve.
+
+77
+00:07:00,280 --> 00:07:04,600
+But all over the world, renewable energy is growing fast.
+
+78
+00:07:04,600 --> 00:07:09,640
+Without a revolution in energy storage, the world faces mass blackouts.
+
+79
+00:07:11,640 --> 00:07:17,240
+Electricity grids need energy storage that is cheaper than fossil fuels to be competitive.
+
+80
+00:07:18,000 --> 00:07:22,840
+They need them to be long-lasting to provide power for days or even weeks.
+
+81
+00:07:24,360 --> 00:07:29,640
+They must also be fast-reacting to respond rapidly when the demand spikes.
+
+82
+00:07:31,240 --> 00:07:36,080
+But above all, they need to store vast amounts of energy
+
+83
+00:07:36,080 --> 00:07:39,400
+to help the world switch over to renewables.
+
+84
+00:07:40,240 --> 00:07:45,120
+One nation that's attempting to build a giant energy storage system is Switzerland.
+
+85
+00:07:46,680 --> 00:07:50,920
+The Alpine country boasts over 600 hydroelectric plants.
+
+86
+00:07:51,920 --> 00:07:55,320
+But this know-how in capturing energy from water
+
+87
+00:07:55,320 --> 00:07:59,000
+is being taken to the next level here at Limon Dam,
+
+88
+00:07:59,000 --> 00:08:02,600
+to build a huge water-powered gravity battery
+
+89
+00:08:02,600 --> 00:08:05,120
+known as a pumped storage plant.
+
+90
+00:08:06,080 --> 00:08:12,200
+Deep inside the mountain, a turbine hole will connect Dam Limon to Lake Mutt,
+
+91
+00:08:12,200 --> 00:08:14,520
+one and a half miles above sea level.
+
+92
+00:08:16,160 --> 00:08:19,920
+A 2,000 feet difference in height between the two reservoirs
+
+93
+00:08:19,920 --> 00:08:22,160
+will allow them to store energy.
+
+94
+00:08:23,160 --> 00:08:26,000
+When there's surplus electricity available,
+
+95
+00:08:26,000 --> 00:08:28,520
+the gravity battery can be charged.
+
+96
+00:08:28,520 --> 00:08:33,440
+But the problem is that the power is not enough to get through the night.
+
+97
+00:08:33,440 --> 00:08:35,920
+The gravity battery can be charged
+
+98
+00:08:35,920 --> 00:08:40,040
+by pumping vast amounts of water upstream to fill up the lake.
+
+99
+00:08:41,560 --> 00:08:45,280
+The gravitational potential energy of the water in the upper lake
+
+100
+00:08:45,280 --> 00:08:48,720
+can be released to generate electricity whenever it's needed.
+
+101
+00:08:50,160 --> 00:08:54,520
+The pumps will then rotate in the opposite direction acting as turbines,
+
+102
+00:08:54,520 --> 00:08:57,640
+generating electricity and sending it to the grid.
+
+103
+00:08:58,960 --> 00:09:02,080
+The engineers aim to generate enough electricity
+
+104
+00:09:02,120 --> 00:09:06,800
+for the Limon Dam to supply up to a million Swiss homes at peak power.
+
+105
+00:09:13,000 --> 00:09:14,960
+In January 2010,
+
+106
+00:09:14,960 --> 00:09:19,680
+energy company AXPO started building one of the biggest batteries in the world.
+
+107
+00:09:21,000 --> 00:09:24,120
+The project would be one of the most ambitious engineering feats
+
+108
+00:09:24,120 --> 00:09:26,760
+ever attempted at such a high altitude.
+
+109
+00:09:27,920 --> 00:09:31,560
+Overseeing the construction of this vast pumped storage plant
+
+110
+00:09:31,560 --> 00:09:34,000
+was project manager Martin Hussler.
+
+111
+00:09:38,520 --> 00:09:41,120
+This was a huge work which has to be done
+
+112
+00:09:41,120 --> 00:09:45,720
+with a maximum of 700 people here and they work together.
+
+113
+00:09:45,720 --> 00:09:47,880
+It was a huge construction site.
+
+114
+00:09:49,160 --> 00:09:52,920
+With no road access permitted to this protected part of the Alps,
+
+115
+00:09:52,920 --> 00:09:54,920
+the engineers had to find a solution
+
+116
+00:09:54,920 --> 00:09:58,560
+to lift all the necessary building equipment to the top of the mountain.
+
+117
+00:09:59,560 --> 00:10:04,080
+So the team built two cable systems, each spanning just under a mile,
+
+118
+00:10:05,600 --> 00:10:08,800
+that could lift the equipment at 10 miles per hour.
+
+119
+00:10:11,040 --> 00:10:13,760
+We had two aerial cableways.
+
+120
+00:10:13,760 --> 00:10:16,480
+The first cableway has a capacity of 40 tonnes
+
+121
+00:10:16,480 --> 00:10:20,280
+and the second cableway has a capacity of 30 tonnes.
+
+122
+00:10:20,280 --> 00:10:24,720
+And all the machinery was taken by the aerial cableways
+
+123
+00:10:24,720 --> 00:10:27,840
+to the Lake Limon and to the Lake Muth.
+
+124
+00:10:28,800 --> 00:10:33,360
+Next, they had to dig through a wall of rock to the centre of the mountain.
+
+125
+00:10:35,040 --> 00:10:39,080
+Boring machines excavated a two-mile long access tunnel
+
+126
+00:10:39,080 --> 00:10:43,360
+through which the team could bring the equipment from the top of the cableway.
+
+127
+00:10:44,040 --> 00:10:47,760
+Then the team used explosives to excavate the caverns,
+
+128
+00:10:50,640 --> 00:10:54,440
+before collecting up the rubble to make concrete for the project.
+
+129
+00:10:58,400 --> 00:11:01,080
+The rocks were excavated from the caverns,
+
+130
+00:11:01,080 --> 00:11:04,800
+were crushed and prepared for the concreting,
+
+131
+00:11:04,800 --> 00:11:07,640
+because this was the main material for the concreting
+
+132
+00:11:07,640 --> 00:11:10,000
+from the liner in the cavern.
+
+133
+00:11:11,000 --> 00:11:16,000
+The builders produced enough concrete to build 700 suburban homes.
+
+134
+00:11:16,000 --> 00:11:19,040
+And even more concrete was needed for the dams.
+
+135
+00:11:19,040 --> 00:11:23,040
+Most of this crushed stone was transported
+
+136
+00:11:23,040 --> 00:11:26,040
+with the aerial cableway to the Lake Muth.
+
+137
+00:11:26,040 --> 00:11:29,200
+And was used for concreting of the Gravitti dam.
+
+138
+00:11:30,720 --> 00:11:34,040
+This structure will be the longest in Switzerland,
+
+139
+00:11:34,040 --> 00:11:37,040
+and it will triple the capacity of the lake.
+
+140
+00:11:37,040 --> 00:11:42,040
+The altitude of the dam is 2,500 metres, approximately,
+
+141
+00:11:42,040 --> 00:11:44,040
+and this is the highest in Europe.
+
+142
+00:11:44,040 --> 00:11:47,040
+So this was also a logistical challenge.
+
+143
+00:11:48,520 --> 00:11:53,040
+The team had to excavate two main caverns out of solid rock,
+
+144
+00:11:53,040 --> 00:11:56,040
+a powerhouse cavern for turbines and generators,
+
+145
+00:11:58,040 --> 00:12:01,040
+and a second cavern to house the transformers.
+
+146
+00:12:03,040 --> 00:12:06,040
+Then they had to line both caverns with concrete
+
+147
+00:12:06,040 --> 00:12:08,040
+and build arches to reinforce the structure
+
+148
+00:12:08,040 --> 00:12:11,040
+to withstand the weight of the mountain above them.
+
+149
+00:12:13,040 --> 00:12:16,040
+The whole plant, with all the tunnels,
+
+150
+00:12:16,040 --> 00:12:20,040
+was approximately 400,000 cubic metres.
+
+151
+00:12:20,040 --> 00:12:26,040
+And as a comparison, our main cavern is approximately 15% larger
+
+152
+00:12:26,040 --> 00:12:30,040
+than the interior volume of the St. Paul's Cathedral in London.
+
+153
+00:12:35,040 --> 00:12:39,040
+The cavern was finally ready for the transformers to be installed.
+
+154
+00:12:39,040 --> 00:12:41,040
+But there was an issue.
+
+155
+00:12:41,040 --> 00:12:44,040
+They weighed over 200 tonnes,
+
+156
+00:12:44,040 --> 00:12:46,040
+which was too heavy for the cableway.
+
+157
+00:12:46,040 --> 00:12:50,040
+The solution was for the engineers to fit a funicular rail system
+
+158
+00:12:50,040 --> 00:12:52,040
+into an access tunnel,
+
+159
+00:12:52,040 --> 00:12:55,040
+which could lift up to 220 tonnes.
+
+160
+00:12:58,040 --> 00:13:03,040
+Then the team built four pits for the turbine and generator units.
+
+161
+00:13:05,040 --> 00:13:08,040
+These would weigh too much for even the funicular,
+
+162
+00:13:08,040 --> 00:13:11,040
+so instead they meticulously assembled them in situ.
+
+163
+00:13:11,040 --> 00:13:14,040
+First came the enormous pump turbines.
+
+164
+00:13:16,040 --> 00:13:18,040
+As these blades rotate,
+
+165
+00:13:18,040 --> 00:13:22,040
+they transform the kinetic energy of the water into rotational energy.
+
+166
+00:13:23,040 --> 00:13:27,040
+The runner has a power of 250 megawatts,
+
+167
+00:13:27,040 --> 00:13:32,040
+and its design has nine blades.
+
+168
+00:13:32,040 --> 00:13:34,040
+And in pumping operation,
+
+169
+00:13:34,040 --> 00:13:38,040
+the runner turns the power of 250 megawatts,
+
+170
+00:13:38,040 --> 00:13:40,040
+and in pumping operation,
+
+171
+00:13:40,040 --> 00:13:43,040
+the runner turns in this direction,
+
+172
+00:13:43,040 --> 00:13:45,040
+and the flow goes through these channels
+
+173
+00:13:45,040 --> 00:13:48,040
+and goes through the Lake Muth to store energy.
+
+174
+00:13:48,040 --> 00:13:52,040
+This allows to fill Lake Muth in about 40 hours.
+
+175
+00:13:52,040 --> 00:13:54,040
+In turbine mode,
+
+176
+00:13:54,040 --> 00:13:57,040
+the water is coming from the Lake Muth,
+
+177
+00:13:57,040 --> 00:13:59,040
+going through these channels,
+
+178
+00:13:59,040 --> 00:14:02,040
+and the water flows through this channel out
+
+179
+00:14:02,040 --> 00:14:04,040
+and is going to the Lake Lehman.
+
+180
+00:14:04,040 --> 00:14:06,040
+And for all four runners,
+
+181
+00:14:06,040 --> 00:14:10,040
+we have a total discharge of 160 cubic metres per second.
+
+182
+00:14:11,040 --> 00:14:15,040
+That's enough to fill four Olympic swimming pools every minute.
+
+183
+00:14:16,040 --> 00:14:19,040
+Finally, the team assembled the generators,
+
+184
+00:14:19,040 --> 00:14:22,040
+each weighing 360 tonnes.
+
+185
+00:14:26,040 --> 00:14:28,040
+To generate power,
+
+186
+00:14:28,040 --> 00:14:32,040
+operators open the valves and water flows into the turbines.
+
+187
+00:14:33,040 --> 00:14:36,040
+The generators convert the rotational energy
+
+188
+00:14:36,040 --> 00:14:38,040
+into electrical energy.
+
+189
+00:14:41,040 --> 00:14:44,040
+The Linth Lehman pumped storage site
+
+190
+00:14:44,040 --> 00:14:47,040
+took 10 years to build,
+
+191
+00:14:47,040 --> 00:14:50,040
+and it came online in 2020.
+
+192
+00:14:51,040 --> 00:14:54,040
+The feeling after we have successfully done the project
+
+193
+00:14:54,040 --> 00:14:56,040
+was that it was great, of course,
+
+194
+00:14:56,040 --> 00:14:58,040
+because this is a huge project.
+
+195
+00:14:58,040 --> 00:15:01,040
+It takes a long time to fulfil all these requirements,
+
+196
+00:15:01,040 --> 00:15:04,040
+and we are still working on it.
+
+197
+00:15:05,040 --> 00:15:10,040
+It can now provide a massive 1 gigawatt of power on demand,
+
+198
+00:15:10,040 --> 00:15:13,040
+the equivalent of a typical nuclear power plant.
+
+199
+00:15:15,040 --> 00:15:18,040
+It is very important to have this pumped storage power plant
+
+200
+00:15:18,040 --> 00:15:21,040
+because we are able to store a large amount
+
+201
+00:15:21,040 --> 00:15:23,040
+of excess electrical energy
+
+202
+00:15:23,040 --> 00:15:26,040
+produced by solar and wind power.
+
+203
+00:15:27,040 --> 00:15:29,040
+The Lehman energy storage plant
+
+204
+00:15:29,040 --> 00:15:31,040
+can provide Switzerland with green power
+
+205
+00:15:31,040 --> 00:15:34,040
+even when the sun or wind drops.
+
+206
+00:15:39,040 --> 00:15:42,040
+Pumped storage gravity batteries like this
+
+207
+00:15:42,040 --> 00:15:45,040
+were first developed here in Switzerland in 1907.
+
+208
+00:15:46,040 --> 00:15:50,040
+Today, they're the leading form of energy storage worldwide,
+
+209
+00:15:50,040 --> 00:15:53,040
+with some of the biggest in the US and China.
+
+210
+00:15:54,040 --> 00:15:56,040
+But they take a long time to build.
+

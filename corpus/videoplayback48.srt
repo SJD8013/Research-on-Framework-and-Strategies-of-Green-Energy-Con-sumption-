@@ -1,0 +1,1044 @@
+1
+00:00:00,000 --> 00:00:03,260
+The question I am most commonly asked about climate change is,
+
+2
+00:00:03,280 --> 00:00:06,320
+should I be optimistic or pessimistic?
+
+3
+00:00:06,840 --> 00:00:08,620
+I've thought about this question a lot.
+
+4
+00:00:08,640 --> 00:00:12,420
+My career has been at the intersection of climate science, technology,
+
+5
+00:00:12,440 --> 00:00:13,940
+policy and industry,
+
+6
+00:00:13,960 --> 00:00:15,740
+mostly working for you,
+
+7
+00:00:15,760 --> 00:00:18,100
+at one point working for a US president,
+
+8
+00:00:18,120 --> 00:00:20,980
+and now as chief scientist and chief carbon wrangler
+
+9
+00:00:21,000 --> 00:00:22,580
+at Carbon Derivation.
+
+10
+00:00:22,600 --> 00:00:25,820
+And I've been working for a US president for a long time,
+
+11
+00:00:25,840 --> 00:00:28,660
+and now as chief scientist and chief carbon wrangler
+
+12
+00:00:29,220 --> 00:00:30,720
+at Carbon Direct.
+
+13
+00:00:30,740 --> 00:00:32,800
+At that intersection,
+
+14
+00:00:32,820 --> 00:00:35,240
+I think about that question in terms of energy flows
+
+15
+00:00:35,260 --> 00:00:37,000
+and carbon abatement options.
+
+16
+00:00:37,020 --> 00:00:40,320
+So I ponder a variant of that question,
+
+17
+00:00:40,340 --> 00:00:45,660
+how much energy should 10 billion people use?
+
+18
+00:00:46,420 --> 00:00:48,560
+I was first prompted to think about this question
+
+19
+00:00:48,580 --> 00:00:51,280
+by the late, great Richard Smalley,
+
+20
+00:00:51,300 --> 00:00:53,640
+nanotechnologist, Nobel Prize-winning chemist,
+
+21
+00:00:53,660 --> 00:00:55,480
+co-discovered buckyballs,
+
+22
+00:00:55,500 --> 00:00:57,080
+total mensch.
+
+23
+00:00:57,080 --> 00:01:00,620
+He gave an important and influential talk
+
+24
+00:01:00,640 --> 00:01:02,660
+almost exactly 20 years ago,
+
+25
+00:01:02,680 --> 00:01:06,940
+in which he laid out the top 10 challenges to humanity.
+
+26
+00:01:06,960 --> 00:01:11,020
+Energy, water, food, poverty, the environment, health,
+
+27
+00:01:11,040 --> 00:01:13,760
+and then said something kind of obvious.
+
+28
+00:01:13,800 --> 00:01:15,840
+All of these are energy challenges.
+
+29
+00:01:17,240 --> 00:01:19,100
+Water is the most straightforward.
+
+30
+00:01:19,120 --> 00:01:22,140
+Three-quarters of the Earth's surface is covered with water.
+
+31
+00:01:22,160 --> 00:01:23,820
+It's too salty to drink or use.
+
+32
+00:01:23,840 --> 00:01:26,480
+The primary cost of desalination is energy.
+
+33
+00:01:27,360 --> 00:01:29,420
+Food. I like food.
+
+34
+00:01:29,440 --> 00:01:32,420
+Eighty percent of the food consumed around the world
+
+35
+00:01:32,440 --> 00:01:33,940
+moves through modern agriculture.
+
+36
+00:01:33,960 --> 00:01:35,700
+That means synthetic fertilizers,
+
+37
+00:01:35,720 --> 00:01:36,860
+combines that harvest,
+
+38
+00:01:36,880 --> 00:01:39,640
+refrigeration shipping their all energy.
+
+39
+00:01:39,680 --> 00:01:40,860
+Climate.
+
+40
+00:01:40,880 --> 00:01:42,100
+That's my day job.
+
+41
+00:01:42,120 --> 00:01:46,100
+How do we go from 54 billion tons of greenhouse gases every year
+
+42
+00:01:46,120 --> 00:01:48,740
+to less than zero very quickly?
+
+43
+00:01:48,760 --> 00:01:50,060
+And so on.
+
+44
+00:01:50,080 --> 00:01:54,060
+Abundant clean energy can make progress against this whole list.
+
+45
+00:01:54,060 --> 00:01:56,840
+So Richard estimated what he thought it would take
+
+46
+00:01:56,860 --> 00:02:01,200
+for 10 billion humans to live more or less like the United States.
+
+47
+00:02:01,220 --> 00:02:05,300
+And his answer was 60 terawatts.
+
+48
+00:02:06,620 --> 00:02:08,800
+Keep that number in your mind, 60.
+
+49
+00:02:08,820 --> 00:02:12,360
+For reference, today the world uses about 26 terawatts of energy,
+
+50
+00:02:12,380 --> 00:02:15,720
+about eight terawatts of that are electricity.
+
+51
+00:02:15,740 --> 00:02:20,320
+Now, the urgency of climate means that we have to,
+
+52
+00:02:20,360 --> 00:02:24,700
+for all of the energy we use today and all future energy,
+
+53
+00:02:24,720 --> 00:02:27,840
+really has to be abundant, sustainable and cheap.
+
+54
+00:02:29,080 --> 00:02:32,540
+Abundant, available where you want it, when you want it.
+
+55
+00:02:32,560 --> 00:02:33,980
+Everybody should have energy,
+
+56
+00:02:34,000 --> 00:02:35,860
+including the three billion people
+
+57
+00:02:35,880 --> 00:02:39,720
+who use less electricity than my refrigerator uses.
+
+58
+00:02:39,760 --> 00:02:42,500
+However, it should also be sustainable.
+
+59
+00:02:42,520 --> 00:02:44,460
+We can't emit a lot of greenhouse gases.
+
+60
+00:02:44,480 --> 00:02:46,040
+We can't trash nature.
+
+61
+00:02:47,240 --> 00:02:50,080
+Ideally, it's cheap.
+
+62
+00:02:50,080 --> 00:02:51,820
+A lot cheaper than today.
+
+63
+00:02:51,840 --> 00:02:54,100
+Maybe half or a third of what the US pays,
+
+64
+00:02:54,120 --> 00:02:57,600
+that would be $20 a megawatt hour or a dollar a gigajoule.
+
+65
+00:02:58,440 --> 00:03:02,660
+And remember, it's energy, not electricity.
+
+66
+00:03:02,680 --> 00:03:05,620
+We also need heat for heavy industry.
+
+67
+00:03:05,640 --> 00:03:06,940
+We need clean fuels,
+
+68
+00:03:06,960 --> 00:03:09,880
+things like clean hydrogen or sustainable aviation fuels.
+
+69
+00:03:11,120 --> 00:03:13,440
+Well, that seems hard.
+
+70
+00:03:14,600 --> 00:03:15,840
+And it is.
+
+71
+00:03:16,480 --> 00:03:18,260
+But if you know that's what you need
+
+72
+00:03:18,260 --> 00:03:20,840
+or what you want, abundant, sustainable, cheap energy,
+
+73
+00:03:20,860 --> 00:03:23,040
+we have a new question to ponder.
+
+74
+00:03:23,060 --> 00:03:26,700
+How do we get 60 terawatts of that to 10 billion people?
+
+75
+00:03:27,860 --> 00:03:30,240
+Well, the good news is every day the Earth receives
+
+76
+00:03:30,260 --> 00:03:34,760
+163,000 terawatts of energy from the Sun.
+
+77
+00:03:34,780 --> 00:03:36,800
+About half of that bounces back to space,
+
+78
+00:03:36,820 --> 00:03:40,880
+but about 80,000 terawatts arrive at the Earth in a form we can use.
+
+79
+00:03:40,900 --> 00:03:42,960
+For example, the air, land and oceans
+
+80
+00:03:42,980 --> 00:03:48,020
+convert some of that into about 870 terawatts of wind.
+
+81
+00:03:48,020 --> 00:03:50,440
+These are bigger numbers than 60.
+
+82
+00:03:50,460 --> 00:03:52,880
+And we've got more than solar and wind.
+
+83
+00:03:52,900 --> 00:03:55,320
+We have geothermal, we have hydro, we have nuclear,
+
+84
+00:03:55,340 --> 00:03:57,280
+there's other kinds of clean energies.
+
+85
+00:03:57,300 --> 00:04:01,220
+And some of the best resources are, in fact, in the Global South.
+
+86
+00:04:01,980 --> 00:04:05,520
+These places are not simply future climate victims.
+
+87
+00:04:05,540 --> 00:04:09,160
+These places are latent energy superpowers.
+
+88
+00:04:09,180 --> 00:04:11,980
+And we've made some good starts.
+
+89
+00:04:12,660 --> 00:04:13,920
+Let's look at Chile.
+
+90
+00:04:13,940 --> 00:04:16,240
+Blessed with abundant hydro, solar and wind,
+
+91
+00:04:16,240 --> 00:04:19,020
+they can make green electrons on demand.
+
+92
+00:04:19,040 --> 00:04:23,060
+A lot of those green electrons are going to get turned into hydrogen and ammonia,
+
+93
+00:04:23,080 --> 00:04:25,460
+the key ingredient for fertilizer,
+
+94
+00:04:25,480 --> 00:04:26,740
+itself a good fuel,
+
+95
+00:04:26,760 --> 00:04:29,700
+and a great way to move clean energy around the world.
+
+96
+00:04:29,720 --> 00:04:34,140
+Now, Chile has prioritized using these green electrons and hydrogen
+
+97
+00:04:34,160 --> 00:04:36,820
+to decarbonize its own grid
+
+98
+00:04:36,840 --> 00:04:40,380
+and for domestic energy use for things like mining.
+
+99
+00:04:40,400 --> 00:04:42,260
+They are also building infrastructure.
+
+100
+00:04:42,280 --> 00:04:46,060
+They're building up the grid and ports for trade and commerce.
+
+101
+00:04:46,060 --> 00:04:50,240
+This prioritization, this emphasis on infrastructure,
+
+102
+00:04:50,260 --> 00:04:53,120
+is the difference between a neocolonial economy
+
+103
+00:04:53,140 --> 00:04:56,480
+and a new economy built on abundance.
+
+104
+00:04:56,500 --> 00:04:58,660
+Let's go to Kenya,
+
+105
+00:04:58,700 --> 00:05:03,160
+home of the second most productive wind farm on earth in Lake Turkana,
+
+106
+00:05:03,180 --> 00:05:06,760
+home of the second largest geothermal program on earth,
+
+107
+00:05:06,780 --> 00:05:09,680
+and future home of the Great Carbon Valley,
+
+108
+00:05:09,700 --> 00:05:11,920
+where this abundant, sustainable, cheap energy
+
+109
+00:05:11,940 --> 00:05:16,040
+will create whole new industries and pull CO2 out of the sky.
+
+110
+00:05:16,060 --> 00:05:18,200
+Now, those are good starts,
+
+111
+00:05:18,220 --> 00:05:20,360
+but we have far, far to go.
+
+112
+00:05:20,380 --> 00:05:22,680
+Hashtag we need more.
+
+113
+00:05:22,700 --> 00:05:26,040
+Specifically, we need new investment vehicles
+
+114
+00:05:26,060 --> 00:05:30,000
+and we need development mechanisms that recognize the opportunity of abundance
+
+115
+00:05:30,020 --> 00:05:33,940
+as opposed to being built on the scarcities of the past.
+
+116
+00:05:33,980 --> 00:05:36,360
+My favorite example, Namibia,
+
+117
+00:05:36,380 --> 00:05:38,480
+a young, rapidly growing nation
+
+118
+00:05:38,500 --> 00:05:41,760
+full of promise, one of the very driest places on earth.
+
+119
+00:05:41,780 --> 00:05:45,120
+Namibia has excellent solar and wind resources,
+
+120
+00:05:45,120 --> 00:05:47,100
+in particular in the Southwest.
+
+121
+00:05:47,120 --> 00:05:52,260
+Unsurprisingly, a giant $10 billion project is bouldering along
+
+122
+00:05:52,280 --> 00:05:55,420
+that will land 3,000 megawatts of solar on the ground,
+
+123
+00:05:55,440 --> 00:05:57,300
+3,000 megawatts of wind,
+
+124
+00:05:57,320 --> 00:05:59,700
+that will feed 3,000 megawatts of electrolyzers.
+
+125
+00:05:59,720 --> 00:06:03,700
+That will make clean hydrogen and ammonia for export to Europe.
+
+126
+00:06:03,720 --> 00:06:06,460
+And European countries and European industries
+
+127
+00:06:06,480 --> 00:06:09,080
+are providing the long-term off-takes.
+
+128
+00:06:10,080 --> 00:06:14,540
+In addition, the port of Luteritz is getting an upgrade,
+
+129
+00:06:14,540 --> 00:06:18,080
+and there's going to be jobs and wealth creation in Namibia.
+
+130
+00:06:18,100 --> 00:06:19,380
+I love this project.
+
+131
+00:06:20,260 --> 00:06:21,600
+What's that to like?
+
+132
+00:06:21,620 --> 00:06:23,440
+Namibia gets wealth and jobs,
+
+133
+00:06:23,460 --> 00:06:26,300
+Europe gets clean, secure energy supplies.
+
+134
+00:06:27,300 --> 00:06:29,540
+Still, something's off.
+
+135
+00:06:31,980 --> 00:06:33,080
+That's it.
+
+136
+00:06:33,100 --> 00:06:36,820
+This project is 10 times bigger than Namibia's whole grid.
+
+137
+00:06:38,060 --> 00:06:40,520
+And this project will not substantially build out
+
+138
+00:06:40,540 --> 00:06:43,400
+the infrastructure or energy access.
+
+139
+00:06:43,400 --> 00:06:47,320
+No refrigerators, no new courses in nation.
+
+140
+00:06:47,360 --> 00:06:49,420
+Now, again, this is a great project,
+
+141
+00:06:49,440 --> 00:06:51,300
+but how can we do even better?
+
+142
+00:06:51,320 --> 00:06:53,100
+Not just here, but everywhere,
+
+143
+00:06:53,120 --> 00:06:56,960
+how do we harness abundant, sustainable, cheap energy for all?
+
+144
+00:06:57,720 --> 00:07:02,420
+Well, there's three ingredients to that bouillabaisse,
+
+145
+00:07:02,440 --> 00:07:05,100
+and if you plan to harvest abundance,
+
+146
+00:07:05,120 --> 00:07:06,820
+you act differently in each.
+
+147
+00:07:06,840 --> 00:07:10,120
+First out of the gate, infrastructure.
+
+148
+00:07:10,160 --> 00:07:14,860
+We need transmission lines, roads, ports, railroads,
+
+149
+00:07:14,880 --> 00:07:16,100
+fueling stations.
+
+150
+00:07:16,120 --> 00:07:20,820
+We're not moving bits, we're moving molecules and electrons.
+
+151
+00:07:20,840 --> 00:07:24,420
+We need this infrastructure to get electricity to the people of Namibia
+
+152
+00:07:24,440 --> 00:07:28,160
+and to get clean fuels out of ports like Mombasa or Cartagena.
+
+153
+00:07:29,040 --> 00:07:33,240
+These projects take time, money and people.
+
+154
+00:07:33,280 --> 00:07:35,260
+We need to develop the human capital
+
+155
+00:07:35,280 --> 00:07:38,140
+as part of these investment projects for decades.
+
+156
+00:07:38,140 --> 00:07:40,720
+Because remember, children, for the rest of our lives,
+
+157
+00:07:40,740 --> 00:07:42,740
+every week is Infrastructure Week.
+
+158
+00:07:44,980 --> 00:07:47,960
+Second out of the gate, innovation.
+
+159
+00:07:47,980 --> 00:07:50,920
+We need much more energy in many places, much cheaper.
+
+160
+00:07:50,940 --> 00:07:53,040
+That's an innovation agenda.
+
+161
+00:07:53,060 --> 00:07:56,880
+Now, all of you are familiar with the profound and rapid decreases
+
+162
+00:07:56,900 --> 00:07:59,880
+in cost associated with solar photovoltaics.
+
+163
+00:07:59,900 --> 00:08:03,320
+That was a combination of sustained investment in innovation
+
+164
+00:08:03,340 --> 00:08:05,800
+plus market-aligning policies
+
+165
+00:08:05,820 --> 00:08:07,920
+plus mass manufacturing.
+
+166
+00:08:07,960 --> 00:08:10,620
+For solar, that was the United States, Germany, China
+
+167
+00:08:10,640 --> 00:08:12,800
+and others acting together.
+
+168
+00:08:12,840 --> 00:08:15,780
+Well, if that's the recipe, we can do that again.
+
+169
+00:08:15,800 --> 00:08:17,980
+We're already doing it with electric vehicles
+
+170
+00:08:18,000 --> 00:08:19,580
+and clean hydrogen production.
+
+171
+00:08:19,600 --> 00:08:22,580
+We can certainly do it by turning electricity into fuels
+
+172
+00:08:22,600 --> 00:08:24,780
+and pulling CO2 out of the sky.
+
+173
+00:08:24,800 --> 00:08:26,660
+In fact, the CO2 and clean hydrogen
+
+174
+00:08:26,680 --> 00:08:30,900
+will be the next generation of sustainable maritime and aviation fuels.
+
+175
+00:08:30,920 --> 00:08:34,500
+We can go way farther with solar, with perovskites,
+
+176
+00:08:34,520 --> 00:08:36,980
+with multi-exciton technologies like super molecules.
+
+177
+00:08:36,980 --> 00:08:39,340
+We can double or even triple the output.
+
+178
+00:08:40,460 --> 00:08:42,100
+We just had fusion!
+
+179
+00:08:43,540 --> 00:08:44,980
+In California!
+
+180
+00:08:46,900 --> 00:08:52,060
+Now, to harness that abundance, an objective should be cost reduction.
+
+181
+00:08:52,100 --> 00:08:54,640
+Maybe 50 or even 80 percent cost reduction.
+
+182
+00:08:54,660 --> 00:08:57,000
+And those objectives should be part of the goals
+
+183
+00:08:57,020 --> 00:08:59,760
+of the institutions that run innovation.
+
+184
+00:08:59,780 --> 00:09:04,080
+For example, the US Department of Energy's EarthShot programs.
+
+185
+00:09:04,100 --> 00:09:05,100
+Third,
+
+186
+00:09:06,100 --> 00:09:07,320
+investment.
+
+187
+00:09:07,340 --> 00:09:10,600
+Specifically, we need to move away from single-project finance
+
+188
+00:09:10,620 --> 00:09:12,680
+to more systemic investment mechanisms,
+
+189
+00:09:12,700 --> 00:09:15,240
+one that reimagined risk across multiple projects,
+
+190
+00:09:15,260 --> 00:09:18,000
+multiple investment cycles and multiple years.
+
+191
+00:09:18,020 --> 00:09:21,540
+Some of the goals of the Audacious and Overdue Bridgetown initiative.
+
+192
+00:09:22,700 --> 00:09:26,920
+In addition, the full value chain should be part of the investment thesis.
+
+193
+00:09:26,940 --> 00:09:29,160
+Revenues come from many sources,
+
+194
+00:09:29,180 --> 00:09:33,800
+including the infrastructure itself, the equipment sales,
+
+195
+00:09:33,960 --> 00:09:38,320
+the new products and the improvements for health and welfare.
+
+196
+00:09:39,040 --> 00:09:41,140
+Global positive investment,
+
+197
+00:09:41,160 --> 00:09:44,460
+global positive growth that yields solid returns.
+
+198
+00:09:44,480 --> 00:09:46,380
+Now, in the case of Chile,
+
+199
+00:09:46,400 --> 00:09:48,020
+Japan is a key partner,
+
+200
+00:09:48,040 --> 00:09:50,620
+and Japanese firms will make money on turbines,
+
+201
+00:09:50,640 --> 00:09:53,220
+electrolyzers, ships,
+
+202
+00:09:53,240 --> 00:09:55,040
+infrastructure, debt.
+
+203
+00:09:56,240 --> 00:09:59,700
+Now, one green hydrogen project is not enough money to do that.
+
+204
+00:09:59,720 --> 00:10:03,420
+You need, you know, to rebuild shipyards
+
+205
+00:10:03,460 --> 00:10:05,960
+and supply chains, you need more than one project.
+
+206
+00:10:05,980 --> 00:10:10,560
+So the Japanese government has, in fact, backed dozens of projects.
+
+207
+00:10:10,580 --> 00:10:13,360
+And these are anchored by bilateral agreements
+
+208
+00:10:13,380 --> 00:10:18,220
+between Chile and Japan that include long-term off-takes.
+
+209
+00:10:18,260 --> 00:10:20,920
+Multiple projects and long-term off-takes
+
+210
+00:10:20,940 --> 00:10:24,160
+change the value propositions for both countries.
+
+211
+00:10:24,180 --> 00:10:27,560
+You're not feeding a set of shareholders, you're feeding two nations.
+
+212
+00:10:27,580 --> 00:10:30,840
+And Chile has maintained its commitment to this now
+
+213
+00:10:30,840 --> 00:10:33,120
+through three successive governments.
+
+214
+00:10:34,360 --> 00:10:36,860
+So let's go back to Namibia.
+
+215
+00:10:36,880 --> 00:10:38,780
+Here's the grid today.
+
+216
+00:10:38,800 --> 00:10:42,100
+Instead of conventional project finance for one project,
+
+217
+00:10:42,120 --> 00:10:46,620
+what would a $100 billion set of projects look like?
+
+218
+00:10:46,640 --> 00:10:50,360
+Well, for starters, you'd sure have to build out the grid a lot.
+
+219
+00:10:51,400 --> 00:10:54,500
+You'd have to add solar and wind, maybe supersize some projects,
+
+220
+00:10:54,520 --> 00:10:56,380
+maybe add some hydropower.
+
+221
+00:10:56,400 --> 00:10:58,980
+Instead of temporary construction jobs and literates,
+
+222
+00:10:59,020 --> 00:11:02,120
+you'd have a permanent construction industry there.
+
+223
+00:11:02,140 --> 00:11:04,760
+And you'd be building electrolyzers all over Namibia.
+
+224
+00:11:04,780 --> 00:11:08,600
+That would anchor supply chains across Sub-Saharan Africa
+
+225
+00:11:08,620 --> 00:11:11,400
+and train a generation of workers.
+
+226
+00:11:11,420 --> 00:11:14,000
+That would be big enough for desalination,
+
+227
+00:11:14,020 --> 00:11:16,720
+bringing fresh water to the desert and to the communities
+
+228
+00:11:16,740 --> 00:11:18,040
+and to the new industries.
+
+229
+00:11:18,060 --> 00:11:22,080
+Big enough for hospitals, universities, regional logistics hubs.
+
+230
+00:11:22,100 --> 00:11:25,160
+Big enough to encourage good governance.
+
+231
+00:11:25,200 --> 00:11:29,420
+And best of all, low-cost clean fertilizer
+
+232
+00:11:29,440 --> 00:11:31,260
+that could be used to make food in Namibia
+
+233
+00:11:31,280 --> 00:11:33,420
+sold there and to its neighbors.
+
+234
+00:11:33,440 --> 00:11:38,500
+In effect, Namibia could be a global anchor for food and fuel.
+
+235
+00:11:38,520 --> 00:11:41,620
+And the investors would get a solid return.
+
+236
+00:11:41,640 --> 00:11:44,960
+Now, that's a future to be optimistic about.
+
+237
+00:11:45,000 --> 00:11:46,900
+Because let's be honest.
+
+238
+00:11:46,920 --> 00:11:49,420
+Whether I'm optimistic or not,
+
+239
+00:11:49,440 --> 00:11:50,920
+the work looks the same.
+
+240
+00:11:51,920 --> 00:11:56,900
+So, let's reimagine that first question.
+
+241
+00:11:56,920 --> 00:11:59,700
+It doesn't matter whether I'm optimistic or you're optimistic.
+
+242
+00:11:59,720 --> 00:12:01,720
+It matters if we're optimistic.
+
+243
+00:12:03,840 --> 00:12:05,700
+Collective action, building together,
+
+244
+00:12:05,720 --> 00:12:08,140
+is what makes the difficult possible
+
+245
+00:12:08,160 --> 00:12:11,680
+and nourishes the soul through mission and purpose.
+
+246
+00:12:12,840 --> 00:12:15,680
+And we have a lot to be optimistic about.
+
+247
+00:12:16,520 --> 00:12:20,100
+Infrastructure, innovation and investment
+
+248
+00:12:20,220 --> 00:12:24,320
+are commitments to the future anchored in optimism.
+
+249
+00:12:24,340 --> 00:12:27,060
+We also have the tools and tech we need.
+
+250
+00:12:27,980 --> 00:12:29,300
+We know what to do.
+
+251
+00:12:30,700 --> 00:12:34,400
+And we can act not out of anger or fear,
+
+252
+00:12:34,420 --> 00:12:37,280
+but out of generosity and common purpose,
+
+253
+00:12:37,300 --> 00:12:39,840
+bringing aspiration and humility together.
+
+254
+00:12:39,860 --> 00:12:44,480
+We're going to build a thriving, vibrant, exciting world
+
+255
+00:12:44,500 --> 00:12:47,520
+full of generosity and full of potential
+
+256
+00:12:47,520 --> 00:12:49,820
+that's going to be built on the back of infrastructure,
+
+257
+00:12:49,840 --> 00:12:51,860
+innovation and investment
+
+258
+00:12:51,880 --> 00:12:55,900
+that will harness the abundant, sustainable, cheap energy
+
+259
+00:12:55,920 --> 00:12:58,200
+that is our planet's endowment.
+
+260
+00:12:59,440 --> 00:13:00,660
+Thank you.
+
+261
+00:13:00,660 --> 00:13:02,020
+Thank you.
+

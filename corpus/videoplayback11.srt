@@ -1,0 +1,280 @@
+1
+00:00:00,000 --> 00:00:12,040
+No matter how we make electricity, it takes up space.
+
+2
+00:00:12,040 --> 00:00:17,680
+Electricity from coal requires mines and plants to burn it, and convert the heat into
+
+3
+00:00:17,680 --> 00:00:18,840
+electricity.
+
+4
+00:00:18,840 --> 00:00:24,120
+Nuclear power takes uranium mines, facilities to refine the uranium, a reactor, and a
+
+5
+00:00:24,120 --> 00:00:27,400
+place to store the spent fuel safely.
+
+6
+00:00:27,400 --> 00:00:31,200
+Nuclear energy needs wind turbines or solar panels.
+
+7
+00:00:31,200 --> 00:00:34,040
+How much space depends on the power source.
+
+8
+00:00:34,040 --> 00:00:39,360
+Say you wanted to power a 10-watt light bulb with fossil fuels like coal.
+
+9
+00:00:39,360 --> 00:00:44,160
+Fossil fuels can produce up to 2,000 watts per square meter, so it would only take
+
+10
+00:00:44,160 --> 00:00:48,820
+a credit card-sized chunk of land to power the light bulb.
+
+11
+00:00:48,820 --> 00:00:52,680
+With nuclear power, you might only need an area about the size of the palms of
+
+12
+00:00:52,680 --> 00:00:53,680
+your hands.
+
+13
+00:00:53,880 --> 00:00:59,720
+With solar power, you need at least 0.3 square meters of land, twice the size of a
+
+14
+00:00:59,720 --> 00:01:01,840
+cafeteria tray.
+
+15
+00:01:01,840 --> 00:01:06,800
+Wind power would take roughly seven square meters, about half the size of a parking
+
+16
+00:01:06,800 --> 00:01:09,720
+space, to power the bulb.
+
+17
+00:01:09,720 --> 00:01:14,680
+When you consider the space needed to power cities, countries, and the whole world,
+
+18
+00:01:14,680 --> 00:01:16,080
+it adds up fast.
+
+19
+00:01:16,080 --> 00:01:20,940
+Today, the world uses 3 trillion watts of electricity.
+
+20
+00:01:20,940 --> 00:01:25,940
+To power the entire world with only fossil fuels, you'd need at least about
+
+21
+00:01:25,940 --> 00:01:31,940
+1,200 square kilometers of space, roughly the area of Grand Bahama Island.
+
+22
+00:01:31,940 --> 00:01:36,220
+With nuclear energy, you'd need almost four times as much space at a minimum,
+
+23
+00:01:36,220 --> 00:01:41,660
+roughly 4,000 square kilometers, a little less than the area of Delaware.
+
+24
+00:01:41,660 --> 00:01:46,380
+With solar, you'd need at least 95,000 square kilometers, approximately the
+
+25
+00:01:46,380 --> 00:01:48,380
+area of South Korea.
+
+26
+00:01:48,380 --> 00:01:53,820
+With wind power, you'd need 2 million, about the area of Mexico.
+
+27
+00:01:53,820 --> 00:01:57,820
+For each power source, there's variability in how much power it can generate per
+
+28
+00:01:57,820 --> 00:02:02,580
+square meter, but these numbers give us a general sense of the space needed.
+
+29
+00:02:02,580 --> 00:02:07,900
+Of course, building energy infrastructure in a desert, a rainforest, a town, or
+
+30
+00:02:07,900 --> 00:02:11,740
+even in the ocean are completely different prospects.
+
+31
+00:02:11,740 --> 00:02:17,580
+And energy sources monopolize the space they occupy to very different extents.
+
+32
+00:02:17,580 --> 00:02:19,180
+Think wind power.
+
+33
+00:02:19,180 --> 00:02:24,020
+Wind turbines need to be spread out, sometimes half a kilometer apart, so that
+
+34
+00:02:24,020 --> 00:02:28,580
+the turbulence from one turbine doesn't reduce the efficiency of the others.
+
+35
+00:02:28,580 --> 00:02:34,700
+So much of the land needed to generate wind power is still available for other uses.
+
+36
+00:02:34,700 --> 00:02:38,420
+But the baseline amount of space still matters, because cities and other
+
+37
+00:02:38,420 --> 00:02:43,140
+densely populated areas have high electricity demands, and space near them
+
+38
+00:02:43,140 --> 00:02:44,940
+is often limited.
+
+39
+00:02:44,940 --> 00:02:48,940
+Our current power infrastructure works best when electricity is generated
+
+40
+00:02:48,940 --> 00:02:53,540
+where and when it's needed, rather than being stored or sent across long
+
+41
+00:02:53,540 --> 00:02:55,100
+distances.
+
+42
+00:02:55,100 --> 00:02:59,100
+Still, space demands are only part of the equation.
+
+43
+00:02:59,100 --> 00:03:04,220
+As of 2020, two-thirds of our electricity comes from fossil fuels.
+
+44
+00:03:04,220 --> 00:03:09,580
+Every year, electricity generation is responsible for about 27% of the more
+
+45
+00:03:09,580 --> 00:03:14,100
+than 50 billion tons of greenhouse gases we add to the atmosphere,
+
+46
+00:03:14,100 --> 00:03:17,580
+accelerating climate change and all its harms.
+
+47
+00:03:17,580 --> 00:03:22,300
+So although fossil fuels require the least space of our existing technologies,
+
+48
+00:03:22,300 --> 00:03:25,700
+we can't continue to rely on them.
+
+49
+00:03:25,700 --> 00:03:28,060
+Cost is another consideration.
+
+50
+00:03:28,060 --> 00:03:32,220
+Nuclear plants don't emit greenhouse gases and don't require much space,
+
+51
+00:03:32,220 --> 00:03:35,820
+but they're way more expensive to build than solar panels or wind
+
+52
+00:03:35,820 --> 00:03:38,940
+turbines and have waste to deal with.
+
+53
+00:03:38,940 --> 00:03:43,740
+Renewables have almost no marginal costs, unlike with plants powered by
+
+54
+00:03:43,740 --> 00:03:48,820
+fossil fuels, you don't need to keep purchasing fuel to generate electricity.
+
+55
+00:03:48,820 --> 00:03:52,820
+But you do need lots of wind and sunlight, which are more available in
+
+56
+00:03:52,820 --> 00:03:55,780
+some places than others.
+
+57
+00:03:55,780 --> 00:03:59,540
+No single approach will be the best option to power the entire world
+
+58
+00:03:59,540 --> 00:04:02,580
+while eliminating harmful greenhouse gas emissions.
+
+59
+00:04:02,580 --> 00:04:06,260
+For some places, nuclear power might be the best option for replacing
+
+60
+00:04:06,260 --> 00:04:07,420
+fossil fuels.
+
+61
+00:04:07,420 --> 00:04:11,900
+Others, like the US, have the natural resources to get most or all
+
+62
+00:04:11,900 --> 00:04:14,740
+of their electricity from renewables.
+
+63
+00:04:14,740 --> 00:04:19,300
+And across the board, we should be working to make our power sources better,
+
+64
+00:04:19,300 --> 00:04:23,820
+safer in the case of nuclear, and easier to store and transport
+
+65
+00:04:23,820 --> 00:04:27,020
+in the case of renewables.
+
+66
+00:04:27,020 --> 00:04:30,620
+OK, so that's how much space we need to power the world,
+
+67
+00:04:30,620 --> 00:04:33,780
+but exactly how much electricity do we need?
+
+68
+00:04:33,780 --> 00:04:36,140
+Find out with this video.
+
+69
+00:04:36,140 --> 00:04:39,980
+Or watch this video to learn how boring old cement
+
+70
+00:04:39,980 --> 00:04:44,660
+might just be a superhero in disguise, ready to save the world.
+

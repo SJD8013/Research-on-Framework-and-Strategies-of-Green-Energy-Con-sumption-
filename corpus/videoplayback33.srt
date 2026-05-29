@@ -1,0 +1,184 @@
+1
+00:00:00,000 --> 00:00:06,560
+The UK government once returned to be a clean energy superpower generating 95% of its electricity
+
+2
+00:00:06,560 --> 00:00:13,280
+from low carbon sources by 2030. But can it be a solar superpower too? Despite its infamously
+
+3
+00:00:13,280 --> 00:00:18,560
+gloomy weather, the UK believes it can generate nearly a quarter of low carbon electricity
+
+4
+00:00:18,560 --> 00:00:22,880
+from the sun in what it's calling an ambitious but achievable target.
+
+5
+00:00:22,880 --> 00:00:25,360
+Stuart Smith filed this report for CNA from London.
+
+6
+00:00:25,360 --> 00:00:34,080
+2025 has been the brightest year for British solar power on record. A particularly sunny year,
+
+7
+00:00:34,080 --> 00:00:38,880
+combined with multiple new solar arrays, meant that at one point in May,
+
+8
+00:00:38,880 --> 00:00:42,880
+40% of the country's electricity came straight from the sun.
+
+9
+00:00:43,520 --> 00:00:48,560
+I don't want to say climate change is a good thing, but it has meant we get slightly drier
+
+10
+00:00:48,560 --> 00:00:53,600
+weather, fewer cloudy days, so it is increasing the yields. I think the other big
+
+11
+00:00:53,920 --> 00:00:58,000
+thing is we've reduced the amount of air pollution in the UK quite rapidly,
+
+12
+00:00:58,000 --> 00:01:05,040
+so improvement in vehicles and also this reduction in the emissions from ships in the North Sea
+
+13
+00:01:05,760 --> 00:01:08,720
+means the skies are clearer than they have been for decades.
+
+14
+00:01:09,360 --> 00:01:14,640
+Even on a day like this, in November, solar power still meets around a fifth of UK
+
+15
+00:01:14,640 --> 00:01:20,560
+electricity demand. Wind power makes up most of the rest and natural gas, the only fossil
+
+16
+00:01:20,560 --> 00:01:24,800
+fuel being burned for electricity today, makes up around just 4%.
+
+17
+00:01:25,840 --> 00:01:31,600
+But this mix varies throughout the day. By the afternoon, the sun was back behind the clouds
+
+18
+00:01:31,600 --> 00:01:37,840
+and natural gas ramped up to meet demand. It increases even more at night. And so,
+
+19
+00:01:37,840 --> 00:01:44,400
+in the end, on average, solar only provides 6% of Britain's total energy production a year.
+
+20
+00:01:44,400 --> 00:01:48,320
+The proposed solution is more batteries to store that power
+
+21
+00:01:48,320 --> 00:01:53,680
+and more solar panels to capture as much as possible when the sun is shining.
+
+22
+00:01:53,680 --> 00:01:58,800
+We're in the midst of a second boom of solar at the moment. First one was in the early 2010s
+
+23
+00:01:58,800 --> 00:02:06,320
+and now solar is really, well, accelerating like never before within the UK. Developers
+
+24
+00:02:06,320 --> 00:02:13,120
+are just urging grids, planning authorities to let them connect, let them build as quickly
+
+25
+00:02:13,120 --> 00:02:20,640
+as possible. The country can currently capture up to 20 gigawatts under perfectly sunny conditions.
+
+26
+00:02:20,640 --> 00:02:27,200
+The target by 2030 is to be able to capture at least 45 gigawatts, enough to power nine
+
+27
+00:02:27,200 --> 00:02:33,600
+million homes. But the UK's electricity grid is at capacity with a huge list of projects
+
+28
+00:02:33,600 --> 00:02:37,280
+waiting to be greenlit. The capacity of assets currently looking to connect to the
+
+29
+00:02:37,280 --> 00:02:42,400
+network is in the range of 700 gigawatts. For context, that is equal to the size of
+
+30
+00:02:42,400 --> 00:02:46,880
+the existing network in the country. So in effect, if we are going to be meeting the
+
+31
+00:02:46,880 --> 00:02:51,520
+targets, we are going to have to double the size of our networks. As well as implementing
+
+32
+00:02:51,520 --> 00:02:57,040
+huge infrastructure upgrades, in effect, this means terminating so-called zombie projects
+
+33
+00:02:57,040 --> 00:03:02,560
+that have stalled and prioritising the ones already good to go. It also means taking
+
+34
+00:03:02,560 --> 00:03:09,440
+seriously a new speculative option that has finally become feasible, solar power from space.
+
+35
+00:03:09,520 --> 00:03:14,480
+It's really for decades been considered technically viable but just too expensive
+
+36
+00:03:14,480 --> 00:03:21,520
+and that's because a high percentage of the capital cost is launch, launching this stuff.
+
+37
+00:03:21,520 --> 00:03:24,880
+And over the last eight years, the cost of launch has really come down.
+
+38
+00:03:25,680 --> 00:03:30,800
+The sun always shines in space and so an array of solar panels orbiting the earth is
+
+39
+00:03:30,800 --> 00:03:36,720
+in near perpetual sunlight providing predictable power which can be directed towards any point
+
+40
+00:03:36,800 --> 00:03:42,240
+of need in the country, or indeed the world. If you put a solar panel into space where
+
+41
+00:03:42,240 --> 00:03:47,120
+it can see the sun the whole time, it's generating about 13 times the amount of
+
+42
+00:03:47,120 --> 00:03:50,800
+energy that that same panel does on earth because there's no atmosphere, no weather.
+
+43
+00:03:50,800 --> 00:03:56,240
+The first prototype is due to be up by 2030 with commercial operations five years later.
+
+44
+00:03:56,240 --> 00:04:00,800
+And although the technology is still in its relative infancy, advocates say the
+
+45
+00:04:00,800 --> 00:04:06,240
+potential benefits could make panels in space the final frontier for solar generation.
+
+46
+00:04:06,240 --> 00:04:09,040
+For CNA, I'm Stuart Smith in West Sussex.
+

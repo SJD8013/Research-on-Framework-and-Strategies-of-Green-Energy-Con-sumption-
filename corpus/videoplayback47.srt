@@ -1,0 +1,476 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hey guys, I'm Stuart. In this video I want to talk about the term green energy that we often hear
+
+2
+00:00:06,000 --> 00:00:10,440
+but we don't always understand. Why is it green and why does everyone talk about it so much?
+
+3
+00:00:10,720 --> 00:00:14,640
+I'll go over the different types of green energy, what's good about them,
+
+4
+00:00:14,680 --> 00:00:20,000
+what's not good about them, and talk about how it literally might save us in the next few decades.
+
+5
+00:00:20,800 --> 00:00:26,860
+First of all, let's define the term green energy. It is energy that is first renewable,
+
+6
+00:00:26,940 --> 00:00:32,620
+which means it is derived from infinite sources such as the sun, wind, water flow, or even the
+
+7
+00:00:32,620 --> 00:00:38,300
+warmth of the earth. Second, it's clean. It doesn't produce greenhouse gas emissions or
+
+8
+00:00:38,300 --> 00:00:43,260
+hurt the environment, which is why it's called green in the first place. Green energy doesn't
+
+9
+00:00:43,260 --> 00:00:49,340
+have to be renewable though. Nuclear power is considered clean, but the material for it is
+
+10
+00:00:49,340 --> 00:00:55,420
+limited. Renewable energy, on the other hand, is not always clean. For example, large
+
+11
+00:00:55,500 --> 00:01:00,780
+hydropower plants can damage the environment severely. So what are the main types of green
+
+12
+00:01:00,780 --> 00:01:07,180
+energy? Scientists usually distinguish five of them. The first one is hydropower or
+
+13
+00:01:07,180 --> 00:01:12,140
+hydroelectric power. It is by far the most widespread type of green energy.
+
+14
+00:01:13,100 --> 00:01:18,060
+Hydropower harnesses the power of water in motion. Back in the day we had water mills
+
+15
+00:01:18,060 --> 00:01:22,780
+which we used to grind wheat into flour. Today the water pushes the blades of large
+
+16
+00:01:22,780 --> 00:01:29,980
+turbines and it powers generators. Hydropower is renewable, but it's not always considered clean
+
+17
+00:01:29,980 --> 00:01:35,980
+because large hydro plants deal severe damage to the environment. The world's greatest power
+
+18
+00:01:35,980 --> 00:01:42,460
+station is Three Gorges Dam in China that spans the Yangtze River. The amount of power
+
+19
+00:01:42,460 --> 00:01:48,220
+that it produces within a year is equal to what you get from 20 million tons of coal.
+
+20
+00:01:48,220 --> 00:01:52,780
+However, its construction caused the flooding of several villages across Yangtze.
+
+21
+00:01:52,780 --> 00:01:56,940
+Millions were forced to relocate and the deforestation of the area surrounding the
+
+22
+00:01:56,940 --> 00:02:04,140
+dam decreased by a half from 1950 to 2002. The dam caused great damage to biodiversity in
+
+23
+00:02:04,140 --> 00:02:09,900
+this region and apparently made Beijing, a Chinese river dolphin, extinct. Freshwater
+
+24
+00:02:09,900 --> 00:02:14,860
+fish suffer the most from hydropower stations because they affect water temperature and flow
+
+25
+00:02:14,860 --> 00:02:22,540
+regime. Dams also block the migration of species like salmon. On average, one in five fish dies
+
+26
+00:02:22,540 --> 00:02:27,660
+from passing hydroelectric turbines and even the best existing turbines still kill about
+
+27
+00:02:27,660 --> 00:02:32,460
+five to ten percent of passerby fish. Nevertheless, hydroelectric power is very
+
+28
+00:02:32,460 --> 00:02:37,500
+important for us. There are countries in Africa and South America that rely solely on
+
+29
+00:02:37,500 --> 00:02:42,540
+hydropower. Today this type of energy develops slower than others. The reason for this is
+
+30
+00:02:42,540 --> 00:02:47,420
+that it's not completely green and it's location dependent. You always need some type of body of
+
+31
+00:02:47,420 --> 00:02:52,860
+water for it. The second type of renewable energy is wind power. Engineers have devised turbines
+
+32
+00:02:52,860 --> 00:02:57,900
+that turn wind into electricity and send it into our grid. If the hydro stations are like
+
+33
+00:02:57,900 --> 00:03:03,660
+water mills, then wind turbines are modern windmills. It's a very efficient and relatively
+
+34
+00:03:03,660 --> 00:03:07,900
+cheap way to get energy. Today it accounts for around 20 percent of renewable energy
+
+35
+00:03:08,860 --> 00:03:14,060
+The biggest problem with it is its variability. It's hard to predict how much energy exactly
+
+36
+00:03:14,060 --> 00:03:19,340
+you're going to harvest with your turbines. The wind may blow or it may not. Lots of birds
+
+37
+00:03:19,340 --> 00:03:24,380
+get killed by the turbines. Basically every three gigawatt hours from a wind turbine
+
+38
+00:03:24,380 --> 00:03:28,860
+is one dead bird. Besides, the turbines are loud and the people don't like living next to
+
+39
+00:03:28,860 --> 00:03:34,860
+them. The third type of green energy is solar power. Solar panels capture photons from the sun
+
+40
+00:03:34,860 --> 00:03:40,060
+and convert them into electricity. It's a complicated process where we have a video
+
+41
+00:03:40,060 --> 00:03:44,220
+where we can explain it in detail. Don't forget to subscribe so you're not going to miss it.
+
+42
+00:03:44,220 --> 00:03:49,180
+Anyway, currently solar energy stands for about 10 percent of the world's renewable energy
+
+43
+00:03:49,180 --> 00:03:54,700
+generation and it's growing the fastest of all types. The reason for this is the fact that
+
+44
+00:03:54,700 --> 00:03:59,980
+solar panels have significantly dropped down in cost. Ten years ago, solar energy was the
+
+45
+00:03:59,980 --> 00:04:05,980
+most expensive type of energy and today it's actually the cheapest. Another big advantage is
+
+46
+00:04:05,980 --> 00:04:11,020
+that you can install them anywhere as long as they're sunlight. Currently, solar panel
+
+47
+00:04:11,020 --> 00:04:16,860
+systems are the most popular in China, USA, Germany and they grow fast in South America and
+
+48
+00:04:16,860 --> 00:04:22,940
+across Europe. The downsides of solar energy is their low efficiency. You need a lot of
+
+49
+00:04:22,940 --> 00:04:29,100
+space to build a powerful installation. Also, the manufacturing process of solar panels requires
+
+50
+00:04:29,100 --> 00:04:34,860
+toxic components and we don't have a good way to dispose of old solar panels yet. Solar panels
+
+51
+00:04:34,860 --> 00:04:39,820
+also suffer from variability, though not as much as wind turbines. Panels work as long
+
+52
+00:04:39,820 --> 00:04:44,940
+as they're sunlight and the map of solar irradiance allows for more precise predictions.
+
+53
+00:04:44,940 --> 00:04:50,060
+The next type is geothermal energy. Under the earth's crust, there are water reservoirs
+
+54
+00:04:50,060 --> 00:04:55,020
+that are heated by the core of the planet. This water gets really hot, well above the
+
+55
+00:04:55,100 --> 00:04:59,980
+boiling point. In some places, it reveals itself as steam coming from the ground.
+
+56
+00:04:59,980 --> 00:05:04,620
+People knew about the existence of these hot water reservoirs for thousands of years
+
+57
+00:05:04,620 --> 00:05:09,260
+and used the heat for cooking and warming their homes. In geothermal power plants,
+
+58
+00:05:09,260 --> 00:05:14,540
+the steam turns the turbine and powers the generator. Geothermal plants are expensive to
+
+59
+00:05:14,540 --> 00:05:20,060
+build, but the energy itself ends up being very cheap. Unlike solar and wind, geothermal
+
+60
+00:05:20,060 --> 00:05:25,260
+energy is constantly available. The bad things about it are that it requires drilling and it's
+
+61
+00:05:25,260 --> 00:05:30,860
+very location dependent. You can only use it in the areas near tectonic plate boundaries.
+
+62
+00:05:30,860 --> 00:05:36,460
+In addition, some locations may cool down after decades of use. The USA uses geothermal
+
+63
+00:05:36,460 --> 00:05:42,060
+energy the most and it's also very big in Iceland. There are also biomass and biofuels
+
+64
+00:05:42,060 --> 00:05:48,380
+that became a separate type of renewable energy, or sometimes two types. Biomass plants use
+
+65
+00:05:48,380 --> 00:05:54,300
+things like wood or agricultural waste and burn them to generate energy. Just like fossil fuels,
+
+66
+00:05:54,300 --> 00:05:59,340
+biomass releases greenhouse gas when burned. However, the plants that are the source of the
+
+67
+00:05:59,340 --> 00:06:05,500
+biomass capture almost the same amount of carbon dioxide while growing through photosynthesis
+
+68
+00:06:05,500 --> 00:06:10,140
+as released when biomass is burned. The difference is that fossil fuels increase the
+
+69
+00:06:10,140 --> 00:06:16,140
+amount of carbon in the atmosphere outside the biogenic carbon cycle. Biomass combustion
+
+70
+00:06:16,220 --> 00:06:22,460
+is within that cycle which makes biomass a carbon neutral energy source. Organic materials can also
+
+71
+00:06:22,460 --> 00:06:27,900
+be transformed into biofuels which might be used for cars in the future. For now, biofuel
+
+72
+00:06:27,900 --> 00:06:32,940
+generation develops too slowly. Biofuel meets around four percent of the world's transport
+
+73
+00:06:32,940 --> 00:06:38,780
+fuel demand. The rise in this demand so far greatly outpaces growth of biofuel production.
+
+74
+00:06:38,780 --> 00:06:44,540
+Nuclear energy also deserves to be mentioned. Nuclear plants use uranium as a fuel. It's
+
+75
+00:06:44,540 --> 00:06:49,900
+processed into small ceramic pellets and they are stacked together into fuel rods. Usually,
+
+76
+00:06:49,900 --> 00:06:56,380
+over 200 of these rods form a fuel assembly and a reactor core can be made of a couple hundred
+
+77
+00:06:56,380 --> 00:07:02,700
+assemblies, depending on power level. The reactor contains and controls nuclear fission,
+
+78
+00:07:02,700 --> 00:07:08,300
+the process which produces heat and radiation. The heat is used to boil water into steam,
+
+79
+00:07:08,300 --> 00:07:13,260
+which turns the blade of a steam turbine and we get electricity, much like with other types
+
+80
+00:07:13,260 --> 00:07:19,180
+of energy. There are over 440 commercial nuclear reactors in the world. 92 of them
+
+81
+00:07:19,180 --> 00:07:25,180
+are in the USA. The pros of nuclear energy is the fact that it's a constant energy production
+
+82
+00:07:25,180 --> 00:07:31,500
+with little to no carbon emissions. Nuclear plants provide high power output for very little
+
+83
+00:07:31,500 --> 00:07:36,780
+land footprint. However, you have to get uranium somewhere, which means it's not renewable
+
+84
+00:07:36,780 --> 00:07:42,300
+energy and thus it's not green. The upfront costs of a nuclear plant are very high.
+
+85
+00:07:42,300 --> 00:07:47,660
+After three to four years in the reactor, uranium becomes nuclear waste, which you have to store
+
+86
+00:07:47,660 --> 00:07:53,020
+somewhere. Finally, if things go wrong, a nuclear plant becomes a living nightmare.
+
+87
+00:07:53,020 --> 00:07:58,060
+Chernobyl is the most famous example of that. Well, these are the five main types of green
+
+88
+00:07:58,060 --> 00:08:03,340
+energy and a famous nuclear energy. As you can see, each type has its own drawbacks,
+
+89
+00:08:03,340 --> 00:08:08,460
+and despite the name, none of them are completely green or clean. So maybe green
+
+90
+00:08:08,460 --> 00:08:13,260
+energy isn't that great after all? Well, compared to the impact of fossil fuels on
+
+91
+00:08:13,260 --> 00:08:20,140
+our environment, these drawbacks are minor. As you know, when you burn oil, coal, and natural gas,
+
+92
+00:08:20,140 --> 00:08:24,940
+a large amount of carbon dioxide is released into the atmosphere. These are the infamous
+
+93
+00:08:24,940 --> 00:08:30,700
+greenhouse gas emissions that everyone's talking about. Now let's just quickly explain why they
+
+94
+00:08:30,700 --> 00:08:35,580
+are so dangerous. Carbon dioxide in the atmosphere is what caused the greenhouse effect
+
+95
+00:08:35,580 --> 00:08:41,260
+to occur. Sunlight lands on earth without any trouble and warms it, but the atmosphere prevents
+
+96
+00:08:41,260 --> 00:08:47,260
+the heat from returning to space. As a result, we get a warmer climate. The higher the
+
+97
+00:08:47,260 --> 00:08:52,860
+concentration of carbon dioxide, the stronger the effect is. Currently, the level of carbon
+
+98
+00:08:52,860 --> 00:08:58,220
+dioxide in the earth's atmosphere is 1.5 times greater than it was 200 years ago.
+
+99
+00:08:58,780 --> 00:09:05,420
+Scientists blame it on humans. Most nations recognize climate change as a real threat.
+
+100
+00:09:05,420 --> 00:09:11,100
+Which is why they work together to slow down and really reverse global warming. You might have
+
+101
+00:09:11,100 --> 00:09:17,420
+heard about the Paris Agreement, which was signed in 2016 by almost every country. The parties
+
+102
+00:09:17,420 --> 00:09:22,620
+agreed on working towards keeping the annual rise in global temperature to well below 2 degrees
+
+103
+00:09:22,620 --> 00:09:28,700
+Celsius above industrial levels. Ideally, we want to limit the increase to 1.5 degrees
+
+104
+00:09:28,700 --> 00:09:34,460
+Celsius. Green energy is the world's hope to stray away from fossil fuels and stop climate
+
+105
+00:09:34,460 --> 00:09:39,900
+change. Some European countries have almost completely switched to renewable energy. For
+
+106
+00:09:39,900 --> 00:09:45,660
+instance, Norway has had hydroelectric power covering almost all of its needs and Iceland
+
+107
+00:09:45,660 --> 00:09:51,820
+uses fossil fuels only for transport. However, scientists worry that the switch is happening too
+
+108
+00:09:51,820 --> 00:09:57,100
+slowly. Lots of experts say that the recent drought in Europe is the result of ongoing
+
+109
+00:09:57,100 --> 00:10:01,980
+deforestation and a sign of things to come. Will we be able to endure more summer seasons
+
+110
+00:10:01,980 --> 00:10:07,180
+like the one we had in 2022? What if we won't be able to limit the rise in global temperature
+
+111
+00:10:07,180 --> 00:10:11,820
+and the glaciers will melt? If half of Europe drowns, where will all the people go?
+
+112
+00:10:12,380 --> 00:10:18,060
+While scientists still argue about ways to fight climate change, switching to green energy fast
+
+113
+00:10:18,060 --> 00:10:22,540
+might well be no less than a question of mankind's survival. And I feel like it's
+
+114
+00:10:22,540 --> 00:10:27,260
+important to keep talking about it, to drag the problem into the light, to vote for people
+
+115
+00:10:27,260 --> 00:10:32,700
+who recognize the threat. Maybe then we do stand a chance. That's all for this one. I hope you
+
+116
+00:10:32,700 --> 00:10:36,540
+learned something new. I certainly did while I was making it. If you enjoyed the video,
+
+117
+00:10:36,540 --> 00:10:40,540
+feel free to check out our magazine. We've got lots of great articles about green and
+
+118
+00:10:40,540 --> 00:10:44,940
+solar energy in particular. And also come follow us on Instagram. All the links are
+
+119
+00:10:44,940 --> 00:10:47,340
+in our description below and I'll see you next time.
+

@@ -1,0 +1,300 @@
+1
+00:00:00,000 --> 00:00:06,720
+Clean energy. Day and night in all seasons that could supply 20% of global electricity.
+
+2
+00:00:07,440 --> 00:00:15,360
+Yes, it's possible. We could do this with wave power. That's extracting energy from water waves.
+
+3
+00:00:15,360 --> 00:00:19,840
+Wait, what? You've never heard of this? Neither did I until some weeks ago.
+
+4
+00:00:19,840 --> 00:00:20,960
+So let's have a look.
+
+5
+00:00:20,960 --> 00:00:26,400
+Wave power is different from both hydropower and tidal energy. It extracts energy from
+
+6
+00:00:26,480 --> 00:00:31,600
+the constant motion of water, energy that ultimately comes from the rotation of earth
+
+7
+00:00:31,600 --> 00:00:38,160
+and temperature differences created by the sun. According to the IPCC, the global potential is
+
+8
+00:00:38,160 --> 00:00:44,560
+over 30,000 terawatt hours per year. That's nearly twice the electricity consumption of
+
+9
+00:00:44,560 --> 00:00:49,840
+the entire world. This is the energy we could generate if we used all coastlines,
+
+10
+00:00:49,840 --> 00:00:54,080
+so clearly not realistic. But it gives you a sense of the enormous potential.
+
+11
+00:00:54,080 --> 00:00:59,440
+The US National Renewable Energy Laboratory has estimated that the American coastlines
+
+12
+00:00:59,440 --> 00:01:05,840
+alone could deliver 1,400 terawatt hours of wave energy per year at more than a third
+
+13
+00:01:05,840 --> 00:01:12,000
+of US electricity use. Wave energy has two big benefits over solar and wind.
+
+14
+00:01:12,000 --> 00:01:17,680
+One is that the ocean always has waves, so it delivers 24-7 every day. Better still,
+
+15
+00:01:17,680 --> 00:01:22,560
+since waves are driven by temperature differences in the northern latitudes,
+
+16
+00:01:22,560 --> 00:01:26,800
+they are most energetic in winter when solar energy is low.
+
+17
+00:01:26,800 --> 00:01:31,920
+The other benefit is that wave power is far more concentrated than solar or wind.
+
+18
+00:01:31,920 --> 00:01:37,120
+One square meter of a solar panel in good sunlight yields about 200 watts.
+
+19
+00:01:37,120 --> 00:01:42,400
+Offshore wind has a typical power density of around a few watts per square meter because
+
+20
+00:01:42,400 --> 00:01:47,360
+they have to be spaced out quite a bit. But a similar area in a high energy wave
+
+21
+00:01:47,360 --> 00:01:53,920
+field can deliver over 30 to 70 kilowatts. In reality, though, wave energy currently
+
+22
+00:01:53,920 --> 00:01:59,920
+delivers basically nothing. This is because the technology is, despite its promise,
+
+23
+00:01:59,920 --> 00:02:05,840
+not very well developed. It seems, however, that this is about to change.
+
+24
+00:02:05,840 --> 00:02:11,760
+Earlier this year, the Swedish company EcoWave Power connected a small wave unit to the grid
+
+25
+00:02:11,760 --> 00:02:17,120
+in Los Angeles, the first grid-connected wave energy system in the United States.
+
+26
+00:02:17,120 --> 00:02:22,880
+At the same time, another Swedish company, Core Power Ocean, secured 40 million euros
+
+27
+00:02:22,880 --> 00:02:28,000
+from the EU for a 10-megawatt wave power project at the coast of Portugal.
+
+28
+00:02:28,000 --> 00:02:33,760
+The US government completed PacWave, its first grid-connected wave power test site in Oregon.
+
+29
+00:02:33,760 --> 00:02:37,840
+More pilots are underway in Taiwan, South Korea and Ireland.
+
+30
+00:02:37,840 --> 00:02:42,960
+There are several different wave power technologies. The simplest ones are point
+
+31
+00:02:42,960 --> 00:02:48,720
+absorbers, which float on water. They move up and down with the waves and convert that
+
+32
+00:02:48,720 --> 00:02:53,280
+motion into electricity. EcoWave Power works like this, for example.
+
+33
+00:02:53,280 --> 00:02:58,400
+Then there are attenuators, which are long-jointed structures that flex as
+
+34
+00:02:58,400 --> 00:03:04,160
+waves pass along them, overtopping devices, collect water that runs in on top and then
+
+35
+00:03:04,160 --> 00:03:09,680
+back out and drives a turbine on the way. The Danish company WaveDragon works with that,
+
+36
+00:03:09,680 --> 00:03:14,800
+and some work underwater. These are mounted on the seabird and swing back and forth
+
+37
+00:03:14,800 --> 00:03:19,680
+with wave motion. This sounds great, so why doesn't it exist already?
+
+38
+00:03:19,680 --> 00:03:24,160
+I don't know, but I can guess. It's because in the early 2000s,
+
+39
+00:03:24,160 --> 00:03:30,960
+several wave power companies made headlines, but one after the other, they went bankrupt.
+
+40
+00:03:30,960 --> 00:03:36,640
+The British company Pelamis, for example, was founded in 1998. They built the first
+
+41
+00:03:36,640 --> 00:03:43,520
+grid-connected wave farm off Portugal in 2008, which delivered 750 kilowatts. However,
+
+42
+00:03:43,520 --> 00:03:48,000
+after a few months, it had to be towed back to shore due to technical problems.
+
+43
+00:03:48,000 --> 00:03:53,920
+By the time it was repaired, a major investor had gone bankrupt and the units were never redeployed.
+
+44
+00:03:53,920 --> 00:04:00,720
+The Australian company Ocean Links deployed a large device on the southern coast of Australia,
+
+45
+00:04:00,720 --> 00:04:04,400
+which sank. The company went bankrupt soon afterwards.
+
+46
+00:04:04,400 --> 00:04:10,400
+The Canadian company Finavera Renewables abandoned its project after Prototype sank
+
+47
+00:04:10,400 --> 00:04:16,880
+in a 2007 storm. The Scottish company Aquamarine Power, founded in 2005,
+
+48
+00:04:16,880 --> 00:04:22,080
+simply couldn't get enough funding to convert its demo into a workable product.
+
+49
+00:04:22,080 --> 00:04:27,200
+They went bankrupt in 2015. And just like that, dozens of start-ups
+
+50
+00:04:27,200 --> 00:04:34,560
+burned through funding, then quietly disappeared. By the mid-2010s, wave energy was basically dead.
+
+51
+00:04:34,560 --> 00:04:39,040
+The major difficulty they encountered was, in a nutshell, the sea is rough,
+
+52
+00:04:39,040 --> 00:04:45,280
+and those devices simply didn't survive the harsh environment long enough to justify the
+
+53
+00:04:45,280 --> 00:04:51,120
+investment. The new generation of companies have learned from this. Their machines are
+
+54
+00:04:51,200 --> 00:04:58,400
+designed to survive. Some shut down in storms, some submerged, some put the sensitive parts
+
+55
+00:04:58,400 --> 00:05:03,680
+on shore, much like I deal with social media comments. At least on paper,
+
+56
+00:05:03,680 --> 00:05:08,320
+the new companies look promising. The other thing that's changed is that
+
+57
+00:05:08,320 --> 00:05:15,280
+the interest in renewable energy has surged, so it's easier for start-ups to attract funding.
+
+58
+00:05:15,280 --> 00:05:20,080
+Wave power won't replace solar or wind, but it can compliment them,
+
+59
+00:05:20,080 --> 00:05:25,920
+and at least to me, it looks like a promising technology for any country that has coastlines.
+
+60
+00:05:26,560 --> 00:05:31,920
+If this works out, we'll just have to explain to our children why it took us some thousand
+
+61
+00:05:31,920 --> 00:05:38,080
+years to notice that the ocean moves. And now something important I want to thank you.
+
+62
+00:05:38,720 --> 00:05:44,720
+Over the past two years, more than one thousand of you have joined me and Planet
+
+63
+00:05:44,720 --> 00:05:49,600
+Wild in restoring our ecosystems. For those who don't know Planet Wild,
+
+64
+00:05:49,600 --> 00:05:55,600
+they're basically doing crowdfunding for nature. Every month, their community funds
+
+65
+00:05:55,600 --> 00:06:01,360
+conservation projects around the world. What sets them apart is that they document all their work
+
+66
+00:06:01,360 --> 00:06:07,440
+in video reports on YouTube so we, the community, can see what we've achieved.
+
+67
+00:06:07,440 --> 00:06:11,920
+And thanks to all you who joined, we've much increased our reach,
+
+68
+00:06:12,480 --> 00:06:16,160
+but to have a global impact, we still need more people.
+
+69
+00:06:16,160 --> 00:06:20,640
+So if you haven't signed up yet, now's the time to join us.
+
+70
+00:06:20,640 --> 00:06:25,760
+You can give whatever amount feels right to you. And if you're one of the next 100
+
+71
+00:06:25,760 --> 00:06:31,920
+people to sign up using my code ZABINA212, you'll get your first month covered.
+
+72
+00:06:31,920 --> 00:06:36,000
+Just scan this code or click on the link in the description.
+
+73
+00:06:36,000 --> 00:06:40,160
+You can cancel any time after that. If you want to see Planet Wild in
+
+74
+00:06:40,160 --> 00:06:46,480
+action, check out their videos. They're truly inspiring. My newest favorite is this one,
+
+75
+00:06:46,480 --> 00:06:56,160
+reviving underground forests in Tanzania. Thanks for watching. See you tomorrow.
+

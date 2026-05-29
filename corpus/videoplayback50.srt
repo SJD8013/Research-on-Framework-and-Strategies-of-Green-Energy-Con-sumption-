@@ -1,0 +1,992 @@
+1
+00:00:00,000 --> 00:00:06,160
+This episode is brought to you by Nebula if you'd like to help support this channel and first thought and the deprogram
+
+2
+00:00:06,480 --> 00:00:08,560
+Consider signing up for Nebula at the link below
+
+3
+00:00:11,000 --> 00:00:16,360
+The Sun it's a big ball that can give you the power of being blind in the immortal words of the Beatles
+
+4
+00:00:20,160 --> 00:00:24,240
+Most people have heard of the Sun as the earth's biggest and hottest ball
+
+5
+00:00:24,240 --> 00:00:27,500
+It's inspired countless works of art religions and apps
+
+6
+00:00:27,900 --> 00:00:34,260
+But you might be surprised to find out that it's also caught the eye of countless economists businessmen and politicians
+
+7
+00:00:35,800 --> 00:00:37,800
+Come with me
+
+8
+00:00:44,660 --> 00:00:46,660
+Graph time
+
+9
+00:00:49,860 --> 00:00:53,820
+Today we're talking about renewables specifically solar energy
+
+10
+00:00:54,580 --> 00:01:01,580
+It comes from the sky, but it's not exactly rain. It's something else entirely and until recently it used to be expensive
+
+11
+00:01:02,820 --> 00:01:09,020
+For a long time reducing the cost of renewables has been one of the main goals of the sustainability movement and sure enough
+
+12
+00:01:09,020 --> 00:01:14,900
+Here's the price of solar energy over the last 50 years and now here's that same information in context
+
+13
+00:01:16,020 --> 00:01:23,420
+Over the past half century solar has become cheaper in most places around the world than oil gas nuclear and even coal
+
+14
+00:01:24,020 --> 00:01:29,700
+And that's actually a really recent and impressive development coal used to be the cheapest source of energy by a lot
+
+15
+00:01:29,980 --> 00:01:34,140
+even just 13 years ago wind and solar plants were 22 and
+
+16
+00:01:34,900 --> 00:01:39,360
+223 percent more expensive than coal respectively this used to be because one
+
+17
+00:01:39,780 --> 00:01:45,180
+renewables were an emerging small scale and therefore costly technology to both develop and implement and
+
+18
+00:01:45,300 --> 00:01:50,260
+Two it came with a high upfront investment cost that takes a long time to generate an appropriate return
+
+19
+00:01:50,580 --> 00:01:54,140
+Think building a whole new solar farm or a field of windmills from scratch
+
+20
+00:01:54,820 --> 00:02:00,100
+Banks considered them a high-risk investment at that time and generally didn't want to put money into renewables
+
+21
+00:02:00,380 --> 00:02:06,820
+Something that they frankly didn't even care to consider given the enormous amounts of subsidies going to fossil fuels and how profitable that makes
+
+22
+00:02:06,820 --> 00:02:09,020
+Them in the face of this lack of investment
+
+23
+00:02:09,580 --> 00:02:14,420
+Governments had to step in through a combination of continuous improvements in the technology's efficiency
+
+24
+00:02:14,860 --> 00:02:21,500
+Subsidies slash market interventions by governments notably in Germany and a massive production effort in China generating economies of scale
+
+25
+00:02:22,100 --> 00:02:27,420
+Solars price per megawatt hour went down almost 90% just between 2009 and 2019
+
+26
+00:02:28,220 --> 00:02:32,640
+Essentially doing in 10 years what NFTs managed to achieve in the 12 months of 2021
+
+27
+00:02:33,540 --> 00:02:38,460
+Government stepped in to stimulate investment and now thanks to that work solar is insanely cheap
+
+28
+00:02:38,460 --> 00:02:42,220
+And if you took an econ 101 class, you know that cheap means good
+
+29
+00:02:43,220 --> 00:02:48,300
+Energy is energy. So the theory is that the less expensive one should attract more demand
+
+30
+00:02:48,380 --> 00:02:51,180
+That's what's in the eye-opening chapter of every econ book
+
+31
+00:02:51,180 --> 00:02:56,460
+You'll read in college and as far as climate change goes that sounds like the problem should solve itself
+
+32
+00:02:56,660 --> 00:03:01,140
+so long as people do what people do and just follow the bargain the cheaper and
+
+33
+00:03:01,380 --> 00:03:04,180
+coincidentally more sustainable energy should take over and
+
+34
+00:03:04,700 --> 00:03:09,940
+Seemingly in line with that positive prediction basically every major company even in the fossil fuel industry
+
+35
+00:03:10,420 --> 00:03:18,580
+From BP shell and total through massive investment firms like Blackrock and State Street have made pledges to reduce carbon emissions and invest in renewables
+
+36
+00:03:19,220 --> 00:03:22,080
+Now that renewables are so cheap. It really feels like we're good to go
+
+37
+00:03:23,420 --> 00:03:27,980
+But we're probably not and I know you think you know why and you're wrong
+
+38
+00:03:28,220 --> 00:03:32,460
+You're expecting me to use the rest of this video to talk about the various problems with solar energy
+
+39
+00:03:33,420 --> 00:03:41,020
+The non-renewable rare-earth minerals it requires the horrible conditions of exploitation that are used to extract them and the neo-colonial trade
+
+40
+00:03:41,160 --> 00:03:48,540
+relationships that this generates or something like the pollution solar panel production generates and the difficulties in recycling them or maybe you're thinking of
+
+41
+00:03:48,540 --> 00:03:52,860
+The problem of energy storage and day-to-day reliability. We often hear about in the case against solar
+
+42
+00:03:53,940 --> 00:03:59,180
+But you're dumb. I'm gonna blow your tiny little pea brain to smithereens cuz I'm putting all these problems
+
+43
+00:03:59,740 --> 00:04:01,740
+In our get back to it later box
+
+44
+00:04:01,820 --> 00:04:03,780
+This video is about something else
+
+45
+00:04:03,780 --> 00:04:08,860
+The thing is that even if we assume solar energy could be a silver bullet solution to climate change
+
+46
+00:04:09,060 --> 00:04:12,900
+Instead of looking at a more comprehensive approach if we could set all these problems aside
+
+47
+00:04:13,300 --> 00:04:21,580
+There's still something that's been plaguing the renewable energy transition this whole time that low prices don't fix and might actually even hurt
+
+48
+00:04:21,740 --> 00:04:25,380
+They may be cheap, but renewables just aren't profitable
+
+49
+00:04:26,340 --> 00:04:32,900
+In May 2019 the International Energy Agency found that for the first time since the 2000s
+
+50
+00:04:33,260 --> 00:04:41,460
+Renewable energy deployments started stagnating for three years that same agency had already found that investment in renewables was on the decline
+
+51
+00:04:41,940 --> 00:04:48,620
+Less money going in fewer projects going out despite nearly a decade of prices going down and governmental measures
+
+52
+00:04:48,820 --> 00:04:50,820
+specifically designed to spur action
+
+53
+00:04:50,900 --> 00:04:52,900
+Prices had quite simply never been lower
+
+54
+00:04:52,980 --> 00:04:59,820
+But investment and deployment weren't following through like the conventional economic story of cheaper product wins predicts
+
+55
+00:05:00,500 --> 00:05:07,140
+But this is still around the same time that the fossil fuel giants like Shell were announcing to the public their net-zero goal
+
+56
+00:05:07,140 --> 00:05:11,740
+For 2050 which they said would be coming from a massive upscaling in renewables
+
+57
+00:05:12,220 --> 00:05:18,100
+But look beyond the flashy headlines and these stats about declining investment and deployment start making more sense
+
+58
+00:05:18,300 --> 00:05:23,260
+Shell was actually a lot less committed to the renewable transition than they wanted to make it seem
+
+59
+00:05:23,940 --> 00:05:32,180
+What looked like bold definitive statements of sustainability in the press were actually tepid conditional half promises that didn't commit Shell to any
+
+60
+00:05:32,300 --> 00:05:34,300
+sustainable action whatsoever and
+
+61
+00:05:34,300 --> 00:05:38,100
+Highlighted what matters most when private enterprise looks to invest in renewables
+
+62
+00:05:38,700 --> 00:05:42,340
+Specifically Shell put three conditions on its transition to renewables
+
+63
+00:05:43,300 --> 00:05:48,820
+One that the society a term that is very much not defined would follow through on the Paris agreements
+
+64
+00:05:48,900 --> 00:05:54,140
+Two that this venture would be quote self-funded and most importantly three
+
+65
+00:05:54,460 --> 00:05:59,980
+Shell will only invest substantially in renewables if and only if it delivers the appropriate
+
+66
+00:06:00,460 --> 00:06:04,940
+Profits which for Shell means an eight to twelve percent return on investment
+
+67
+00:06:05,220 --> 00:06:11,100
+Now that is a business of the future a business that doesn't really exist at this point in time
+
+68
+00:06:11,100 --> 00:06:17,800
+So that's why we want to move cautiously and we will only ramp up this business as we see these proof points of an eight
+
+69
+00:06:17,820 --> 00:06:19,820
+to twelve percent return come through
+
+70
+00:06:20,740 --> 00:06:24,380
+That last condition is the most important one you need to remember
+
+71
+00:06:24,820 --> 00:06:27,100
+The first two are other ways for Shell to bail out
+
+72
+00:06:27,380 --> 00:06:31,420
+Clauses that basically amount to little more than promising to jump if they get pushed out of the plane
+
+73
+00:06:31,780 --> 00:06:35,300
+But that last condition profitability is the most crucial
+
+74
+00:06:35,780 --> 00:06:39,340
+Shell and this goes for basically every other fossil fuel company
+
+75
+00:06:39,340 --> 00:06:45,900
+That's come out with a net-zero promise places its renewable transition on the condition of a high in this case eight to twelve percent
+
+76
+00:06:46,180 --> 00:06:52,020
+Return on investment and the sad part is that that just won't happen and they already know that
+
+77
+00:06:53,020 --> 00:06:58,040
+According to just about every estimate. No one can expect those kinds of returns on renewables
+
+78
+00:06:59,460 --> 00:07:06,100
+Quote today then solar and wind based energy generation for the most part are not attractive investment propositions
+
+79
+00:07:06,220 --> 00:07:13,380
+The low cost and ready availability of renewables as Butler observes means few projects can make returns of more than five to eight percent
+
+80
+00:07:13,980 --> 00:07:19,940
+Merchant site similar figures for renewable project returns, which she says usually range from six to eight percent
+
+81
+00:07:20,340 --> 00:07:23,260
+Others give even lower numbers four to six percent
+
+82
+00:07:24,700 --> 00:07:31,580
+Shell BP total and all their little dinosaur juice friends can bask in the great press of being the good fossil fuel companies
+
+83
+00:07:31,580 --> 00:07:35,060
+Committed to righting their wrongs and transitioning us away from fossil fuels
+
+84
+00:07:35,460 --> 00:07:42,380
+But behind the scenes, they know they'll never fulfill their arbitrary profit conditions and therefore they'll never need to keep their promise
+
+85
+00:07:42,660 --> 00:07:45,260
+They will not invest in renewables and they have an out
+
+86
+00:07:46,740 --> 00:07:51,860
+Because by contrast oil and gas are still massively profitable at the same time
+
+87
+00:07:51,860 --> 00:07:58,380
+These net-zero declarations were being made total was opening up new fossil fuel projects in Uganda, Angola and Brazil
+
+88
+00:07:58,540 --> 00:08:03,560
+Shell to had 21 new projects announced all over the world and BP successfully added
+
+89
+00:08:04,520 --> 00:08:09,120
+900,000 barrels of new oil and gas production a day between 2016 and 2021
+
+90
+00:08:10,360 --> 00:08:12,360
+compare that to renewables
+
+91
+00:08:13,000 --> 00:08:20,400
+Between 2010 and mid 2018 BP only allocated two point three percent on low-carbon investment Shell one point three percent
+
+92
+00:08:20,800 --> 00:08:25,040
+Chevron zero point two three percent and Exxon Mobil zero point two two percent
+
+93
+00:08:25,360 --> 00:08:28,140
+They are not spending their money on renewables
+
+94
+00:08:28,820 --> 00:08:35,860
+Actually, that's not true a big chunk of these tiny investments actually went towards solar farms and windmills which were used exclusively
+
+95
+00:08:36,020 --> 00:08:42,620
+To power new oil fields. So there's always that and fossil fuel companies aren't the only ones playing this game
+
+96
+00:08:43,100 --> 00:08:48,100
+Blackrock Vanguard and State Street are commonly referred to as the big three in asset management
+
+97
+00:08:48,780 --> 00:08:52,460
+Like fossil giants, they've made the same commitments to be more sustainable
+
+98
+00:08:52,500 --> 00:08:59,700
+They've introduced ESG funds and they said their requirements for these funds would become more robust in keeping with the urgency of global warming
+
+99
+00:09:00,540 --> 00:09:06,520
+Blackrock CEO Larry Fink has even gone out and said that quote no issue ranks higher than climate change
+
+100
+00:09:06,900 --> 00:09:11,340
+Given that together these three companies have north of 20 trillion dollars in assets
+
+101
+00:09:11,460 --> 00:09:18,760
+control 20% of shares in the average S&P 500 and have quote the highest co2 emissions from holdings in fossil fuel companies
+
+102
+00:09:18,920 --> 00:09:23,960
+Their actions could have a huge impact on hundreds of thousands of companies and the environment
+
+103
+00:09:24,080 --> 00:09:29,880
+They have the wealth and massive corporate ownership to push companies across multiple high carbon industries towards sustainability
+
+104
+00:09:32,360 --> 00:09:34,360
+So what do they do
+
+105
+00:09:35,000 --> 00:09:37,000
+Not that a
+
+106
+00:09:38,280 --> 00:09:44,680
+2022 study of the actions of the big three asset management firms found that quote the big three much more often than not
+
+107
+00:09:45,000 --> 00:09:49,440
+Oppose rather than support shareholder resolutions aimed at improving environmental governance
+
+108
+00:09:49,760 --> 00:09:54,560
+notably this is even the case with the big threes environmental social and governance funds a
+
+109
+00:09:54,920 --> 00:10:01,320
+more fine-grained analysis shows that the combined voting decisions of the big three are more likely to lead to the failure than to the
+
+110
+00:10:01,320 --> 00:10:07,880
+success of environmental resolutions and that whether they succeed or fail these resolutions tend to be narrow in scope and
+
+111
+00:10:08,000 --> 00:10:10,000
+piecemeal in nature
+
+112
+00:10:10,280 --> 00:10:12,280
+To summarize this whole chapter
+
+113
+00:10:12,480 --> 00:10:17,620
+Fossil fuel companies and massive firms that control entire chunks of the economy do not care about
+
+114
+00:10:18,000 --> 00:10:23,820
+Sustainability as much as they may send out press releases or get quoted in major news outlets for saying they think the earth is good
+
+115
+00:10:24,200 --> 00:10:26,200
+They are guided by one thing only
+
+116
+00:10:26,920 --> 00:10:33,080
+Profit it's not just greenwashing. It's not just like bad CEOs who need to be swapped out with nice CEOs
+
+117
+00:10:33,360 --> 00:10:37,500
+It's what the greater economic system demands under capitalism
+
+118
+00:10:37,900 --> 00:10:41,580
+Production is always initiated on the basis of prospective profit
+
+119
+00:10:41,860 --> 00:10:49,580
+Unlike what liberal economists might tell you it's profit not price that matters to our economy without profit things don't happen
+
+120
+00:10:50,140 --> 00:10:54,700
+So while cheap solar is cool, it doesn't automatically come with the promise of change
+
+121
+00:10:56,180 --> 00:10:58,180
+Cheaper prices are good for consumers
+
+122
+00:10:58,180 --> 00:11:04,420
+But a good is only worth producing if the margins are also good for the seller and in the world of renewables
+
+123
+00:11:04,420 --> 00:11:09,980
+The International Renewable Agency found in 2018 that quote the margins are increasingly narrow
+
+124
+00:11:10,420 --> 00:11:15,580
+There's just no money to be made in renewables and that's enough for investment and deployment to stall
+
+125
+00:11:16,340 --> 00:11:21,220
+More than any of the other qualms we might have with solar it turns out this completely arbitrary
+
+126
+00:11:21,660 --> 00:11:25,460
+limitation the ability for a few to enrich themselves in the transition process
+
+127
+00:11:25,740 --> 00:11:30,180
+May actually be the biggest roadblock to a more sustainable energy production system
+
+128
+00:11:30,180 --> 00:11:33,820
+It's not enough that we need to release fewer greenhouse gases in the atmosphere
+
+129
+00:11:33,820 --> 00:11:36,860
+It's not enough that it's now cheaper and easier than ever to do
+
+130
+00:11:36,860 --> 00:11:42,420
+So it will not happen unless someone finds a way to make money off it and that's just sad
+
+131
+00:11:42,420 --> 00:11:47,220
+And do you want to know how I know this transition won't happen just because of cheap solar prices?
+
+132
+00:11:47,500 --> 00:11:51,040
+Beyond all the evidence I just cited of what companies are doing right now
+
+133
+00:11:51,420 --> 00:11:56,620
+The reason the transition to renewables isn't happening is because of one incredibly simple word
+
+134
+00:11:57,640 --> 00:11:59,140
+exploitation
+
+135
+00:11:59,140 --> 00:12:03,140
+Okay, folks. We are going on a detour. I'm about to summarize this book way too quickly
+
+136
+00:12:03,860 --> 00:12:07,620
+To understand our predicament with transitioning from fossil fuels to renewables
+
+137
+00:12:07,660 --> 00:12:10,900
+We can look at how we transition power sources during the Industrial Revolution
+
+138
+00:12:12,340 --> 00:12:17,760
+Back then we went from water power to steam power meaning we started using fossil fuel combustion to power stuff
+
+139
+00:12:17,900 --> 00:12:21,260
+While flowing water and fossil fuels each had their own advantages
+
+140
+00:12:21,260 --> 00:12:25,620
+The main one for fossil fuel power was that you can use it to make a box of fire and it'll make a train
+
+141
+00:12:25,620 --> 00:12:32,460
+Move but that's about it in the competition of who was going to power factories water and coal were equivalent options
+
+142
+00:12:33,260 --> 00:12:40,100
+except that water was cheaper unlike coal water takes very little human labor to extract energy from and
+
+143
+00:12:40,580 --> 00:12:46,560
+Given that it could produce as much power as steam that waterfalls were abundant and that it was cheaper if we are to trust
+
+144
+00:12:46,560 --> 00:12:53,180
+Liberal economists history should be that steam and therefore fossil fuels would only have limited applications in things like transportation
+
+145
+00:12:53,700 --> 00:12:57,060
+But overall water should have dominated industrial production
+
+146
+00:12:57,060 --> 00:13:04,060
+But that's not what happened because right after I finished saying that sentence cities all over Britain started filling up with black smoke
+
+147
+00:13:04,060 --> 00:13:06,060
+My bad
+
+148
+00:13:06,060 --> 00:13:13,060
+That's because the thing that differentiated steam and water was that steam was better for exploiting humans and therefore
+
+149
+00:13:13,060 --> 00:13:17,060
+Although water was a cheaper source of energy it was a less profitable one
+
+150
+00:13:17,060 --> 00:13:21,060
+One flowing water sources are pretty often out in the countryside
+
+151
+00:13:22,060 --> 00:13:27,060
+If you want to use them you often need to bring people to the water and if those people you move closer to the water strike
+
+152
+00:13:27,060 --> 00:13:30,060
+It's hard to find scabs to replace them out in the boonies
+
+153
+00:13:30,060 --> 00:13:37,060
+Fossil fuels however can be brought into the cities where a massive population of recently impoverished people are already there
+
+154
+00:13:37,060 --> 00:13:41,060
+And they're desperate for work now that the enclosures have cut them off community managed farms
+
+155
+00:13:41,060 --> 00:13:46,060
+Abundant city workers are more exploitable than scarce countryside workers
+
+156
+00:13:47,060 --> 00:13:54,060
+Two water has its own rhythm sometimes it doesn't flow and therefore people don't work in the city though as long as you keep
+
+157
+00:13:54,060 --> 00:14:00,060
+Shoveling coal you can work through the night every day of the week for as long as you can get people to stay in the factory
+
+158
+00:14:00,060 --> 00:14:06,060
+The only limit on exploitation is the amount of people and the amount of coal and there was plenty of both
+
+159
+00:14:06,060 --> 00:14:11,060
+Lastly water is hard to collect and privatize a coal mine or an oil well is
+
+160
+00:14:11,060 --> 00:14:14,060
+Fundamentally just a hole in the ground surrounded by guns
+
+161
+00:14:14,060 --> 00:14:19,060
+It's easy to claim as your own and to enforce that claim with violence in a way that is much harder with a naturally occurring
+
+162
+00:14:19,060 --> 00:14:23,060
+Water source that can run for miles and if you're thinking about building a reservoir
+
+163
+00:14:23,060 --> 00:14:28,060
+Well that gets a little too community project II for privatization altogether
+
+164
+00:14:28,060 --> 00:14:33,060
+This meant that even though water was cheaper it was less profitable as a source of energy
+
+165
+00:14:33,060 --> 00:14:38,060
+Fossil fuels coal specifically was fantastic for the burgeoning capital of the country
+
+166
+00:14:38,060 --> 00:14:46,060
+Class not because they were cheaper, but because they were an excellent source of surplus value. Okay detour over
+
+167
+00:14:46,060 --> 00:14:49,060
+See I told you we'd come back to this
+
+168
+00:14:49,060 --> 00:14:54,060
+The reason I took that massive detour is not only that it reiterates this video's main point
+
+169
+00:14:54,060 --> 00:14:57,060
+Which is that under capitalism profit matters not price
+
+170
+00:14:57,060 --> 00:15:03,060
+But it's actually also giving us a bit of insight into what's happening with renewables right now in this video
+
+171
+00:15:04,060 --> 00:15:11,060
+In this video you've heard me say over and over again that renewables aren't profitable and that's not exactly true
+
+172
+00:15:11,060 --> 00:15:14,060
+Providing renewable energy isn't profitable
+
+173
+00:15:14,060 --> 00:15:18,060
+Since governments have slowly stopped guaranteeing high prices to renewable energy providers
+
+174
+00:15:18,060 --> 00:15:23,060
+Something you won't be surprised to find out that the fossil fuel industry lobbies for the efficiency race
+
+175
+00:15:23,060 --> 00:15:27,060
+Which is good for all of us has been bad for those trying to extract a profit
+
+176
+00:15:27,060 --> 00:15:32,060
+They used to be able to generate electricity for cheap and sell it for expensive
+
+177
+00:15:32,060 --> 00:15:34,060
+And now they can't do that anymore
+
+178
+00:15:34,060 --> 00:15:37,060
+Which has driven them out of the energy providing game
+
+179
+00:15:37,060 --> 00:15:42,060
+Basically the strategy of creating a competitive capitalist market that countries like Germany undertook worked too well
+
+180
+00:15:42,060 --> 00:15:45,060
+To the point that the margins don't justify the investment anymore
+
+181
+00:15:45,060 --> 00:15:50,060
+Capitalism always requires monopoly and strategic inefficiency to extract profit
+
+182
+00:15:50,060 --> 00:15:52,060
+To the detriment of the rest of us
+
+183
+00:15:52,060 --> 00:15:58,060
+Competition is often the enemy and right now that makes solar energy provision a bad venture
+
+184
+00:15:58,060 --> 00:16:04,060
+This isn't helped by the fact that like water power, solar energy is harder to gatekeep than fossil fuel energy
+
+185
+00:16:04,060 --> 00:16:09,060
+You need relatively few guns to protect a small oil well that generates barrels of electricity
+
+186
+00:16:09,060 --> 00:16:13,060
+Compared to a big solar farm that can do the same but needs a lot more guns
+
+187
+00:16:14,060 --> 00:16:16,060
+So where's the money going?
+
+188
+00:16:16,060 --> 00:16:19,060
+All these places keep divesting from fossil fuels
+
+189
+00:16:19,060 --> 00:16:22,060
+There is investment in renewables even if it is stagnating
+
+190
+00:16:22,060 --> 00:16:24,060
+And ESG funds seem to do well
+
+191
+00:16:24,060 --> 00:16:26,060
+So where is that?
+
+192
+00:16:26,060 --> 00:16:32,060
+The truth is that money goes to the parts of the process where exploitation is still rampant and guaranteed
+
+193
+00:16:33,060 --> 00:16:39,060
+Basically, manufacturing solar technology and extracting rare earth minerals from the ground in countries in the periphery
+
+194
+00:16:39,060 --> 00:16:44,060
+In other words, the parts of the solar business that are still incredibly ugly to look at
+
+195
+00:16:44,060 --> 00:16:49,060
+Because they are either rife with violence or places where pollution isn't a cost companies need to worry about
+
+196
+00:16:50,060 --> 00:16:56,060
+That's where privatization is easy, where labor is cheap, and where the margins are therefore still high
+
+197
+00:16:56,060 --> 00:16:59,060
+Where exploitation is still possible
+
+198
+00:16:59,060 --> 00:17:01,060
+That's where the money goes
+
+199
+00:17:02,060 --> 00:17:07,060
+And before this seems like another path to the same solution, a less carbon intensive economy
+
+200
+00:17:07,060 --> 00:17:10,060
+Nothing about this ugliness is intrinsic to solar
+
+201
+00:17:10,060 --> 00:17:16,060
+Mining these resources doesn't need to be violent like it is, or nearly as polluting, or need to happen on such a large scale
+
+202
+00:17:16,060 --> 00:17:22,060
+If we simply allocate energy effectively and break the requirement of constant unending economic growth
+
+203
+00:17:22,060 --> 00:17:24,060
+We'll need way less of this stuff
+
+204
+00:17:24,060 --> 00:17:31,060
+If workers weren't so disempowered, they wouldn't have to accept these awful conditions that produce such great profit margins
+
+205
+00:17:31,060 --> 00:17:35,060
+If democratic bodies could enforce environmental stewardship norms
+
+206
+00:17:35,060 --> 00:17:39,060
+The quick and dirty pollution of the mining process could be kept under control
+
+207
+00:17:40,060 --> 00:17:47,060
+It is only when growth and exploitation, and therefore profit, is a requirement for sustainable action that this ugliness sticks around
+
+208
+00:17:47,060 --> 00:17:54,060
+And it is only because it is there, and hasn't been purged by collective social action, that capitalists make a profit
+
+209
+00:17:54,060 --> 00:18:01,060
+Bottom line, solar and renewable energy generally will probably need to be a part of how we limit the worst of climate change
+
+210
+00:18:01,060 --> 00:18:05,060
+But so long as moving in this direction requires us to find profit in the process
+
+211
+00:18:05,060 --> 00:18:08,060
+It will continue to come with massive drawbacks
+
+212
+00:18:08,060 --> 00:18:14,060
+It will place the burden of remaining within our planetary boundaries on the most exploited people in the world
+
+213
+00:18:14,060 --> 00:18:18,060
+And will not come soon enough to save us all, only the most fortunate
+
+214
+00:18:18,060 --> 00:18:20,060
+That is unacceptable
+
+215
+00:18:20,060 --> 00:18:24,060
+There is no capitalist path to climate justice
+
+216
+00:18:28,060 --> 00:18:31,060
+I mentioned at the beginning of the video that this channel is supported by Nebula
+
+217
+00:18:31,060 --> 00:18:35,060
+But what you might not know is that you can also find First Thought and the deprogram on Nebula 2
+
+218
+00:18:35,060 --> 00:18:41,060
+I've gotten a bunch of requests to host them both on the platform, so I hope you're excited to see them added to the roster
+
+219
+00:18:41,060 --> 00:18:47,060
+If you'd like to help support projects like these, the best possible way you can do that is by signing up for Nebula at the link below
+
+220
+00:18:47,060 --> 00:18:50,060
+Nebula is home to content from all your favorite creators
+
+221
+00:18:50,060 --> 00:18:54,060
+And it's a place where we can experiment and produce the content we really want to make
+
+222
+00:18:54,060 --> 00:18:57,060
+Without the fear of age restriction or demonetization
+
+223
+00:18:57,060 --> 00:19:02,060
+If you've ever listened to the deprogram, you understand why it's always demonetized
+
+224
+00:19:02,060 --> 00:19:04,060
+That's why I'm so glad we have Nebula
+
+225
+00:19:04,060 --> 00:19:06,060
+We can be honest, we can have fun
+
+226
+00:19:06,060 --> 00:19:12,060
+We can produce content for people to enjoy without having to choose our words carefully to avoid age restriction or demonetization
+
+227
+00:19:12,060 --> 00:19:17,060
+And now, if you sign up with my link, you'll also get access to the new Nebula classes
+
+228
+00:19:17,060 --> 00:19:20,060
+Where creators host classes on how to be a creator
+
+229
+00:19:20,060 --> 00:19:22,060
+There's something for everyone
+
+230
+00:19:22,060 --> 00:19:26,060
+And it's another way for you to take a peek behind the scenes and see what really goes into making content
+
+231
+00:19:26,060 --> 00:19:29,060
+Your favorite creators teaching you how to create
+
+232
+00:19:29,060 --> 00:19:31,060
+In my opinion, that's pretty cool
+
+233
+00:19:31,060 --> 00:19:33,060
+Here's the heartfelt part
+
+234
+00:19:33,060 --> 00:19:39,060
+Every person who signs up using my link is directly contributing to the financial stability of this operation
+
+235
+00:19:39,060 --> 00:19:42,060
+That's second thought, the deprogram, and first thought
+
+236
+00:19:42,060 --> 00:19:46,060
+None of this would be possible without the generosity of viewers like you
+
+237
+00:19:46,060 --> 00:19:49,060
+Especially since pretty much all my sponsors have bailed
+
+238
+00:19:49,060 --> 00:19:52,060
+And it doesn't take a huge investment to help keep the lights on
+
+239
+00:19:52,060 --> 00:19:58,060
+If you sign up with the link below, you'll get access to Nebula and Nebula classes for under $3 a month
+
+240
+00:19:58,060 --> 00:20:04,060
+With my link, the annual plan is just $30 a year or $2.50 a month
+
+241
+00:20:04,060 --> 00:20:09,060
+I honestly think that's an amazing deal for all the great content on Nebula
+
+242
+00:20:09,060 --> 00:20:15,060
+So if you'd like to help support my work and get access to the streaming platform built and owned by the creators
+
+243
+00:20:15,060 --> 00:20:17,060
+Sign up for Nebula using my link below
+
+244
+00:20:17,060 --> 00:20:21,060
+It really does help support me and educational creators all across YouTube
+
+245
+00:20:21,060 --> 00:20:24,060
+If you enjoyed this video, consider dropping a like
+
+246
+00:20:24,060 --> 00:20:26,060
+If you hated it, a thumbs down
+
+247
+00:20:26,060 --> 00:20:29,060
+You can watch my other content by following the links on your screen
+
+248
+00:20:29,060 --> 00:20:32,060
+Thanks for watching, and I'll see you next time
+

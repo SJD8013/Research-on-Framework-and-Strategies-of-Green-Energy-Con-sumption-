@@ -1,0 +1,580 @@
+1
+00:00:00,000 --> 00:00:05,200
+We hear a lot about a clean, green energy transition these days, with experts saying
+
+2
+00:00:05,200 --> 00:00:11,760
+we need to electrify everything and green the grid as quickly as possible to stop climate change.
+
+3
+00:00:11,760 --> 00:00:17,120
+But most of those renewables rely on weather, which is getting so extreme that it's contributing
+
+4
+00:00:17,120 --> 00:00:22,640
+to a sharp increase in blackouts. And of course, it's not always sunny or windy,
+
+5
+00:00:22,640 --> 00:00:27,600
+so we started to wonder if this transition is even possible with all this weather.
+
+6
+00:00:28,400 --> 00:00:33,840
+Remember the 2020 heatwave-induced blackouts in California, followed by winter storm Uri,
+
+7
+00:00:33,840 --> 00:00:41,520
+which knocked out power to 4.5 million homes in Texas, and then the extended outages in Louisiana
+
+8
+00:00:41,520 --> 00:00:47,360
+caused by hurricanes Ida and Nicholas the very next summer. Plus, our electrical grid is already
+
+9
+00:00:47,360 --> 00:00:53,440
+long past its prime, so how will it be able to handle the additional draw of all the vehicles,
+
+10
+00:00:53,520 --> 00:00:59,840
+stove tops, heating, air conditioning, industrial energy, everything switching from fossil fuels
+
+11
+00:00:59,840 --> 00:01:06,000
+to plugging in? So make sure to watch the whole episode because we'll show you which states are
+
+12
+00:01:06,000 --> 00:01:11,280
+the furthest along in this transition, and we're gonna ask some hard questions that not
+
+13
+00:01:11,280 --> 00:01:16,080
+everyone agrees on. But it seems like there's a lot of agreement on this.
+
+14
+00:01:16,080 --> 00:01:20,480
+Our current grid is not sufficiently hardened even for our current climate,
+
+15
+00:01:20,480 --> 00:01:23,280
+and people need electricity to keep their homes heated,
+
+16
+00:01:23,280 --> 00:01:28,640
+to keep medical devices operating. Grid of reliability is a matter of life and death.
+
+17
+00:01:35,040 --> 00:01:40,480
+So in this episode, we wanted to determine if getting to net zero carbon emissions by 2050,
+
+18
+00:01:40,480 --> 00:01:45,680
+the date the climate community has set as their target, is at least theoretically possible
+
+19
+00:01:45,680 --> 00:01:50,480
+because if not, the alternatives look pretty bad. If you've been watching Weathered,
+
+20
+00:01:50,480 --> 00:01:55,280
+I probably don't need to tell you why, but you can check out these episodes to review.
+
+21
+00:01:55,280 --> 00:01:58,720
+So let's start by taking a look at our energy makeup today.
+
+22
+00:01:59,360 --> 00:02:04,480
+About 16% of the world's final energy, which is energy that's actually used,
+
+23
+00:02:04,480 --> 00:02:11,040
+is considered low carbon. And of this, about 5% is solar, wind, and other renewables,
+
+24
+00:02:11,040 --> 00:02:19,280
+4.3% is nuclear, and 6.8% is hydropower. But the rest is still considered high-carbon fossil
+
+25
+00:02:19,280 --> 00:02:24,960
+fuels. And to reach net zero, well, the experts tell us that the vast majority of our energy
+
+26
+00:02:24,960 --> 00:02:31,200
+needs to come from clean renewables, mostly wind and solar. This means we'll need to find
+
+27
+00:02:31,200 --> 00:02:36,160
+ways to keep this energy flowing to customers, even when the weather's not cooperating.
+
+28
+00:02:36,240 --> 00:02:41,680
+People often worry about wind or solar in isolation because, you know, the wind doesn't always blow
+
+29
+00:02:41,680 --> 00:02:46,960
+or the sun can't shine at night. But the thing is, wind and solar actually complement one another
+
+30
+00:02:47,520 --> 00:02:52,560
+fairly well in that the wind is often stronger at night and then the sun, of course, is out
+
+31
+00:02:52,560 --> 00:02:57,120
+there during the day. That's because the atmosphere tends to be more stable at night,
+
+32
+00:02:57,120 --> 00:03:02,960
+which allows for a more uniform wind speed and direction. But that's not true everywhere
+
+33
+00:03:02,960 --> 00:03:08,080
+all the time, and renewable generation isn't always close to demand. We have a lot of wind,
+
+34
+00:03:08,080 --> 00:03:13,760
+we have a lot of solar in areas that are already surpassing the level of demand in those areas,
+
+35
+00:03:13,760 --> 00:03:19,200
+and we just can't pipe that energy to where it needs to go. At least not yet. And if our
+
+36
+00:03:19,200 --> 00:03:24,480
+goal is to increase the amount of renewable energy on the grid as quickly as possible,
+
+37
+00:03:24,480 --> 00:03:30,480
+we have to build solar where it's sunny and wind where it's windy. But we don't necessarily
+
+38
+00:03:30,480 --> 00:03:36,080
+live in those places. For example, the middle of the country has the greatest potential in the US
+
+39
+00:03:36,080 --> 00:03:41,680
+for wind energy generation, but most people live near the coasts. We'll discuss which state produces
+
+40
+00:03:41,680 --> 00:03:47,600
+the highest portion of its energy from renewables, but for now I'll tell you it's not where I
+
+41
+00:03:47,600 --> 00:03:53,200
+expected. So we can fix, you know, a lot of these problems just by having more pathways
+
+42
+00:03:53,200 --> 00:03:59,520
+for those electrons to flow. And that means more transmission. Like, a lot more.
+
+43
+00:03:59,520 --> 00:04:04,880
+The scale of that build-out is enormous. We're talking about roughly doubling, I think,
+
+44
+00:04:04,880 --> 00:04:10,400
+at least our transmission system. We're about at 200,000 miles of transmission today,
+
+45
+00:04:10,400 --> 00:04:16,160
+so that's adding quite a lot of high voltage transmission. This idea of expanding the
+
+46
+00:04:16,160 --> 00:04:21,840
+country's transmission network to facilitate the flow of renewable energy is often called
+
+47
+00:04:21,840 --> 00:04:27,840
+the mega grid. And it won't be cheap. Estimates for new high voltage transmission lines in the
+
+48
+00:04:27,840 --> 00:04:34,720
+US are somewhere between 1.5 and 10 million dollars per mile. To be fair, mining,
+
+49
+00:04:34,720 --> 00:04:39,040
+shipping and buying fossil fuels is also expensive. And once we build renewable
+
+50
+00:04:39,040 --> 00:04:45,120
+infrastructure, the actual energy from the sun and wind is free. Still, even after the mega
+
+51
+00:04:45,120 --> 00:04:50,560
+grid is built, there is likely to be a mismatch between peak energy demand and peak
+
+52
+00:04:50,560 --> 00:04:57,280
+renewable generation. If you add on even a small bit of electricity storage, you can balance out
+
+53
+00:04:57,280 --> 00:05:03,280
+some of the moment-to-moment fluctuations in wind or solar because of clouds or changing winds
+
+54
+00:05:03,280 --> 00:05:11,440
+and get a fairly smooth curve that often matches fairly well with the daily generation profile.
+
+55
+00:05:11,440 --> 00:05:16,560
+And we see this already happening. California, which gets around 17 percent of its energy
+
+56
+00:05:16,560 --> 00:05:20,880
+from solar, leads the country in battery installations on the grid.
+
+57
+00:05:20,880 --> 00:05:24,960
+In California, during the last three months, during the peak demand times,
+
+58
+00:05:24,960 --> 00:05:29,520
+which are before sunrise and after sunset, the batteries that have been installed on
+
+59
+00:05:29,520 --> 00:05:35,120
+California's grid have provided seven to eight percent of California's electricity during these
+
+60
+00:05:35,120 --> 00:05:40,400
+peak times. That's the same amount of electricity as the Diablo Canyon Nuclear
+
+61
+00:05:40,400 --> 00:05:44,160
+Power Plant has been providing. And that's just within a couple of years we've installed
+
+62
+00:05:44,160 --> 00:05:49,840
+all these batteries. The outlook for the future growth of battery installations is excellent.
+
+63
+00:05:49,840 --> 00:05:58,000
+In 2022 alone, the U.S. nearly doubled its battery capacity from 4.7 to 8.7 gigawatts.
+
+64
+00:05:58,000 --> 00:06:04,400
+Battery cost is dropping and unlike traditional power plants, battery power output can respond
+
+65
+00:06:04,400 --> 00:06:09,840
+quickly to changes in demand, which actually increases reliability. This is going to require
+
+66
+00:06:09,840 --> 00:06:15,040
+a lot of investment, a lot of policy and a lot of effort. It's going to be a very complicated
+
+67
+00:06:15,040 --> 00:06:20,160
+process, but also a very necessary one. And at the end of the day, we needed to upgrade this
+
+68
+00:06:20,160 --> 00:06:25,920
+system anyway. It was aging. It was becoming increasingly unreliable. And by doing all this
+
+69
+00:06:25,920 --> 00:06:29,680
+work for the clean energy transition, we're going to modernize the grid along the way.
+
+70
+00:06:31,120 --> 00:06:35,600
+Okay, so we've been painting a pretty rosy picture here of the mega grid so far,
+
+71
+00:06:35,600 --> 00:06:41,920
+but it's not without its problems. Beyond the environmental and humanitarian concerns like mining
+
+72
+00:06:41,920 --> 00:06:48,080
+all the raw materials for such a large build out, one enormous centralized grid may in fact
+
+73
+00:06:48,080 --> 00:06:52,240
+have an Achilles heel. You can have infinite generation at the transmission grid, but
+
+74
+00:06:53,040 --> 00:06:58,320
+the largest percentage of outages happen in distribution. So the distribution is really some
+
+75
+00:06:58,320 --> 00:07:02,240
+of the weakest points in the grid. These are the low voltage points. These are the power poles
+
+76
+00:07:02,240 --> 00:07:08,080
+outside your house as opposed to the high voltage lines that transport energy from power stations.
+
+77
+00:07:08,080 --> 00:07:12,640
+And these low voltage points are where the grid is most susceptible to the elements like high
+
+78
+00:07:12,640 --> 00:07:18,400
+winds, freezing, lightning strikes, and wildfire. And the risk of inclement conditions
+
+79
+00:07:18,400 --> 00:07:23,680
+like these have to be taken seriously as climate change continues making our weather
+
+80
+00:07:23,680 --> 00:07:29,520
+more and more extreme. So it may be wise to consider an additional strategy for getting us
+
+81
+00:07:29,520 --> 00:07:35,200
+to net zero. While the mega grid connects the country's resources by pumping energy across
+
+82
+00:07:35,200 --> 00:07:40,160
+vast distances, what if we generated more of our energy closer to home?
+
+83
+00:07:41,840 --> 00:07:47,840
+So distributed energy resources provides power to your house without having to rely on the
+
+84
+00:07:47,840 --> 00:07:52,800
+power grid as a piece of infrastructure. There's the benefit of just being able to
+
+85
+00:07:52,800 --> 00:07:57,200
+protect your own family and being self-sufficient and not relying on larger
+
+86
+00:07:57,200 --> 00:08:02,880
+infrastructure. You know, people stock up eggs, milk, bread before a storm because they
+
+87
+00:08:02,880 --> 00:08:06,640
+know they're not going to be able to rely on the grocery store being open or being able to
+
+88
+00:08:06,640 --> 00:08:11,200
+get to the grocery store. We're already thinking about self-sufficiency. So why don't
+
+89
+00:08:11,200 --> 00:08:16,880
+we think about that in terms of energy? These distributed energy resources like rooftop solar,
+
+90
+00:08:16,880 --> 00:08:23,040
+mini EVs, and local storage can be operated independently like the diesel generators of
+
+91
+00:08:23,680 --> 00:08:29,600
+But with some hardware upgrades, they can also be connected to a more localized micro grid,
+
+92
+00:08:29,600 --> 00:08:34,560
+enhancing resiliency at the community level. There's also efficiency gains when you generate
+
+93
+00:08:34,560 --> 00:08:39,040
+power closer to consumers. There's ways that you can share energy among the community. So
+
+94
+00:08:39,040 --> 00:08:43,520
+it's not just like you as a single house can provide power for your family. You could also
+
+95
+00:08:43,520 --> 00:08:47,840
+potentially spread that throughout your community to help your neighbors. There's a lot of
+
+96
+00:08:47,840 --> 00:08:52,640
+benefits to these distributed energy resources that go beyond just, you know, the larger
+
+97
+00:08:52,640 --> 00:08:58,960
+country-wide transmission scale goals. There are also benefits such as locating solar panels
+
+98
+00:08:58,960 --> 00:09:04,000
+already on disrupted areas like roofs, parking lots, or even reservoirs instead of
+
+99
+00:09:04,000 --> 00:09:11,520
+disrupting important habitats. But how much power can we generate like this? As much as
+
+100
+00:09:11,520 --> 00:09:19,360
+a fifth of our energy resources could come locally, but that still lives at least four
+
+101
+00:09:19,360 --> 00:09:25,840
+fifths to get from a larger scale and greatly expanded grid. So it's definitely not either
+
+102
+00:09:25,840 --> 00:09:31,680
+or. So back to our original question, how much energy can we produce by using existing
+
+103
+00:09:31,680 --> 00:09:37,440
+technologies for renewables? Can we count on water, wind, and solar alone? Most of the
+
+104
+00:09:37,440 --> 00:09:43,840
+experts we talked to said no, but keep watching because this is where it gets really interesting.
+
+105
+00:09:45,120 --> 00:09:49,120
+My team has done some modeling work for the United States that would suggest that
+
+106
+00:09:49,120 --> 00:09:57,200
+you could use a mix of somewhere between 50% to 80% of variable renewable sources like wind
+
+107
+00:09:57,200 --> 00:10:03,040
+and solar backed with firm clean generation sources like hydroelectricity, nuclear, and
+
+108
+00:10:03,040 --> 00:10:07,440
+geothermal. Now that's for the United States and different countries have different circumstances
+
+109
+00:10:07,440 --> 00:10:13,280
+and would have different optimal percentages of those energy sources. A diversity of resources
+
+110
+00:10:13,280 --> 00:10:18,560
+is really good for the grid. Most of it should be wind and solar, but 100% decarbonization
+
+111
+00:10:18,560 --> 00:10:24,160
+is just extremely expensive. Is it doable? Absolutely. We need a lot of transmission lines.
+
+112
+00:10:24,160 --> 00:10:27,600
+We need a lot of stuff that's going to be built. We need a lot of energy storage or
+
+113
+00:10:27,600 --> 00:10:34,400
+flexible demand. But a more realistic solution is to have a little bit of baseload, nuclear,
+
+114
+00:10:34,400 --> 00:10:38,720
+wind, solar, and a little bit of natural gas. It can definitely help with some of those peak
+
+115
+00:10:38,720 --> 00:10:43,600
+times or some of those emergency times and keep those plants running. But not everybody agrees.
+
+116
+00:10:43,600 --> 00:10:49,440
+Mark believes that going 100% renewable isn't just possible, it's necessary. Like 10 years
+
+117
+00:10:49,440 --> 00:10:54,960
+ago or even 15 years ago, utilities claimed, well, we can't put more than 20% renewables
+
+118
+00:10:54,960 --> 00:11:01,600
+on the grid. And that turned out to be not true entirely, because since then there are
+
+119
+00:11:01,600 --> 00:11:06,640
+many locations that have large penetrations of renewables. California is about 50% renewable.
+
+120
+00:11:07,440 --> 00:11:14,880
+And several states are already over 50%, including Montana, Maine, Iowa, Oregon,
+
+121
+00:11:14,880 --> 00:11:21,440
+Idaho, Washington. And the highest percentage of its own energy? Well, that's South Dakota,
+
+122
+00:11:21,440 --> 00:11:27,920
+which gets most of its energy from wind. And there are many other places around the world.
+
+123
+00:11:27,920 --> 00:11:33,280
+In Australia last summer, the Tasmanian and South Australian grids were 100%
+
+124
+00:11:33,280 --> 00:11:39,760
+and 70% renewable respectively. And they were also the two most reliable grids in the country.
+
+125
+00:11:39,760 --> 00:11:45,600
+At this point, nearly all of these examples are grid connected to some form of fossil fuel or
+
+126
+00:11:45,600 --> 00:11:51,680
+nuclear energy, even if they generate more than 100% of what they use regionally from renewables.
+
+127
+00:11:51,680 --> 00:11:58,240
+But is that necessary in the near future? There was a recent review paper that looked at over
+
+128
+00:11:58,240 --> 00:12:03,040
+700 papers that were evaluating energy in different parts of the world that found that
+
+129
+00:12:03,040 --> 00:12:09,280
+we can go to 100% renewables in the electric power sector or all sectors with just clean
+
+130
+00:12:09,280 --> 00:12:14,640
+renewable energy, no nuclear power, no fossil fuels, no carbon capture, no biofuels in many
+
+131
+00:12:14,640 --> 00:12:20,320
+cases. There's no limit to how much renewables we can put on the grid with sufficient storage.
+
+132
+00:12:21,280 --> 00:12:24,880
+And so when we account for the health cost savings, the climate cost savings,
+
+133
+00:12:24,880 --> 00:12:30,720
+and the energy cost savings, we get, that's called this total social cost. We get a 92 to
+
+134
+00:12:30,720 --> 00:12:36,000
+93% reduction in the social cost of energy by transitioning to wind, water, solar,
+
+135
+00:12:36,000 --> 00:12:41,840
+and a 63% in the direct cost of energy. Mark also explained that if we did choose
+
+136
+00:12:41,920 --> 00:12:48,000
+to go 100% wind, water, and solar, it would cut our total energy needs in half because
+
+137
+00:12:48,000 --> 00:12:53,600
+all of the increased efficiency. For example, combustion engines and cars use energy less
+
+138
+00:12:53,600 --> 00:12:59,760
+efficiently than electric motors, and running gas power plants is only carbon neutral if you
+
+139
+00:12:59,760 --> 00:13:05,680
+also do carbon capture. But you have to generate additional energy to run the carbon
+
+140
+00:13:05,680 --> 00:13:12,000
+capture itself. So while the importance of reaching net zero by 2050 is widely accepted,
+
+141
+00:13:12,000 --> 00:13:18,640
+exactly how we get there is not yet clear, but it is possible with existing technology.
+
+142
+00:13:18,640 --> 00:13:23,680
+And how quickly we choose to make the change determines how much we change the climate.
+
+143
+00:13:23,680 --> 00:13:29,200
+We're really interested in what you think. Will we make the goal of net zero by 2050?
+
+144
+00:13:29,200 --> 00:13:34,800
+And will that be 100% renewables? Or do we need to include some non-renewables,
+
+145
+00:13:34,800 --> 00:13:48,160
+like natural gas and nuclear? Thanks for watching.
+

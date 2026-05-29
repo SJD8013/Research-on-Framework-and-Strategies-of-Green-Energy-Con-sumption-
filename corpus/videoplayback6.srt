@@ -1,0 +1,1544 @@
+1
+00:00:00,000 --> 00:00:07,520
+In this converted parking lot in Silicon Valley, Yuval Behar is demonstrating a pressure release
+
+2
+00:00:07,520 --> 00:00:09,960
+of hydrogen at his startup, ECL.
+
+3
+00:00:09,960 --> 00:00:13,840
+The hydrogen is very, very cold and comes out of the vents and actually freezing the
+
+4
+00:00:13,840 --> 00:00:15,800
+water molecules in the air.
+
+5
+00:00:15,800 --> 00:00:20,520
+Hydrogen is one of the bold alternative power sources seen big investment as AI workloads
+
+6
+00:00:20,520 --> 00:00:23,160
+send energy demand soaring.
+
+7
+00:00:23,160 --> 00:00:27,520
+A chemical reaction between hydrogen and oxygen inside this fuel cell creates extreme
+
+8
+00:00:27,560 --> 00:00:31,960
+heat and water vapor that's converted to power, then stored in large batteries like this
+
+9
+00:00:31,960 --> 00:00:36,920
+Tesla megapack. So it can power a small on-site data center filled with 1,600 NVIDIA
+
+10
+00:00:36,920 --> 00:00:41,280
+GPUs. This is the first data center which is running off grid on hydrogen.
+
+11
+00:00:41,520 --> 00:00:44,520
+Data centers could reach a whopping 12 percent of total U.S.
+
+12
+00:00:44,520 --> 00:00:49,600
+power consumption by 2028, up from less than 4 percent in 2022 before chat GPT
+
+13
+00:00:49,600 --> 00:00:54,080
+hit the scene. Microsoft and Google's renewable energy goals were upended by this
+
+14
+00:00:54,080 --> 00:00:55,520
+sudden need to power AI.
+
+15
+00:00:56,160 --> 00:00:58,840
+Natural gas is fueling the majority of this for now.
+
+16
+00:00:59,200 --> 00:01:03,480
+We are trying to actually ban natural gas just a few months ago.
+
+17
+00:01:03,800 --> 00:01:07,080
+And now it's actually the hottest material out there to actually generate energy.
+
+18
+00:01:07,480 --> 00:01:12,200
+We're starting to restart coal again, which is outrageous that it's happening.
+
+19
+00:01:12,480 --> 00:01:16,600
+Then in January, China unveiled DeepSeq with efficiency breakthroughs that cast doubt on
+
+20
+00:01:16,600 --> 00:01:21,240
+power needs. And the new administration also cast doubt on funding for green energy.
+
+21
+00:01:21,680 --> 00:01:25,720
+I don't think DeepSeq is going to make any difference to the investments in data
+
+22
+00:01:25,720 --> 00:01:30,400
+centers. Moving from sort of Biden's approach, where there was lots of
+
+23
+00:01:30,400 --> 00:01:35,960
+support for renewable energy investment, to whatever Trump is going to do with
+
+24
+00:01:35,960 --> 00:01:38,280
+that, that's going to make a bigger difference.
+
+25
+00:01:38,560 --> 00:01:42,200
+China, meanwhile, is all in on new energy solutions like nuclear fusion,
+
+26
+00:01:42,480 --> 00:01:45,120
+recently breaking records and outpacing the U.S.
+
+27
+00:01:45,120 --> 00:01:46,800
+and government spend to make it happen.
+
+28
+00:01:47,080 --> 00:01:49,160
+I do think that this is a worldwide competition.
+
+29
+00:01:49,200 --> 00:01:53,000
+So big tech is throwing big money at making new kinds of power domestically.
+
+30
+00:01:53,400 --> 00:01:58,000
+OpenAI CEO Sam Altman has invested hundreds of millions in fusion and
+
+31
+00:01:58,000 --> 00:01:59,800
+fission, plus a new type of solar.
+
+32
+00:02:00,200 --> 00:02:04,080
+Amazon's put half a billion into three small nuclear reactor projects.
+
+33
+00:02:04,400 --> 00:02:07,600
+Microsoft has green hydrogen and nuclear fusion deals.
+
+34
+00:02:07,920 --> 00:02:11,000
+Google is helping run some of its data centers on geothermal.
+
+35
+00:02:11,200 --> 00:02:14,920
+What is power demand from AI mean for the power sector and how do we
+
+36
+00:02:14,920 --> 00:02:16,920
+make it clean, clean, reliable and cheap?
+
+37
+00:02:17,000 --> 00:02:18,520
+I think it's the story of the decade.
+
+38
+00:02:18,800 --> 00:02:22,440
+CNBC went behind the scenes at two companies creating energy in unusual
+
+39
+00:02:22,440 --> 00:02:26,720
+ways and talked to the heads of four more to see how they work and ask
+
+40
+00:02:26,720 --> 00:02:30,520
+if an AI power crisis could finally help realize the elusive dream of
+
+41
+00:02:30,520 --> 00:02:32,760
+low carbon, scalable, affordable energy.
+
+42
+00:02:44,080 --> 00:02:48,160
+After OpenAI's chat GPT release in November 2022 made large language
+
+43
+00:02:48,160 --> 00:02:51,720
+models a must have across industries, cloud providers have been racing
+
+44
+00:02:51,720 --> 00:02:53,440
+to build data centers that can handle them.
+
+45
+00:02:53,920 --> 00:02:58,880
+Microsoft, Meta, Google and Amazon spent a combined 125 billion on data
+
+46
+00:02:58,880 --> 00:03:02,760
+centers in 2024, and those data centers need more and more power to
+
+47
+00:03:02,760 --> 00:03:04,280
+train and run AI models.
+
+48
+00:03:04,760 --> 00:03:08,880
+The AI frenzy has data center power demand rising 15 to 20 percent
+
+49
+00:03:09,200 --> 00:03:11,200
+every year through 2030 in the U.S.
+
+50
+00:03:11,680 --> 00:03:15,760
+An average data center, which is about 100 megawatts, consumes as
+
+51
+00:03:15,760 --> 00:03:18,280
+much energy as 100,000 U.S.
+
+52
+00:03:18,280 --> 00:03:21,400
+households. Then last month DeepSeq flipped the script.
+
+53
+00:03:21,720 --> 00:03:25,120
+Its more efficient models made some ask, will the AI fueled surge in
+
+54
+00:03:25,120 --> 00:03:26,200
+power demand continue?
+
+55
+00:03:26,600 --> 00:03:28,560
+Everyone will look at what they've done and copy that.
+
+56
+00:03:28,600 --> 00:03:32,160
+So we'll see everybody suddenly getting order of magnitude or two more
+
+57
+00:03:32,160 --> 00:03:34,760
+efficient. I think it's just going to create more demand sooner.
+
+58
+00:03:35,160 --> 00:03:37,840
+Ideally, what comes from some of this is a renewed focus of saying,
+
+59
+00:03:37,840 --> 00:03:39,640
+hey, like, we need to lead this in the U.S.
+
+60
+00:03:39,840 --> 00:03:43,320
+It's unclear if energy startups will also continue to receive Biden
+
+61
+00:03:43,320 --> 00:03:45,160
+era federal grants and tax breaks.
+
+62
+00:03:45,600 --> 00:03:50,040
+How does a Trump administration change this story around alternate
+
+63
+00:03:50,040 --> 00:03:51,120
+energy investments?
+
+64
+00:03:52,000 --> 00:03:55,640
+I think the Trump administration has pretty clearly said that they
+
+65
+00:03:55,640 --> 00:03:58,840
+want to invest in oil and gas.
+
+66
+00:03:59,160 --> 00:04:02,200
+We will drill, baby, drill.
+
+67
+00:04:03,760 --> 00:04:07,320
+I would be worried if I was trying to build and fund a first of a
+
+68
+00:04:07,320 --> 00:04:09,680
+kind of something completely new right now.
+
+69
+00:04:09,840 --> 00:04:12,920
+The new Environmental Protection Agency head has called for clean
+
+70
+00:04:12,960 --> 00:04:16,240
+power as the U.S. strives to become the AI capital of the world.
+
+71
+00:04:16,720 --> 00:04:19,720
+And a few days before China's DeepSeq release, President Trump
+
+72
+00:04:19,760 --> 00:04:23,600
+announced Stargate, a joint venture to fund domestic AI infrastructure,
+
+73
+00:04:23,680 --> 00:04:27,160
+including data centers, with up to 500 billion dollars over the
+
+74
+00:04:27,160 --> 00:04:30,680
+next four years, with investments from SoftBank, OpenAI and
+
+75
+00:04:30,680 --> 00:04:34,280
+Oracle. If that goes through, will we need all these alternate
+
+76
+00:04:34,280 --> 00:04:38,240
+energy projects to fund that much AI?
+
+77
+00:04:38,520 --> 00:04:41,480
+Potentially, but I mean, they could do it with gas power.
+
+78
+00:04:41,640 --> 00:04:44,800
+The simple, easiest thing you can build is lots of big gas powered
+
+79
+00:04:44,800 --> 00:04:48,440
+plants. Indeed, as major cloud providers build power hungry data
+
+80
+00:04:48,440 --> 00:04:51,720
+centers, their pledges to become carbon free are getting harder to
+
+81
+00:04:51,720 --> 00:04:54,960
+achieve. Google's latest environmental report says greenhouse
+
+82
+00:04:54,960 --> 00:04:59,400
+gas emissions rose nearly 50 percent from 2019 to 2023, in
+
+83
+00:04:59,400 --> 00:05:01,480
+part because of data center energy consumption.
+
+84
+00:05:02,000 --> 00:05:05,560
+Microsoft's emissions rose more than 29 percent due to data
+
+85
+00:05:05,560 --> 00:05:08,520
+centers designed and optimized to support AI workloads.
+
+86
+00:05:08,960 --> 00:05:12,520
+Power needs are so high that some plans to close coal fired power
+
+87
+00:05:12,520 --> 00:05:15,920
+plants are being put on hold, like in Kansas City, where Meta is
+
+88
+00:05:15,920 --> 00:05:17,640
+building an AI focused data center.
+
+89
+00:05:17,880 --> 00:05:20,920
+It interrupts the transition to renewable power.
+
+90
+00:05:21,080 --> 00:05:24,160
+We had enough renewables coming online for where we thought we
+
+91
+00:05:24,160 --> 00:05:27,080
+were going. And all of a sudden they've got all this new
+
+92
+00:05:27,080 --> 00:05:27,960
+additional demand.
+
+93
+00:05:28,200 --> 00:05:31,440
+We're going to need everything that we can get, especially
+
+94
+00:05:31,440 --> 00:05:34,120
+those technologies that are always on, that are providing
+
+95
+00:05:34,120 --> 00:05:36,480
+electricity continuously, 24 hours a day.
+
+96
+00:05:36,680 --> 00:05:39,600
+The most readily available renewables, wind and solar, don't
+
+97
+00:05:39,600 --> 00:05:40,760
+typically fit this bill.
+
+98
+00:05:46,040 --> 00:05:49,040
+That's why Bahar founded ECL in Mountain View, California, where
+
+99
+00:05:49,040 --> 00:05:49,840
+he gave us a tour.
+
+100
+00:05:50,120 --> 00:05:53,080
+We had a goal to actually deliver a fully sustainable data
+
+101
+00:05:53,080 --> 00:05:55,640
+center that will have zero emission coming out of it and
+
+102
+00:05:55,640 --> 00:05:56,520
+zero water use.
+
+103
+00:05:56,840 --> 00:05:59,800
+Hydrogen is not usually emissions free, but it is able to
+
+104
+00:05:59,800 --> 00:06:03,320
+power ECL's small one megawatt AI data center entirely off
+
+105
+00:06:03,320 --> 00:06:06,280
+grid and cooled only by the water created on site.
+
+106
+00:06:06,720 --> 00:06:09,240
+Water is a byproduct of hydrogen power generation.
+
+107
+00:06:09,480 --> 00:06:12,560
+And then we feed that water back into our cooling system to
+
+108
+00:06:12,560 --> 00:06:14,920
+be able to deliver water-based cooling.
+
+109
+00:06:15,280 --> 00:06:18,120
+Every couple of weeks, this tank is filled with 16,000
+
+110
+00:06:18,120 --> 00:06:20,720
+gallons of hydrogen trucked in from Southern California or
+
+111
+00:06:20,720 --> 00:06:24,040
+Nevada. There are three main types of hydrogen, known by
+
+112
+00:06:24,040 --> 00:06:26,240
+different color codes depending on how they're made.
+
+113
+00:06:26,640 --> 00:06:29,880
+Gray hydrogen accounts for some 95 percent of the world's
+
+114
+00:06:29,880 --> 00:06:32,600
+current consumption and is made using fossil fuels,
+
+115
+00:06:32,800 --> 00:06:35,640
+releasing a significant amount of CO2 when it's produced.
+
+116
+00:06:36,120 --> 00:06:39,000
+Blue hydrogen uses the same process, but with carbon
+
+117
+00:06:39,000 --> 00:06:40,400
+capture to reduce the impact.
+
+118
+00:06:40,720 --> 00:06:42,480
+That's primarily what ECL receives.
+
+119
+00:06:42,920 --> 00:06:45,760
+Green hydrogen is produced from renewable energy through a
+
+120
+00:06:45,760 --> 00:06:48,880
+significantly more expensive process using wind or solar
+
+121
+00:06:48,880 --> 00:06:50,360
+to split water molecules apart.
+
+122
+00:06:50,600 --> 00:06:54,480
+The completely green hydrogen is a tiny fraction of the
+
+123
+00:06:54,480 --> 00:06:56,800
+hydrogen that's available and it's more expensive.
+
+124
+00:06:57,240 --> 00:07:00,200
+The Biden administration in January finalized a major tax
+
+125
+00:07:00,200 --> 00:07:03,000
+credit for clean hydrogen and previously awarded some
+
+126
+00:07:03,000 --> 00:07:05,960
+seven billion dollars to jumpstart clean hydrogen at seven
+
+127
+00:07:05,960 --> 00:07:08,680
+hydrogen hubs connected to companies like Amazon and Exxon
+
+128
+00:07:08,680 --> 00:07:12,000
+Mobil. Trump, however, has called Biden climate policies a
+
+129
+00:07:12,000 --> 00:07:13,040
+green new scam.
+
+130
+00:07:13,440 --> 00:07:17,000
+The Trump administration has said that energy independence
+
+131
+00:07:17,000 --> 00:07:18,120
+is very important for them.
+
+132
+00:07:18,440 --> 00:07:21,200
+So I don't think there will be a reduction in the level
+
+133
+00:07:21,200 --> 00:07:24,480
+of support. In Texas, ECL is building a data center that's
+
+134
+00:07:24,480 --> 00:07:27,040
+a thousand times bigger than its pilot site in California.
+
+135
+00:07:27,440 --> 00:07:30,480
+The one gigawatt project is near some 600 miles of
+
+136
+00:07:30,480 --> 00:07:33,320
+hydrogen pipelines, so it won't need to be trucked in and
+
+137
+00:07:33,320 --> 00:07:36,840
+stored. ECL plans to complete the eight billion dollar project
+
+138
+00:07:36,840 --> 00:07:40,120
+in twenty twenty nine and run it entirely on green hydrogen.
+
+139
+00:07:40,360 --> 00:07:42,880
+Eventually, we're defining a new type of hydrogen called
+
+140
+00:07:42,880 --> 00:07:46,600
+turquoise, which is a mix of blue and green until we'll be
+
+141
+00:07:46,600 --> 00:07:48,640
+able to get to 100 percent green, which is probably going
+
+142
+00:07:48,640 --> 00:07:49,920
+to take between four and five years.
+
+143
+00:07:50,200 --> 00:07:53,080
+For now, with blue hydrogen, Bahar says ECL has gotten the
+
+144
+00:07:53,080 --> 00:07:56,080
+price down to six cents per kilowatt hour, about a third
+
+145
+00:07:56,080 --> 00:07:57,760
+the average price of power in the U.S.
+
+146
+00:07:58,200 --> 00:08:01,160
+He says ECL has four customers committed at the Texas site so
+
+147
+00:08:01,160 --> 00:08:03,240
+far and is in talks with 16 more.
+
+148
+00:08:03,440 --> 00:08:07,200
+It's the Microsoft, Facebook's, Amazon's and Google's of the
+
+149
+00:08:07,200 --> 00:08:11,040
+world, which require all of this technology to be placed
+
+150
+00:08:11,040 --> 00:08:14,480
+somewhere. And right now, somewhere is nowhere because
+
+151
+00:08:14,480 --> 00:08:16,840
+there's no more availability of data center space in the
+
+152
+00:08:16,840 --> 00:08:17,600
+United States.
+
+153
+00:08:23,120 --> 00:08:25,720
+But so far, much of the hype and spend has focused on
+
+154
+00:08:25,760 --> 00:08:29,240
+nuclear. So this is our nuclear reactor model, a prototype
+
+155
+00:08:29,240 --> 00:08:32,040
+that we've staged here in Washington, D.C., at full
+
+156
+00:08:32,040 --> 00:08:35,480
+scale. Washington, D.C.-based Last Energy is one of many
+
+157
+00:08:35,480 --> 00:08:38,400
+companies that have gone all in on small modular reactors
+
+158
+00:08:38,400 --> 00:08:41,760
+or SMRs. This is everything that you need to have a
+
+159
+00:08:41,760 --> 00:08:45,160
+nuclear battery, create 80 megawatts of heat and
+
+160
+00:08:45,160 --> 00:08:47,440
+eventually 20 megawatts of electricity.
+
+161
+00:08:47,680 --> 00:08:50,120
+The idea is to bring reactors to the data centers.
+
+162
+00:08:50,240 --> 00:08:52,520
+No need to build in proximity of a big nuclear
+
+163
+00:08:52,520 --> 00:08:55,840
+plant. Traditional nuclear power hit a bit of a period of
+
+164
+00:08:55,840 --> 00:08:59,840
+stagnation several decades ago between the rising
+
+165
+00:08:59,840 --> 00:09:03,160
+construction costs and the lengthy timelines to deliver
+
+166
+00:09:03,160 --> 00:09:05,600
+the product. It proved unfeasible.
+
+167
+00:09:05,960 --> 00:09:08,760
+So Amazon, Google and Microsoft are all investing in
+
+168
+00:09:08,760 --> 00:09:11,800
+SMRs. META is seeking developers to help it add up
+
+169
+00:09:11,800 --> 00:09:14,640
+to four gigawatts of nuclear generation capacity by the
+
+170
+00:09:14,640 --> 00:09:17,800
+early 2030s, and Last Energy submitted a proposal.
+
+171
+00:09:18,120 --> 00:09:20,160
+In fact, half of Last Energy's 80 commercial
+
+172
+00:09:20,160 --> 00:09:22,960
+agreements for 20 megawatt units are going to AI data
+
+173
+00:09:22,960 --> 00:09:25,080
+centers. And then the other half are going to more
+
+174
+00:09:25,080 --> 00:09:28,520
+traditional industrial applications.
+
+175
+00:09:28,840 --> 00:09:33,040
+This includes pulp and paper, cement, sugar processing,
+
+176
+00:09:33,240 --> 00:09:34,960
+steel tube manufacturing.
+
+177
+00:09:35,200 --> 00:09:37,760
+Last Energy's first four SMRs are scheduled to come
+
+178
+00:09:37,760 --> 00:09:41,240
+online in 2027, powering data centers on a former coal
+
+179
+00:09:41,240 --> 00:09:42,400
+plant site in Wales.
+
+180
+00:09:42,680 --> 00:09:45,640
+But with AI demands already here, some traditional plants
+
+181
+00:09:45,640 --> 00:09:46,720
+are getting another life.
+
+182
+00:09:47,160 --> 00:09:49,920
+Microsoft is restarting a mothballed nuclear plant on
+
+183
+00:09:49,920 --> 00:09:52,320
+Three Mile Island in Pennsylvania that's been shut
+
+184
+00:09:52,320 --> 00:09:55,200
+down since 2019 and was the scene of the worst
+
+185
+00:09:55,200 --> 00:09:56,960
+commercial nuclear accident in U.S.
+
+186
+00:09:56,960 --> 00:09:58,520
+history in 1979.
+
+187
+00:09:59,000 --> 00:10:01,440
+Radiation has always been a threat, whether it's from a
+
+188
+00:10:01,440 --> 00:10:04,160
+potential leak during an accident or safely disposing
+
+189
+00:10:04,160 --> 00:10:05,880
+of the resulting radioactive waste.
+
+190
+00:10:06,400 --> 00:10:11,160
+Our solution by fully encompassing all radioactive
+
+191
+00:10:11,200 --> 00:10:16,840
+material and systems in a 12 inch steel containment
+
+192
+00:10:17,000 --> 00:10:21,000
+structure allows us to mitigate the waste issue by
+
+193
+00:10:21,000 --> 00:10:22,840
+fundamentally isolating it.
+
+194
+00:10:23,080 --> 00:10:26,560
+That's relatively low risk, but you've got to build a
+
+195
+00:10:26,560 --> 00:10:28,720
+safety record around it and they're relatively small
+
+196
+00:10:28,720 --> 00:10:30,760
+reactor. You need a lot of those to power one of
+
+197
+00:10:30,760 --> 00:10:32,480
+these big AI data centers.
+
+198
+00:10:32,840 --> 00:10:35,320
+That's why startup Helion is trying to create a lot
+
+199
+00:10:35,320 --> 00:10:37,640
+more nuclear power in an entirely new way.
+
+200
+00:10:38,160 --> 00:10:39,840
+Instead of shrinking down existing nuclear
+
+201
+00:10:39,840 --> 00:10:42,480
+reactors, Helion is trying to harness energy from a
+
+202
+00:10:42,480 --> 00:10:44,880
+very different type of reaction, fusion, the
+
+203
+00:10:44,880 --> 00:10:46,080
+combining of two atoms.
+
+204
+00:10:46,400 --> 00:10:48,040
+Fusion is the way the sun works.
+
+205
+00:10:48,120 --> 00:10:49,960
+Only here on Earth, we've actually struggled to be
+
+206
+00:10:49,960 --> 00:10:52,200
+able to do it in a commercializable, cost
+
+207
+00:10:52,200 --> 00:10:54,560
+effective way. We've built now a number of machines
+
+208
+00:10:54,560 --> 00:10:55,960
+showing that we can do that.
+
+209
+00:10:56,280 --> 00:10:58,480
+Microsoft has signed on to buy fusion power from
+
+210
+00:10:58,480 --> 00:11:00,120
+Helion for one of its data centers in
+
+211
+00:11:00,120 --> 00:11:01,800
+Washington state in 2028.
+
+212
+00:11:02,320 --> 00:11:04,400
+It's an ambitious goal, considering scientists have
+
+213
+00:11:04,400 --> 00:11:06,360
+been trying for decades to sustain fusion
+
+214
+00:11:06,360 --> 00:11:08,320
+reactions long enough to harness energy from
+
+215
+00:11:08,320 --> 00:11:11,360
+them. Nuclear options are probably five years
+
+216
+00:11:11,360 --> 00:11:14,520
+out. Even if they say maybe 2029, it's
+
+217
+00:11:14,560 --> 00:11:15,640
+probably going to be delayed.
+
+218
+00:11:15,800 --> 00:11:18,160
+No one's actually made fusion work, really.
+
+219
+00:11:18,400 --> 00:11:21,040
+Yeah. Helion's seventh prototype Polaris came
+
+220
+00:11:21,040 --> 00:11:21,920
+online in December.
+
+221
+00:11:22,320 --> 00:11:24,080
+Kirtley says it will be the first to make a
+
+222
+00:11:24,080 --> 00:11:26,160
+fusion reaction that generates electricity,
+
+223
+00:11:26,480 --> 00:11:28,600
+something China's also been racing to achieve.
+
+224
+00:11:29,080 --> 00:11:32,400
+In 2021, Altman invested $375 million in
+
+225
+00:11:32,400 --> 00:11:34,440
+Helion and he's the company's board chair.
+
+226
+00:11:34,720 --> 00:11:37,040
+The goal is to actually cite fusion power at
+
+227
+00:11:37,040 --> 00:11:39,200
+the data center or at least pretty close to
+
+228
+00:11:39,200 --> 00:11:41,080
+it. Helion's goal isn't just to make
+
+229
+00:11:41,080 --> 00:11:43,320
+fusion work, but work as cheaply as possible.
+
+230
+00:11:43,480 --> 00:11:45,560
+Obviously, fusion and the universe scales
+
+231
+00:11:45,920 --> 00:11:48,040
+skills really well. So we've been aiming to
+
+232
+00:11:48,040 --> 00:11:50,280
+get to a fusion system that is on the order
+
+233
+00:11:50,280 --> 00:11:52,440
+of a few cents per kilowatt hour.
+
+234
+00:11:52,680 --> 00:11:54,720
+Affordable nuclear power is also Jacob
+
+235
+00:11:54,720 --> 00:11:56,120
+DeWitt's goal, but with fission.
+
+236
+00:11:56,280 --> 00:11:57,480
+When I learned that you could take
+
+237
+00:11:57,480 --> 00:12:00,160
+basically a golf ball of uranium metal and
+
+238
+00:12:00,160 --> 00:12:01,600
+there's enough energy content in that to
+
+239
+00:12:01,600 --> 00:12:03,640
+power my entire life's energy needs, I
+
+240
+00:12:03,640 --> 00:12:05,280
+was like, this seems like it's from
+
+241
+00:12:05,280 --> 00:12:06,800
+something in science fiction, but oh wait,
+
+242
+00:12:06,800 --> 00:12:07,920
+we're actually doing it now.
+
+243
+00:12:08,080 --> 00:12:10,240
+Fission creates energy by splitting atoms
+
+244
+00:12:10,240 --> 00:12:11,920
+apart instead of fusing them together.
+
+245
+00:12:12,160 --> 00:12:14,040
+It's probably the least risky from a
+
+246
+00:12:14,040 --> 00:12:16,840
+technology point of view and probably the
+
+247
+00:12:16,840 --> 00:12:18,440
+earliest one that we'll see actually up
+
+248
+00:12:18,440 --> 00:12:18,800
+and running.
+
+249
+00:12:19,240 --> 00:12:21,160
+Oklo has plans for thousands of plug
+
+250
+00:12:21,160 --> 00:12:22,960
+and play fission reactors housed below
+
+251
+00:12:22,960 --> 00:12:24,600
+sleek A-frame powerhouses.
+
+252
+00:12:24,840 --> 00:12:26,200
+Nuclear is just such an elegant way to
+
+253
+00:12:26,200 --> 00:12:28,360
+make power and we need to basically
+
+254
+00:12:28,360 --> 00:12:29,040
+unleash that.
+
+255
+00:12:29,360 --> 00:12:31,240
+Oklo expects its first microreactor to
+
+256
+00:12:31,240 --> 00:12:33,240
+come online in 2027 at the Idaho
+
+257
+00:12:33,240 --> 00:12:34,920
+National Laboratory. DeWitt thinks
+
+258
+00:12:34,920 --> 00:12:36,320
+federal support will continue.
+
+259
+00:12:36,440 --> 00:12:37,800
+Those things were actually granted to us
+
+260
+00:12:37,840 --> 00:12:38,640
+under Trump 1.
+
+261
+00:12:39,320 --> 00:12:40,760
+So there's kind of an interesting arc that
+
+262
+00:12:40,760 --> 00:12:41,640
+kind of goes forward here.
+
+263
+00:12:41,840 --> 00:12:43,960
+Sam Altman chairs Oklo's board in addition
+
+264
+00:12:43,960 --> 00:12:44,560
+to Helion's.
+
+265
+00:12:47,080 --> 00:12:49,240
+Oklo went public in May 2024 and has
+
+266
+00:12:49,240 --> 00:12:51,600
+been trending up so far in 2025 after
+
+267
+00:12:51,600 --> 00:12:52,920
+signing a deal with data center
+
+268
+00:12:52,920 --> 00:12:55,440
+operator Switch to deploy 12 gigawatts
+
+269
+00:12:55,440 --> 00:12:57,120
+of power to a fleet of small nuclear
+
+270
+00:12:57,120 --> 00:12:58,600
+reactors through 2044.
+
+271
+00:12:58,920 --> 00:13:00,600
+Enough electricity to power some nine
+
+272
+00:13:00,600 --> 00:13:01,280
+million U.S.
+
+273
+00:13:01,280 --> 00:13:01,880
+households.
+
+274
+00:13:07,480 --> 00:13:09,640
+Some decades old technologies are also
+
+275
+00:13:09,640 --> 00:13:10,680
+seeing renewed interest.
+
+276
+00:13:10,880 --> 00:13:12,920
+Geothermal, for example, Google has
+
+277
+00:13:12,920 --> 00:13:14,560
+partnered with Fervo Energy to help
+
+278
+00:13:14,560 --> 00:13:16,320
+power its data centers in Nevada with
+
+279
+00:13:16,320 --> 00:13:18,120
+electricity made from heat deep within
+
+280
+00:13:18,120 --> 00:13:18,840
+the Earth's core.
+
+281
+00:13:19,040 --> 00:13:20,560
+The first geothermal power plant came
+
+282
+00:13:20,560 --> 00:13:24,000
+online over 100 years ago in Italy.
+
+283
+00:13:24,360 --> 00:13:26,400
+But historically, unless you've had
+
+284
+00:13:26,400 --> 00:13:28,480
+places where there's volcanic
+
+285
+00:13:28,480 --> 00:13:30,080
+activity and where steam is
+
+286
+00:13:30,080 --> 00:13:31,440
+literally coming out of the ground,
+
+287
+00:13:31,440 --> 00:13:33,240
+like parts of Italy or Iceland or
+
+288
+00:13:33,240 --> 00:13:35,440
+New Zealand, it hasn't been viable to
+
+289
+00:13:35,440 --> 00:13:36,440
+develop geothermal.
+
+290
+00:13:36,560 --> 00:13:38,240
+And so as a result, geothermal today
+
+291
+00:13:38,240 --> 00:13:39,560
+is less than 1 percent of the world's
+
+292
+00:13:39,560 --> 00:13:41,120
+electricity. It's less than 1 percent
+
+293
+00:13:41,120 --> 00:13:42,360
+of the electricity in the United
+
+294
+00:13:42,360 --> 00:13:42,880
+States.
+
+295
+00:13:43,160 --> 00:13:44,640
+At its full scale pilot project in
+
+296
+00:13:44,640 --> 00:13:46,440
+Nevada, Fervo drills eight thousand
+
+297
+00:13:46,440 --> 00:13:47,320
+foot deep wells.
+
+298
+00:13:47,480 --> 00:13:48,520
+But then we were able to turn and
+
+299
+00:13:48,520 --> 00:13:50,840
+drill 3000 feet horizontally so
+
+300
+00:13:50,840 --> 00:13:52,560
+that every well we drill is
+
+301
+00:13:52,560 --> 00:13:53,720
+getting access to much more
+
+302
+00:13:53,720 --> 00:13:55,480
+geothermal reservoir than a
+
+303
+00:13:55,480 --> 00:13:56,320
+vertical well would.
+
+304
+00:13:56,560 --> 00:13:57,800
+The deep wells get filled with
+
+305
+00:13:57,800 --> 00:13:59,360
+water heated by the Earth's core.
+
+306
+00:13:59,600 --> 00:14:00,920
+Steam is pumped back to the
+
+307
+00:14:00,920 --> 00:14:02,640
+surface where it powers a turbine
+
+308
+00:14:02,640 --> 00:14:03,720
+that generates electricity.
+
+309
+00:14:04,200 --> 00:14:05,840
+Fervo's first three megawatt site
+
+310
+00:14:05,840 --> 00:14:07,240
+in Nevada has been producing power
+
+311
+00:14:07,240 --> 00:14:08,320
+since 2023.
+
+312
+00:14:08,760 --> 00:14:10,360
+Fervo is also working with Google
+
+313
+00:14:10,360 --> 00:14:12,760
+on a new, bigger 115 megawatt
+
+314
+00:14:12,760 --> 00:14:14,720
+site set to come online by 2030
+
+315
+00:14:14,720 --> 00:14:15,280
+in Nevada.
+
+316
+00:14:15,680 --> 00:14:17,200
+In Utah, a two billion dollar
+
+317
+00:14:17,200 --> 00:14:18,640
+project is slated to deliver
+
+318
+00:14:18,640 --> 00:14:20,040
+geothermal power to the grid
+
+319
+00:14:20,040 --> 00:14:21,680
+next year, with plans to scale
+
+320
+00:14:21,680 --> 00:14:23,920
+to 400 megawatts by 2028.
+
+321
+00:14:24,160 --> 00:14:25,240
+Enough to power nearly half a
+
+322
+00:14:25,240 --> 00:14:25,880
+million homes.
+
+323
+00:14:26,120 --> 00:14:27,200
+Then there's solar, a
+
+324
+00:14:27,200 --> 00:14:28,520
+plentiful green energy source,
+
+325
+00:14:28,520 --> 00:14:29,560
+but tricky to capture
+
+326
+00:14:29,560 --> 00:14:31,560
+consistently for 24-7 needs.
+
+327
+00:14:31,800 --> 00:14:33,840
+And so the way to solve that
+
+328
+00:14:33,840 --> 00:14:36,480
+is to try to combine solar
+
+329
+00:14:36,480 --> 00:14:38,560
+panels with batteries.
+
+330
+00:14:38,880 --> 00:14:40,440
+Altman invested 20 million at
+
+331
+00:14:40,440 --> 00:14:41,360
+Exowatt last year.
+
+332
+00:14:41,600 --> 00:14:43,600
+We've invented this special
+
+333
+00:14:43,600 --> 00:14:46,360
+lens that captures the solar
+
+334
+00:14:46,360 --> 00:14:48,040
+energy and converts it to
+
+335
+00:14:48,440 --> 00:14:50,000
+high temperature heat.
+
+336
+00:14:50,200 --> 00:14:51,840
+And so this allows us to store
+
+337
+00:14:51,840 --> 00:14:54,200
+the heat in these heat
+
+338
+00:14:54,200 --> 00:14:55,840
+batteries or thermal batteries
+
+339
+00:14:55,880 --> 00:14:57,920
+very cost-effectively, especially
+
+340
+00:14:57,920 --> 00:14:59,040
+as compared to electricity.
+
+341
+00:14:59,320 --> 00:15:00,560
+All of this is packaged in a
+
+342
+00:15:00,560 --> 00:15:02,680
+modular system that is roughly
+
+343
+00:15:02,680 --> 00:15:04,200
+the size of a 40-foot shipping
+
+344
+00:15:04,200 --> 00:15:04,800
+container.
+
+345
+00:15:05,120 --> 00:15:07,080
+Hapi says 1,100 of Exowatt's
+
+346
+00:15:07,080 --> 00:15:08,920
+25-kilowatt-hour modules will
+
+347
+00:15:08,920 --> 00:15:09,840
+be deployed this year.
+
+348
+00:15:10,200 --> 00:15:11,200
+That's a fraction of what's
+
+349
+00:15:11,200 --> 00:15:12,520
+needed to power a data center,
+
+350
+00:15:12,520 --> 00:15:13,680
+but the idea is to sell
+
+351
+00:15:13,680 --> 00:15:14,920
+multiple modules to meet the
+
+352
+00:15:14,920 --> 00:15:16,360
+precise energy demands of each
+
+353
+00:15:16,360 --> 00:15:17,960
+site. The modules currently
+
+354
+00:15:17,960 --> 00:15:20,040
+sell for $7,500 and make
+
+355
+00:15:20,040 --> 00:15:21,560
+electricity at about 4 cents
+
+356
+00:15:21,560 --> 00:15:22,320
+per kilowatt hour.
+
+357
+00:15:22,800 --> 00:15:23,640
+The goal is to sell a
+
+358
+00:15:23,640 --> 00:15:24,720
+couple million in the next
+
+359
+00:15:24,720 --> 00:15:26,440
+two years and, with scale, to
+
+360
+00:15:26,440 --> 00:15:27,680
+bring that cost down to just
+
+361
+00:15:27,680 --> 00:15:29,000
+one cent per kilowatt hour.
+
+362
+00:15:29,200 --> 00:15:30,120
+Energy at the end of the day
+
+363
+00:15:30,120 --> 00:15:30,960
+is a commodity.
+
+364
+00:15:31,440 --> 00:15:33,200
+People really don't care how
+
+365
+00:15:33,200 --> 00:15:34,280
+you produce your energy.
+
+366
+00:15:34,280 --> 00:15:35,840
+They just care how expensive
+
+367
+00:15:35,840 --> 00:15:36,160
+it is.
+
+368
+00:15:36,440 --> 00:15:37,400
+As the world gains a better
+
+369
+00:15:37,400 --> 00:15:38,680
+grasp on the efficiency of
+
+370
+00:15:38,680 --> 00:15:40,200
+China's deep-seek, time will
+
+371
+00:15:40,200 --> 00:15:41,800
+tell if power demand continues
+
+372
+00:15:41,800 --> 00:15:42,640
+at breakneck speed.
+
+373
+00:15:43,240 --> 00:15:44,080
+But at least for now,
+
+374
+00:15:44,160 --> 00:15:45,160
+alternative energies are
+
+375
+00:15:45,160 --> 00:15:46,120
+benefiting from the deep
+
+376
+00:15:46,120 --> 00:15:47,000
+pockets of AI.
+
+377
+00:15:47,240 --> 00:15:48,680
+What's the right way to fix
+
+378
+00:15:49,240 --> 00:15:50,520
+global warming and
+
+379
+00:15:50,520 --> 00:15:51,520
+decarbonization?
+
+380
+00:15:51,520 --> 00:15:52,160
+It's like all of the
+
+381
+00:15:52,160 --> 00:15:53,640
+things. You want to bias
+
+382
+00:15:53,640 --> 00:15:55,080
+your investments towards the
+
+383
+00:15:55,080 --> 00:15:56,280
+things that are lowest cost
+
+384
+00:15:56,280 --> 00:15:58,560
+now, but you have to invest
+
+385
+00:15:58,560 --> 00:15:59,560
+in what's going to come.
+
+386
+00:15:59,880 --> 00:16:00,880
+Otherwise it won't arrive.
+

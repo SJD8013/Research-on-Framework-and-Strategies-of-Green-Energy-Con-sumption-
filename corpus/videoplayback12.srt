@@ -1,0 +1,456 @@
+1
+00:00:00,000 --> 00:00:03,840
+The Bay of Fundy in eastern Canada has the highest tides in the world,
+
+2
+00:00:03,840 --> 00:00:07,600
+anything up to 16 metres difference between low tide and high tide.
+
+3
+00:00:07,600 --> 00:00:09,760
+And the effects of that show up in a few places around here,
+
+4
+00:00:09,760 --> 00:00:12,880
+like Hokewell Rocks, where I'm not standing on a beach right now,
+
+5
+00:00:12,880 --> 00:00:16,000
+I'm standing on the ocean floor. That's how far the tide is out.
+
+6
+00:00:16,000 --> 00:00:17,760
+Actually, I'm kind of sinking into it.
+
+7
+00:00:17,760 --> 00:00:20,800
+But in a few hours' time, those rocks will be halfway underwater,
+
+8
+00:00:20,800 --> 00:00:25,760
+and if I stuck around, I would be drowning in very cold, very fast, and very deep ocean.
+
+9
+00:00:26,480 --> 00:00:27,520
+But I'm not going to do that.
+
+10
+00:00:27,520 --> 00:00:30,960
+Instead, I'm going to go about 40 kilometres that way to Monkton.
+
+11
+00:00:30,960 --> 00:00:33,200
+It's the next morning, it is very cold,
+
+12
+00:00:33,200 --> 00:00:36,640
+and I'm flying a drone to try and get a shot of the Tidal Boar.
+
+13
+00:00:36,640 --> 00:00:39,840
+This is one of the few places in the world where every high tide,
+
+14
+00:00:39,840 --> 00:00:43,040
+a wave of water washes upstream against the current.
+
+15
+00:00:43,600 --> 00:00:47,200
+But the most obvious sign of the tides around here is in St John,
+
+16
+00:00:47,200 --> 00:00:51,120
+at the Reversing Falls, where a massive river meets the Bay of Fundy
+
+17
+00:00:51,120 --> 00:00:54,160
+at a narrow channel filled with rocks and snags.
+
+18
+00:00:54,160 --> 00:00:57,440
+This isn't just a tidal river, it's a tidal set of rapids.
+
+19
+00:00:57,600 --> 00:00:59,680
+Calling it a waterfall is maybe a bit generous,
+
+20
+00:00:59,680 --> 00:01:02,320
+but at low tide, the water definitely has a gradient.
+
+21
+00:01:02,320 --> 00:01:05,200
+It drops a couple metres in height over a really short distance.
+
+22
+00:01:05,200 --> 00:01:09,280
+And then a few hours later, at high tide, the whole flow reverses,
+
+23
+00:01:09,280 --> 00:01:12,160
+and the river's dropping a few metres in height the other way.
+
+24
+00:01:12,160 --> 00:01:14,560
+And so the obvious question I had was,
+
+25
+00:01:14,560 --> 00:01:17,680
+why has nobody turned that bay into a power station yet?
+
+26
+00:01:18,560 --> 00:01:22,560
+Actually, question number one, why are the tides so high here?
+
+27
+00:01:22,560 --> 00:01:25,840
+To answer that, I'll use the bathtub in my hotel room.
+
+28
+00:01:25,840 --> 00:01:28,400
+For this scientifically rigorous demonstration,
+
+29
+00:01:28,400 --> 00:01:31,360
+the Bay of Fundy is represented by the bathtub,
+
+30
+00:01:31,360 --> 00:01:35,920
+and the Atlantic tides and all the unimaginable pressure created by megatons of water
+
+31
+00:01:35,920 --> 00:01:38,480
+is represented by my arm.
+
+32
+00:01:38,480 --> 00:01:40,000
+So, moon pulls on the ocean,
+
+33
+00:01:40,000 --> 00:01:42,000
+tide comes in, pressure gets applied,
+
+34
+00:01:43,120 --> 00:01:46,720
+and a wave heads down the bathtub, the Bay of Fundy, and bounces back.
+
+35
+00:01:46,720 --> 00:01:49,200
+Because it's not like the water all rises simultaneously.
+
+36
+00:01:49,200 --> 00:01:50,000
+It takes time.
+
+37
+00:01:50,000 --> 00:01:52,960
+And yes, the scale here is colossally different,
+
+38
+00:01:52,960 --> 00:01:56,480
+but you still get a wave effect, a reflection, and a trough that follows the wave.
+
+39
+00:01:56,480 --> 00:01:57,920
+Tick, tock.
+
+40
+00:01:58,800 --> 00:02:00,720
+Tick, tock.
+
+41
+00:02:00,720 --> 00:02:03,920
+And that will always take roughly the same time to go up and bounce back.
+
+42
+00:02:03,920 --> 00:02:06,720
+It'll be affected a little bit by the weather and water temperature.
+
+43
+00:02:06,720 --> 00:02:10,400
+So what happens when the next tide comes in?
+
+44
+00:02:10,400 --> 00:02:14,640
+If I time each push to go with the wave that's already there,
+
+45
+00:02:14,640 --> 00:02:20,000
+then very quickly you start seeing a resonant frequency and a lot of power.
+
+46
+00:02:23,040 --> 00:02:25,360
+Worked way better than I expected it to.
+
+47
+00:02:25,360 --> 00:02:29,760
+The resonant frequency of the Bay of Fundy is roughly 12 and a half hours,
+
+48
+00:02:29,760 --> 00:02:31,600
+the same as the tidal cycle.
+
+49
+00:02:31,600 --> 00:02:34,480
+Combine that with geography that's less like a bathtub and more like a funnel
+
+50
+00:02:34,480 --> 00:02:36,880
+getting tighter and tighter as that wave comes in,
+
+51
+00:02:36,880 --> 00:02:39,440
+and you have the highest tides in the world.
+
+52
+00:02:39,440 --> 00:02:40,400
+Right there.
+
+53
+00:02:40,400 --> 00:02:43,120
+The power is immense, and it's obvious.
+
+54
+00:02:43,120 --> 00:02:46,400
+And if it could be harnessed, then it'd be reliable and renewable.
+
+55
+00:02:46,400 --> 00:02:51,280
+Intermittent, sure, but on a schedule that would be simple for the grid to predict and plan around.
+
+56
+00:02:51,360 --> 00:02:54,960
+So why aren't there tidal power stations all around the Bay of Fundy?
+
+57
+00:02:56,080 --> 00:02:58,000
+Well, the answer is it's been tried.
+
+58
+00:02:58,000 --> 00:02:58,800
+A lot.
+
+59
+00:02:58,800 --> 00:03:00,960
+Usually in the Minas Basin,
+
+60
+00:03:00,960 --> 00:03:05,200
+where several companies have put millions and millions of dollars behind technical trials.
+
+61
+00:03:05,200 --> 00:03:08,880
+And every time, the Bay of Fundy breaks the turbines.
+
+62
+00:03:08,880 --> 00:03:11,440
+2009, a turbine was torn apart.
+
+63
+00:03:11,440 --> 00:03:13,440
+2010, two blades broken off.
+
+64
+00:03:13,440 --> 00:03:15,840
+2018, damaged beyond repair.
+
+65
+00:03:15,840 --> 00:03:18,400
+Turbines in these waters have to be light enough to spin
+
+66
+00:03:18,400 --> 00:03:20,560
+but strong enough to resist high-speed salt water
+
+67
+00:03:20,560 --> 00:03:23,440
+that carries huge amounts of sediment and big rocks along with it.
+
+68
+00:03:23,440 --> 00:03:25,600
+And in winter, enormous chunks of sea ice.
+
+69
+00:03:25,600 --> 00:03:28,160
+Oh, and that's before we even start talking about the concerns
+
+70
+00:03:28,160 --> 00:03:30,880
+from First Nations people and commercial fishing operations
+
+71
+00:03:30,880 --> 00:03:34,400
+that maybe putting a load of giant spinning things in the water
+
+72
+00:03:34,400 --> 00:03:36,320
+might cause some problems for fish.
+
+73
+00:03:36,320 --> 00:03:37,760
+But people are still trying.
+
+74
+00:03:37,760 --> 00:03:39,840
+There are more experimental turbines planned.
+
+75
+00:03:40,480 --> 00:03:41,040
+Can it be done?
+
+76
+00:03:42,080 --> 00:03:42,720
+Maybe.
+
+77
+00:03:42,720 --> 00:03:44,720
+I thought about doing long interviews
+
+78
+00:03:44,720 --> 00:03:47,120
+with the tidal power companies and their opponents around here,
+
+79
+00:03:47,120 --> 00:03:51,040
+but those interviews would have sounded the same 20 years ago.
+
+80
+00:03:51,040 --> 00:03:54,240
+And the result would just be a much longer way of saying
+
+81
+00:03:54,240 --> 00:03:55,840
+maybe, if it can ever be done,
+
+82
+00:03:55,840 --> 00:03:57,440
+safely and reliably, it'd be brilliant.
+
+83
+00:03:57,440 --> 00:03:58,320
+I hope that happens.
+
+84
+00:03:58,960 --> 00:04:00,880
+But there's also a decent chance that the Bay of Fundy
+
+85
+00:04:00,880 --> 00:04:02,800
+is just going to tear the turbines apart again
+
+86
+00:04:02,800 --> 00:04:05,120
+and in 20 years, the answer will still be
+
+87
+00:04:05,920 --> 00:04:06,320
+maybe.
+
+88
+00:04:07,200 --> 00:04:08,880
+And now, today's sponsor.
+
+89
+00:04:08,880 --> 00:04:11,360
+I saved $200 on the rental car that got me here
+
+90
+00:04:11,360 --> 00:04:12,800
+because I used NordVPN.
+
+91
+00:04:12,800 --> 00:04:15,280
+Turns out some car rental companies charge locals more.
+
+92
+00:04:15,280 --> 00:04:17,200
+Same car, same contract, same everything.
+
+93
+00:04:17,200 --> 00:04:19,520
+I went all the way to the final checkout to make sure.
+
+94
+00:04:19,520 --> 00:04:21,520
+But because I clicked NordVPN's magic button
+
+95
+00:04:21,520 --> 00:04:23,360
+that let me pretend I was still back in the UK,
+
+96
+00:04:23,360 --> 00:04:25,520
+I got quoted the UK price, which is a lot cheaper.
+
+97
+00:04:25,520 --> 00:04:26,640
+I've no idea why,
+
+98
+00:04:26,640 --> 00:04:28,720
+but that one transaction was worth way more
+
+99
+00:04:28,720 --> 00:04:30,560
+than what I paid for a two-year subscription.
+
+100
+00:04:30,560 --> 00:04:31,840
+Plus, being in Canada,
+
+101
+00:04:31,840 --> 00:04:33,520
+some British sites keep trying to be helpful
+
+102
+00:04:33,520 --> 00:04:35,760
+and automatically redirect me to .ca domains
+
+103
+00:04:35,760 --> 00:04:38,080
+or even occasionally say that I can't access them at all
+
+104
+00:04:38,080 --> 00:04:39,440
+because I'm not a local.
+
+105
+00:04:39,440 --> 00:04:41,760
+Now I can say my phone or laptop are in the UK
+
+106
+00:04:41,760 --> 00:04:43,680
+or any one of about 60 other countries if I want
+
+107
+00:04:43,680 --> 00:04:45,920
+and a lot of stuff just works for me.
+
+108
+00:04:45,920 --> 00:04:47,040
+On my laptop and my phone,
+
+109
+00:04:47,040 --> 00:04:49,120
+up to six devices at the same time if I wanted.
+
+110
+00:04:49,120 --> 00:04:51,520
+If you go to NordVPN.com slash Tom Scott,
+
+111
+00:04:51,520 --> 00:04:53,600
+you'll find the best deal they're currently offering.
+
+112
+00:04:53,600 --> 00:04:56,240
+And there's a 30-day money-back guarantee
+
+113
+00:04:56,240 --> 00:04:57,680
+just in case you change your mind
+
+114
+00:04:57,680 --> 00:04:59,920
+the same way this waterfall changes direction.
+

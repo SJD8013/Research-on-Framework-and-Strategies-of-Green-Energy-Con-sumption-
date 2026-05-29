@@ -1,0 +1,1156 @@
+1
+00:00:00,000 --> 00:00:08,000
+Most people want a clean, fair and sustainable world and it is frustrating that's not happening sooner.
+
+2
+00:00:08,000 --> 00:00:12,000
+Political indifference or vested interests do contribute to this.
+
+3
+00:00:12,000 --> 00:00:18,000
+There's also a host of technical problems that have to be solved before we can reach this green future.
+
+4
+00:00:18,000 --> 00:00:24,000
+We can't overhaul the entire world without overcoming some obstacles along the way.
+
+5
+00:00:25,000 --> 00:00:28,000
+My name is Cormac O'Malley.
+
+6
+00:00:28,000 --> 00:00:34,000
+I'm an electrical engineering PhD student with a research focus on low carbon power system operation.
+
+7
+00:00:34,000 --> 00:00:40,000
+And I want to delve into these problems with you and hear from experts about the solutions that research can offer.
+
+8
+00:00:40,000 --> 00:00:54,000
+From the Integrated Development of Low Carbon Energy Systems Programme at Imperial College London,
+
+9
+00:00:54,000 --> 00:01:02,000
+this is Low Carbon Conversations, a podcast on the challenges of building a decarbonised energy system and the research that's helping us to overcome them.
+
+10
+00:01:02,000 --> 00:01:07,000
+This podcast is supported by Energy Features Lab, Imperial's Energy Institute.
+
+11
+00:01:08,000 --> 00:01:14,000
+For more information, visit imperial.ac.uk forward slash Energy Features Lab.
+
+12
+00:01:22,000 --> 00:01:28,000
+In this episode, the UK has set its sights on being net carbon neutral by 2050.
+
+13
+00:01:28,000 --> 00:01:35,000
+And to achieve this, we need large scale electrification of our energy systems, including heating and transport.
+
+14
+00:01:35,000 --> 00:01:42,000
+But doing this is pointless if we're not generating the electricity itself from low carbon and renewable sources.
+
+15
+00:01:42,000 --> 00:01:46,000
+There's multiple types of renewable resource like wind or solar.
+
+16
+00:01:46,000 --> 00:01:50,000
+But which of these are more important in our future generation mix?
+
+17
+00:01:50,000 --> 00:01:54,000
+Is there a place for nuclear plants alongside them?
+
+18
+00:01:54,000 --> 00:02:01,000
+And what consideration do we need to give emerging technologies like grid batteries or carbon capture and storage?
+
+19
+00:02:01,000 --> 00:02:07,000
+My guest today is Dr Marco Aionedi, who's a research fellow at Imperial College London.
+
+20
+00:02:07,000 --> 00:02:14,000
+And with almost 20 years of experience in energy system modelling, he's the perfect guest to talk about some of these issues.
+
+21
+00:02:14,000 --> 00:02:20,000
+His expertise covers system integration of renewables and electrification of heat and transport,
+
+22
+00:02:20,000 --> 00:02:27,000
+as well as assessing the system benefits of smart grid solutions, energy storage and flexible demand.
+
+23
+00:02:27,000 --> 00:02:39,000
+His research has informed the energy industry, government and regulatory bodies about the role and value of emerging new technologies in supporting cost effective decarbonisation.
+
+24
+00:02:39,000 --> 00:02:42,000
+I found our conversation very informative and enjoyable.
+
+25
+00:02:42,000 --> 00:02:52,000
+And I began it by asking Marco what is entailed by the term generation mix and why the year 2050 is particularly significant for the UK.
+
+26
+00:02:52,000 --> 00:02:57,000
+The generation mix is a portfolio of technologies that we use to produce electricity.
+
+27
+00:02:57,000 --> 00:03:00,000
+So the electricity that everyone uses.
+
+28
+00:03:00,000 --> 00:03:09,000
+Traditionally, especially in the UK, electricity has been produced using a mix of thermal generation such as coal or more recently gas,
+
+29
+00:03:09,000 --> 00:03:12,000
+as well as some other generation technologies such as nuclear.
+
+30
+00:03:12,000 --> 00:03:17,000
+But more recently, we've been having more and more renewable technologies thrown into the mix.
+
+31
+00:03:17,000 --> 00:03:23,000
+And this has all been motivated by the objective to decarbonise electricity generation.
+
+32
+00:03:23,000 --> 00:03:28,000
+So we want to have electricity generation with as little carbon footprints as possible.
+
+33
+00:03:28,000 --> 00:03:35,000
+And of course, things like wind and solar PV generation, they can generate electricity without any carbon footprint,
+
+34
+00:03:35,000 --> 00:03:40,000
+unlike things like coal and gas where you have to burn a certain amount of fuel.
+
+35
+00:03:40,000 --> 00:03:43,000
+And when you burn that, you emit CO2 into the atmosphere.
+
+36
+00:03:44,000 --> 00:03:54,000
+The UK as a country has declared it wants to be carbon neutral or I should even say greenhouse gas neutral by 2050,
+
+37
+00:03:54,000 --> 00:04:00,000
+which means the entire UK economy needs to be a net zero emitter of greenhouse gases.
+
+38
+00:04:00,000 --> 00:04:08,000
+And of course, carbon dioxide is the most predominant source of greenhouse gas emissions.
+
+39
+00:04:08,000 --> 00:04:11,000
+So what does that mean for the electricity supply?
+
+40
+00:04:11,000 --> 00:04:15,000
+So electricity supply is seen as one of the sectors of the economy,
+
+41
+00:04:15,000 --> 00:04:19,000
+which is probably easier to decarbonise than some other ones.
+
+42
+00:04:19,000 --> 00:04:24,000
+So things like aviation, shipping, agriculture are seen as more difficult
+
+43
+00:04:24,000 --> 00:04:30,000
+because it's more difficult to substitute, let's say, jet fuel with something which is zero carbon,
+
+44
+00:04:30,000 --> 00:04:36,000
+whereas it's more easy and it's getting more and more cheap
+
+45
+00:04:36,000 --> 00:04:41,000
+to replace gas electricity generation with renewable electricity generation.
+
+46
+00:04:41,000 --> 00:04:50,000
+So therefore, our, let's say, objective or our thinking is we'd like our electricity system to become at least entirely carbon neutral,
+
+47
+00:04:50,000 --> 00:04:57,000
+which means that we don't want to emit any carbon from the electricity system while still meeting all the demand.
+
+48
+00:04:57,000 --> 00:05:03,000
+There is thinking that this should go even further so that the electricity system should actually be a net negative emitter
+
+49
+00:05:03,000 --> 00:05:11,000
+to compensate for all those difficult sectors outside the electricity that will maybe still have to emit some carbon or some greenhouse gases
+
+50
+00:05:11,000 --> 00:05:16,000
+so that the overall economy hits its net zero target by 2050.
+
+51
+00:05:16,000 --> 00:05:24,000
+And as you probably know, UK has actually legislated hitting the net zero greenhouse gas emissions by 2050.
+
+52
+00:05:24,000 --> 00:05:32,000
+The goal is to get our entire economy to net zero by 2050, including transport, heating, electricity.
+
+53
+00:05:32,000 --> 00:05:38,000
+And you're saying that what's likely to happen is to get that sort of holistic decarbonisation.
+
+54
+00:05:38,000 --> 00:05:43,000
+Our power sector is likely to have to actually be a carbon sink.
+
+55
+00:05:43,000 --> 00:05:51,000
+So it has negative carbon emissions in order to offset the more difficult to decarbonise sectors.
+
+56
+00:05:51,000 --> 00:05:58,000
+I'm curious how you can have a negative emission power sector.
+
+57
+00:05:58,000 --> 00:06:07,000
+Yeah, it sounds like a very odd concept, fully a bit, looking at how power systems traditionally have been have been set up.
+
+58
+00:06:07,000 --> 00:06:12,000
+So, yeah, the thing is we would like to have a technology that allows us to capture carbon,
+
+59
+00:06:12,000 --> 00:06:16,000
+to capture more carbon than we emit from the electricity system.
+
+60
+00:06:16,000 --> 00:06:23,000
+So these technologies are not quite there at the moment, but they are being developed.
+
+61
+00:06:23,000 --> 00:06:26,000
+So there are several groups of technologies.
+
+62
+00:06:26,000 --> 00:06:30,000
+So there's something called the carbon capture and storage,
+
+63
+00:06:30,000 --> 00:06:43,000
+which is essentially a piece of technology that you fit onto a thermal generation plant so that you extract CO2 from its flue gases.
+
+64
+00:06:43,000 --> 00:06:47,000
+So imagine a big plant with a big chimney, essentially,
+
+65
+00:06:47,000 --> 00:06:52,000
+and then all the carbon that gets out of that chimney stack you capture.
+
+66
+00:06:52,000 --> 00:06:58,000
+And then you can pump it underground so that you avoid having to release it into the atmosphere.
+
+67
+00:06:58,000 --> 00:07:06,000
+So you can you can fit that sort of technology onto a coal generator, onto a gas generator or even onto a biomass generator.
+
+68
+00:07:06,000 --> 00:07:13,000
+So if you have if you imagine a biomass generator, which uses let's say this is a zero carbon fuel,
+
+69
+00:07:13,000 --> 00:07:19,000
+and then you also capture the CO2 that you release when you burn that fuel,
+
+70
+00:07:19,000 --> 00:07:22,000
+then your net effect is negative.
+
+71
+00:07:22,000 --> 00:07:28,000
+So this technology, when you attach it to a fossil fuel plant, will make that plant carbon neutral.
+
+72
+00:07:28,000 --> 00:07:36,000
+But if you attach it to a thermal plant that burns farmed trees, you're capturing CO2 from the air into wood.
+
+73
+00:07:36,000 --> 00:07:41,000
+You're burning that wood and then from the flue gases, capturing that CO2 and putting it underground.
+
+74
+00:07:41,000 --> 00:07:44,000
+So you're moving CO2 from the air to the ground.
+
+75
+00:07:44,000 --> 00:07:49,000
+So you actually have a carbon negative technology that also produces energy.
+
+76
+00:07:49,000 --> 00:07:51,000
+That's correct. Yes.
+
+77
+00:07:51,000 --> 00:07:56,000
+There are other things such as direct air capture or DAC,
+
+78
+00:07:56,000 --> 00:08:04,000
+which is a mix of thermochemical technologies which actually absorb CO2 directly from air.
+
+79
+00:08:05,000 --> 00:08:12,000
+Now, absorbing CO2 from air is a lot more difficult because there is less than one percent of CO2 in air.
+
+80
+00:08:12,000 --> 00:08:14,000
+It's mostly nitrogen and oxygen.
+
+81
+00:08:14,000 --> 00:08:19,000
+So it's a more difficult job to do than the CCS, which captures, you know,
+
+82
+00:08:19,000 --> 00:08:23,000
+CO2 from the flue gas, which is almost entirely CO2.
+
+83
+00:08:23,000 --> 00:08:25,000
+But there are these technologies.
+
+84
+00:08:25,000 --> 00:08:27,000
+They are becoming cheaper.
+
+85
+00:08:27,000 --> 00:08:34,000
+And they're also an option if you want to have a net zero or net negative carbon system.
+
+86
+00:08:34,000 --> 00:08:37,000
+These technologies, of course, cost. You need to spend money to build them.
+
+87
+00:08:37,000 --> 00:08:42,000
+And it also costs to run them because they are a net user of energy.
+
+88
+00:08:42,000 --> 00:08:47,000
+So you might need to produce more electricity to drive this carbon air capture.
+
+89
+00:08:47,000 --> 00:08:54,000
+But it might be worth it if this is where we want to get to by 2050.
+
+90
+00:08:54,000 --> 00:08:59,000
+We have a complex mathematical model that looks at all levels of the power system,
+
+91
+00:08:59,000 --> 00:09:02,000
+including investment and operational costs.
+
+92
+00:09:02,000 --> 00:09:09,000
+You use this model to find the cheapest generation mix to meet the energy needs of the 2050 system
+
+93
+00:09:09,000 --> 00:09:11,000
+whilst ensuring carbon neutrality.
+
+94
+00:09:11,000 --> 00:09:16,000
+In this podcast, we're going to talk about what that optimal 2050 generation mix is.
+
+95
+00:09:16,000 --> 00:09:20,000
+And then at the end, we're going to talk about some obstacles that need to be overcome
+
+96
+00:09:20,000 --> 00:09:22,000
+before we can reach this generation mix.
+
+97
+00:09:22,000 --> 00:09:26,000
+But before we get on to defining what this optimal generation mix is,
+
+98
+00:09:26,000 --> 00:09:32,000
+what generation mix is optimal is highly dependent on the energy needs it is meeting.
+
+99
+00:09:32,000 --> 00:09:38,000
+So I thought it would be useful if you could go over the expected differences in energy demand
+
+100
+00:09:38,000 --> 00:09:42,000
+in the UK between now and 2050.
+
+101
+00:09:42,000 --> 00:09:44,000
+Yes, absolutely.
+
+102
+00:09:44,000 --> 00:09:48,000
+So what we see from our modelling results,
+
+103
+00:09:48,000 --> 00:09:53,000
+and what the modelling suggests is that our system in 2050 will look completely different
+
+104
+00:09:53,000 --> 00:09:55,000
+to what it looks like today.
+
+105
+00:09:55,000 --> 00:09:58,000
+So there will be a fundamental change and transformation
+
+106
+00:09:58,000 --> 00:10:04,000
+because we will eventually have to get rid of all the traditional carbon-emitting generation.
+
+107
+00:10:04,000 --> 00:10:11,000
+So all of these gas turbines, all the coal units, they will just have to close down.
+
+108
+00:10:12,000 --> 00:10:18,000
+And on the other hand, we would also like to decarbonise our heating and transport.
+
+109
+00:10:18,000 --> 00:10:22,000
+So the way we heat our homes and the way we drive our cars.
+
+110
+00:10:22,000 --> 00:10:27,000
+So you can imagine that a lot more of the heat for the residential sector,
+
+111
+00:10:27,000 --> 00:10:31,000
+for the households will be provided through things like heat pumps.
+
+112
+00:10:31,000 --> 00:10:35,000
+And of course, a lot more will have to drive electric vehicles,
+
+113
+00:10:35,000 --> 00:10:40,000
+which means we will have to meet an even higher electricity demand in the future than what we do today.
+
+114
+00:10:42,000 --> 00:10:46,000
+Heat usually flows from a hot place to a cold place.
+
+115
+00:10:46,000 --> 00:10:49,000
+And according to the second law of thermodynamics,
+
+116
+00:10:49,000 --> 00:10:55,000
+you have to put in energy to move heat from a cold place back to a hot place.
+
+117
+00:10:55,000 --> 00:10:58,000
+Sort of like pumping water uphill.
+
+118
+00:10:58,000 --> 00:11:01,000
+Heat pumps do this to heat your house.
+
+119
+00:11:01,000 --> 00:11:07,000
+They move thermal energy from the cold outside into the warm inside of your house.
+
+120
+00:11:07,000 --> 00:11:10,000
+Very similar to how a fridge works,
+
+121
+00:11:10,000 --> 00:11:14,000
+where it moves heat energy from the inside of the cold fridge
+
+122
+00:11:14,000 --> 00:11:18,000
+to the outside of the fridge, which is in your warm house.
+
+123
+00:11:18,000 --> 00:11:22,000
+But in that case, the useful part is the cold inside.
+
+124
+00:11:22,000 --> 00:11:27,000
+And in a heat pumps case, the useful part is the warm section.
+
+125
+00:11:27,000 --> 00:11:30,000
+Recently, there has been a lot of interest in heat pumps
+
+126
+00:11:30,000 --> 00:11:34,000
+as a potential way of decarbonising domestic heating.
+
+127
+00:11:34,000 --> 00:11:39,000
+They're electric, so it can potentially run on low carbon generation sources like renewables.
+
+128
+00:11:39,000 --> 00:11:45,000
+They're more efficient than simply using electricity to heat up elements within your home,
+
+129
+00:11:45,000 --> 00:11:48,000
+because for each unit of electrical energy you put into a heat pump,
+
+130
+00:11:48,000 --> 00:11:52,000
+you get some multiple of that back in heat.
+
+131
+00:11:52,000 --> 00:11:57,000
+However, because the UK uses about five times more energy heating our homes
+
+132
+00:11:57,000 --> 00:12:00,000
+than we do on supplying them with electricity,
+
+133
+00:12:00,000 --> 00:12:05,000
+electrifying our heating puts a lot more load on the electricity system.
+
+134
+00:12:05,000 --> 00:12:09,000
+And so it's something that we need to consider alongside electrification of transport
+
+135
+00:12:09,000 --> 00:12:14,000
+when considering what the optimal generation mix will be in 2050.
+
+136
+00:12:16,000 --> 00:12:23,000
+So maybe you could lay out what this optimal generation mix in 2050 really looks like.
+
+137
+00:12:23,000 --> 00:12:29,000
+Yes, so with renewables, actually in a similar way to the traditional fuels,
+
+138
+00:12:29,000 --> 00:12:36,000
+a lot of it is about how much natural resource you actually have in a certain location, in a certain country.
+
+139
+00:12:36,000 --> 00:12:43,000
+So the answer to what's the best net zero carbon portfolio will be a lot different in the UK
+
+140
+00:12:43,000 --> 00:12:47,000
+than, for instance, in places like Greece.
+
+141
+00:12:47,000 --> 00:12:52,000
+So the UK is quite blessed in terms of abundant wind resource,
+
+142
+00:12:52,000 --> 00:12:56,000
+and that especially applies to the offshore wind.
+
+143
+00:12:56,000 --> 00:13:03,000
+On the other hand, the cost of building offshore wind turbines has gone down dramatically over the past five or 10 years.
+
+144
+00:13:03,000 --> 00:13:08,000
+And when I say dramatically, I mean something by the factor of three.
+
+145
+00:13:08,000 --> 00:13:17,000
+So that means that the best thing UK should do for 2050 is to build a large amount of offshore wind,
+
+146
+00:13:17,000 --> 00:13:21,000
+which will become a lot cheaper.
+
+147
+00:13:21,000 --> 00:13:28,000
+And what we also see, because wind is volatile, is what's often called intermittent in output,
+
+148
+00:13:28,000 --> 00:13:34,000
+which means sometimes it does blow, sometimes it doesn't, but you still want to have your electricity.
+
+149
+00:13:34,000 --> 00:13:43,000
+What we see as particularly useful is to couple that high proportion of wind generation with some energy storage.
+
+150
+00:13:43,000 --> 00:13:50,000
+And at the moment, the cheapest energy storage that seems to be around and will be around for the next few decades is battery storage.
+
+151
+00:13:50,000 --> 00:13:58,000
+So that will allow us to use all that wind resource, but also to store that energy for when we actually need it
+
+152
+00:13:58,000 --> 00:14:05,000
+so that we don't have to produce exactly how much we need at exactly each point in time.
+
+153
+00:14:05,000 --> 00:14:11,000
+So what you're really saying is that the main changes are we're going to have a lot more wind and a lot more batteries.
+
+154
+00:14:11,000 --> 00:14:16,000
+I thought it would be useful to really talk about why those two come together.
+
+155
+00:14:17,000 --> 00:14:24,000
+Is it as simple as if your demand is doing one thing and you have more wind, you charge the batteries.
+
+156
+00:14:24,000 --> 00:14:28,000
+And then if you have less wind than the demand, you discharge the batteries.
+
+157
+00:14:28,000 --> 00:14:36,000
+Is that their only use or do the batteries offer other advantages to the system outside of that simple energy balance?
+
+158
+00:14:36,000 --> 00:14:38,000
+There are other advantages as well.
+
+159
+00:14:38,000 --> 00:14:45,000
+So by all means, at the macro scale, being able to absorb excess wind generation
+
+160
+00:14:45,000 --> 00:14:53,000
+and then release it later when, for instance, demand is higher, but wind output is lower, will be one of their key advantages.
+
+161
+00:14:53,000 --> 00:14:56,000
+But batteries can also do other things.
+
+162
+00:14:56,000 --> 00:15:04,000
+So they can allow you to retire some of your thermal generation because they can provide firm capacity backup for wind.
+
+163
+00:15:04,000 --> 00:15:09,000
+What they can also do is that they can avoid network reinforcement.
+
+164
+00:15:09,000 --> 00:15:16,000
+So if your batteries are placed in strategic positions across your distribution network,
+
+165
+00:15:16,000 --> 00:15:23,000
+then even if you have a high demand on the distribution network, if you manage your batteries carefully,
+
+166
+00:15:23,000 --> 00:15:31,000
+you might avoid having to reinforce that network, so building thicker cables and wires to supply your demand.
+
+167
+00:15:31,000 --> 00:15:36,000
+So batteries can capture several sources of value.
+
+168
+00:15:36,000 --> 00:15:43,000
+OK, so we have wind and batteries. Is solar likely to be a major component of the UK system?
+
+169
+00:15:43,000 --> 00:15:45,000
+The answer is probably not.
+
+170
+00:15:45,000 --> 00:15:50,000
+I mean, we will have some solar and you already have quite a lot of solar in the UK,
+
+171
+00:15:50,000 --> 00:15:58,000
+but the availability of the resource of the energy resource for wind and for solar is just vastly different
+
+172
+00:15:58,000 --> 00:16:04,000
+in a geographical location of the UK. As an illustration, to throw a few numbers in,
+
+173
+00:16:04,000 --> 00:16:08,000
+if you build a unit of offshore wind capacity,
+
+174
+00:16:08,000 --> 00:16:16,000
+then it will typically operate around 55 percent of the time during a typical year.
+
+175
+00:16:16,000 --> 00:16:21,000
+So you have 55 percent. If you build the same amount of solar PV capacity,
+
+176
+00:16:21,000 --> 00:16:25,000
+even if you put it at the best possible location at the south of UK,
+
+177
+00:16:25,000 --> 00:16:30,000
+it will operate roughly 11 percent of the time of the year.
+
+178
+00:16:30,000 --> 00:16:36,000
+So there's a five time difference between how much energy you can get from one unit of capacity.
+
+179
+00:16:36,000 --> 00:16:44,000
+And that inevitably tilts the balance quite strongly in the favour of wind compared to solar.
+
+180
+00:16:44,000 --> 00:16:51,000
+But if you move to another country, like, as I mentioned, Greece, Spain or some country with more southern latitude,
+
+181
+00:16:51,000 --> 00:16:57,000
+the story shifts around so that you get a lot more utilisation of your PV capacity.
+
+182
+00:16:57,000 --> 00:17:01,000
+And typically the utilisation of wind is a lot lower.
+
+183
+00:17:01,000 --> 00:17:05,000
+So the answer would be a lot different if you looked at a different system.
+
+184
+00:17:05,000 --> 00:17:11,000
+But for the UK case, with the current cost information we have, it seems that wind is a clear winner.
+
+185
+00:17:11,000 --> 00:17:13,000
+Yes, it's a massive name.
+
+186
+00:17:13,000 --> 00:17:19,000
+You can't generate electricity via rain or clouds because then the UK would be doing quite well.
+
+187
+00:17:19,000 --> 00:17:26,000
+Well, in a way, wind is related to those variable changing patterns.
+
+188
+00:17:26,000 --> 00:17:29,000
+That's a scientific way of putting it.
+
+189
+00:17:29,000 --> 00:17:37,000
+Right. So the other big decarbonisation technology that I think most people will be familiar with is nuclear generation.
+
+190
+00:17:37,000 --> 00:17:40,000
+Where do you see nuclear in our future?
+
+191
+00:17:40,000 --> 00:17:46,000
+Yeah, that's a very good question. And it's also quite prominent in the whole decarbonisation debate.
+
+192
+00:17:46,000 --> 00:17:55,000
+So nuclear is obviously a zero carbon technology, but it's got completely different both technical and economic properties to wind and PV.
+
+193
+00:17:55,000 --> 00:18:03,000
+So first of all, nuclear projects are typically very big and they typically are built for a long period of time.
+
+194
+00:18:03,000 --> 00:18:15,000
+So you have a typical period of around 10 years from kind of starting to design and apply for permits to build a nuclear until that project is actually built and operational.
+
+195
+00:18:15,000 --> 00:18:22,000
+So there's a large lag time. The other thing which doesn't work in nuclear favour is the cost.
+
+196
+00:18:22,000 --> 00:18:28,000
+So be aware that there's a nuclear plant being built at the moment, Hinkley Point C.
+
+197
+00:18:28,000 --> 00:18:31,000
+It's probably going to get operational in the late 2020s.
+
+198
+00:18:31,000 --> 00:18:48,000
+The cost of a unit of energy that the government has promised to pay to that plant is roughly double or slightly more than double the cost that the new cheaper offshore wind plants are getting.
+
+199
+00:18:48,000 --> 00:18:58,000
+So any new nuclear capacity that would be built in the UK would have to be a lot cheaper than that Hinkley Point C plant.
+
+200
+00:18:58,000 --> 00:19:09,000
+We did some sensitivity analysis on in which case would nuclear actually start to become an attractive option to be a part of that net zero carbon portfolio.
+
+201
+00:19:09,000 --> 00:19:14,000
+And it seems that it will have to get a lot cheaper than it is today.
+
+202
+00:19:14,000 --> 00:19:26,000
+So from something which is around 90 pounds per megawatt hour, which is what Hinkley Point C is getting, it will have to get down to at least 60 and ideally to something like 45 pounds per megawatt hour.
+
+203
+00:19:27,000 --> 00:19:33,000
+So roughly half the price at which nuclear plants are being built today.
+
+204
+00:19:33,000 --> 00:19:42,000
+I guess my final question on which type of renewables will be in this mix is why the focus in the UK seems to be so much on offshore wind.
+
+205
+00:19:42,000 --> 00:19:51,000
+Onshore wind in some things I've seen is actually cheaper and I'm just curious why offshore is the one that's talked about so much.
+
+206
+00:19:51,000 --> 00:19:57,000
+And then as a follow up to that, you say that the UK is blessed with with really good wind resources.
+
+207
+00:19:57,000 --> 00:20:08,000
+Is that is that purely because we have a very windy sea that's very shallow or are there other reasons?
+
+208
+00:20:08,000 --> 00:20:19,000
+And do we have such a good resource here that we could potentially sell our energy, make so much energy that we can then sell it to the rest of the world?
+
+209
+00:20:19,000 --> 00:20:28,000
+So be it so be an energy exporter, really, really capitalizing on on on this on this resource that we've we've we have.
+
+210
+00:20:28,000 --> 00:20:30,000
+Yes, that is a good question.
+
+211
+00:20:30,000 --> 00:20:40,000
+And we definitely see that there is a potential for the UK to use its to use its competitive advantage in terms of the abundance of its wind resource.
+
+212
+00:20:41,000 --> 00:20:52,000
+To come back to your question of onshore versus offshore onshore wind was, let's say, the capacity that was built in the first wave of wind expansion in the UK.
+
+213
+00:20:52,000 --> 00:20:59,000
+And most of it was built in Scotland, so the very north of Britain, because that's where the best locations were.
+
+214
+00:20:59,000 --> 00:21:05,000
+And of course, it was a lot cheaper to build on land than to build to build offshore wind turbines.
+
+215
+00:21:05,000 --> 00:21:08,000
+Now, in the meantime, the game has changed a lot.
+
+216
+00:21:08,000 --> 00:21:17,000
+So quite a lot of wind onshore has already been built more and more resistance to developing further schemes.
+
+217
+00:21:17,000 --> 00:21:24,000
+So resistance from local communities at the same time, the cost of offshore wind has gone down a lot.
+
+218
+00:21:24,000 --> 00:21:31,000
+So a lot of new technologies have been developed and technologies have been improved and made cheaper.
+
+219
+00:21:31,000 --> 00:21:35,000
+So technologies for building technologies for connecting them to mainland.
+
+220
+00:21:35,000 --> 00:21:39,000
+There's also something that's to do with economies of scale.
+
+221
+00:21:39,000 --> 00:21:50,000
+So the wind turbine developers just developed turbines that were big enough to capture a lot more of the wind than what was previously the case.
+
+222
+00:21:50,000 --> 00:21:59,000
+So with all these technological developments, offshore wind has suddenly started to become a much more interesting prospect.
+
+223
+00:21:59,000 --> 00:22:08,000
+Also, offshore wind doesn't suffer so much from, let's say, the resource constraints that offshore wind has because you can't just build onshore wind wherever you want.
+
+224
+00:22:08,000 --> 00:22:13,000
+There are lots of restrictions, some protected areas like National Park.
+
+225
+00:22:13,000 --> 00:22:22,000
+So, yes, offshore wind can be built in large swathes of the UK waters.
+
+226
+00:22:22,000 --> 00:22:35,000
+And so the latest estimates I've seen are that we have at least 100 gigawatts of offshore wind resource to be developed in the UK, but it's probably going to be even more.
+
+227
+00:22:35,000 --> 00:22:43,000
+OK, so we've we've set out what that optimum generation portfolio looks like.
+
+228
+00:22:43,000 --> 00:22:49,000
+But this podcast is a podcast on overcoming obstacles to a green future.
+
+229
+00:22:49,000 --> 00:22:51,000
+And you've just given me the solution, haven't you?
+
+230
+00:22:51,000 --> 00:22:56,000
+I was wondering what challenges do you see in getting to this optimal portfolio?
+
+231
+00:22:56,000 --> 00:23:00,000
+What are the obstacles we have to overcome to get there?
+
+232
+00:23:00,000 --> 00:23:03,000
+Well, yes, it's correct.
+
+233
+00:23:03,000 --> 00:23:10,000
+It's not going to be easy to come from where we are today to this lovely endpoint in 2050.
+
+234
+00:23:11,000 --> 00:23:16,000
+So in our analysis, we focused on what the system should look like in 2050.
+
+235
+00:23:16,000 --> 00:23:23,000
+We didn't so much look at the trajectory of how we come from where we are today to where we want to be in 2050.
+
+236
+00:23:23,000 --> 00:23:30,000
+And it's quite obvious that there's a huge number of challenges in terms of building that future system.
+
+237
+00:23:30,000 --> 00:23:40,000
+For instance, we foresee that the capacity of battery storage will increase something like 100 or 200 times from what we have today.
+
+238
+00:23:40,000 --> 00:23:49,000
+So obviously that sort of change will require capacity increase in the global supply chain of battery storage.
+
+239
+00:23:49,000 --> 00:23:55,000
+So you probably couldn't deliver so much battery storage using today's manufacturing capacity.
+
+240
+00:23:55,000 --> 00:24:03,000
+So there's an implicit assumption that this capacity will need to go up in order to satisfy this global demand for battery storage.
+
+241
+00:24:03,000 --> 00:24:06,000
+So that's something that will need to be resolved.
+
+242
+00:24:06,000 --> 00:24:14,000
+And similar for offshore wind, the build rate that we've seen historically are a lot lower than what they should be over the next few decades.
+
+243
+00:24:14,000 --> 00:24:24,000
+So, again, there's an expectation that the supply chains will match the increased demand for these technologies and allow us to hit those targets.
+
+244
+00:24:24,000 --> 00:24:32,000
+Because if you can't build enough of those technologies, you'll have to substitute them with some other technologies which might not be as cost efficient.
+
+245
+00:24:32,000 --> 00:24:38,000
+So the overall solution will potentially be a bit more expensive than it should be.
+
+246
+00:24:38,000 --> 00:24:50,000
+In this analysis, are you relying on any sort of subsidy or government policy apart from the legislated 2050 net zero?
+
+247
+00:24:50,000 --> 00:25:00,000
+Are you relying on any tax cuts, those sort of things that could make this final number very difficult to reach if they were removed?
+
+248
+00:25:00,000 --> 00:25:03,000
+Ideally, this should be carried out by the market.
+
+249
+00:25:03,000 --> 00:25:11,000
+And I should say that in our analysis, we do not consider any tax cuts or subsidies or any sort of incentive mechanisms.
+
+250
+00:25:11,000 --> 00:25:23,000
+So the analysis is purely cost based, purely based on the economic cost of these different technologies, but imposing this carbon constraint of being net zero in 2050.
+
+251
+00:25:23,000 --> 00:25:33,000
+I think looking at where the cost of these technologies are going, that there'll be less and less need for subsidies.
+
+252
+00:25:33,000 --> 00:25:50,000
+And there's been actually a recent paper by a colleague from Imperial in Nature Energy, which is arguing that essentially we are already seeing a subsidy-free offshore wind emerging across several markets, especially around the North Sea.
+
+253
+00:25:50,000 --> 00:26:00,000
+So I think you might expect that going forward, you will need less and less and eventually complete zero subsidies to make this happen.
+
+254
+00:26:00,000 --> 00:26:11,000
+But that doesn't mean, of course, that we already have these efficient and perfect market mechanisms, which will actually deliver these net zero outcomes at the lowest possible cost.
+
+255
+00:26:11,000 --> 00:26:20,000
+I think there's probably still more to be done to ensure that we do get these efficient outcomes through market mechanisms.
+
+256
+00:26:20,000 --> 00:26:27,000
+And I guess that's something that will need some work over the next couple of decades.
+
+257
+00:26:27,000 --> 00:26:35,000
+Okay, great. We don't have to rely on the government then. Marco, there's actually two bonus questions at the end, which I'm going to ask you now.
+
+258
+00:26:35,000 --> 00:26:47,000
+What machine or technology that is in development or very early development, do you think would most speed up the energy transition if it worked well and became available now?
+
+259
+00:26:47,000 --> 00:27:01,000
+That's a tough one. If you had a really cheap way of producing hydrogen, then you could use hydrogen as this intermediate vector, which could link electricity, heat, potentially even transport.
+
+260
+00:27:01,000 --> 00:27:09,000
+The issue is, however, that technologies that are used to produce hydrogen, such as electrolyzers, are still quite expensive to build.
+
+261
+00:27:09,000 --> 00:27:16,000
+So that in a way limits the role and usability of hydrogen as this intermediate energy carrier.
+
+262
+00:27:16,000 --> 00:27:27,000
+If that somehow now becomes a lot cheaper, that could change configuration of our net zero carbon system significantly, potentially.
+
+263
+00:27:27,000 --> 00:27:35,000
+It could also mean that, for instance, you don't want to decarbonize road transport purely by electric vehicles.
+
+264
+00:27:35,000 --> 00:27:39,000
+But you might also want to do something with hydrogen, such as hydrogen fuel cell vehicles.
+
+265
+00:27:39,000 --> 00:27:45,000
+So you might need to have like a mix of these technologies and similar for heating.
+
+266
+00:27:45,000 --> 00:27:55,000
+So if your heating is not fully electrified, but you also use some hydrogen in your boilers to provide, let's say, heating during the very coldest periods,
+
+267
+00:27:55,000 --> 00:28:02,000
+then that might actually be the best solution overall, the best trade-off across different vectors.
+
+268
+00:28:02,000 --> 00:28:07,000
+But yeah, at the moment, this is still a fairly high cost technology.
+
+269
+00:28:07,000 --> 00:28:17,000
+Oh, I quite like that. I've never considered hydrogen in a pipe as a direct equivalent and sort of supplementary to electrons in a wire.
+
+270
+00:28:17,000 --> 00:28:23,000
+Having those sort of two energy vectors that we can change into sort of transport heat energy.
+
+271
+00:28:23,000 --> 00:28:25,000
+I quite like that comparison.
+
+272
+00:28:25,000 --> 00:28:29,000
+And I think that does kind of highlight why it might be useful in the future.
+
+273
+00:28:29,000 --> 00:28:31,000
+But I understand this is a long way off.
+
+274
+00:28:32,000 --> 00:28:39,000
+The second bonus question is to do with the fact that climate change is an ecological tragedy.
+
+275
+00:28:39,000 --> 00:28:45,000
+It's unfortunately likely to lead to many animal extinctions and ecosystem loss.
+
+276
+00:28:45,000 --> 00:28:51,000
+If you could de-extinct any animal that is currently extinct,
+
+277
+00:28:51,000 --> 00:28:58,000
+you don't have to have any good sort of charitable reasons for this just because you think it would be would be cool.
+
+278
+00:28:58,000 --> 00:29:00,000
+Which animal would you choose?
+
+279
+00:29:00,000 --> 00:29:04,000
+OK, I've got kids, so I'll have to go for a dinosaur.
+
+280
+00:29:04,000 --> 00:29:09,000
+And because I want to make it as scary as possible, just have to be a T-Rex. Sorry.
+
+281
+00:29:11,000 --> 00:29:18,000
+Yeah, that's yeah, I mean, I think that's kind of the probably the most standard answer.
+
+282
+00:29:18,000 --> 00:29:20,000
+Everyone wants to see a T-Rex.
+
+283
+00:29:22,000 --> 00:29:25,000
+Great. Thank you so much for coming on. I learned a lot.
+
+284
+00:29:25,000 --> 00:29:27,000
+Thank you, Mike, for the opportunity.
+
+285
+00:29:28,000 --> 00:29:35,000
+Thanks for listening to Low Carbon Conversations, a podcast from the Idle's programme at Imperial College London.
+
+286
+00:29:35,000 --> 00:29:41,000
+If you'd like to get in touch, email us at idle.imperial.ac.uk.
+
+287
+00:29:41,000 --> 00:29:49,000
+For more information about energy research at the College or to learn about our internationally unique Master's programme in Sustainable Energy Features,
+
+288
+00:29:49,000 --> 00:29:54,000
+visit imperial.ac.uk forward slash energy features lab.
+
+289
+00:29:57,000 --> 00:29:59,000
+Thank you.
+

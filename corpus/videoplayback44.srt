@@ -1,0 +1,904 @@
+1
+00:00:00,000 --> 00:00:21,120
+I care deeply about the environment, which is why I work in the mining industry.
+
+2
+00:00:21,120 --> 00:00:23,200
+Do you think that makes me a hypocrite?
+
+3
+00:00:23,200 --> 00:00:26,320
+Because a lot of people do, and I'm getting fed up of it.
+
+4
+00:00:26,320 --> 00:00:31,120
+We're facing the biggest environmental threat in generations in climate change.
+
+5
+00:00:31,120 --> 00:00:34,080
+And to combat it, we need low carbon technologies.
+
+6
+00:00:34,080 --> 00:00:38,120
+To make these low carbon technologies, we actually need to mine more raw materials than
+
+7
+00:00:38,120 --> 00:00:40,320
+we ever have done in the past.
+
+8
+00:00:40,320 --> 00:00:44,080
+So surely we need people who actually care about the environment to be leading the
+
+9
+00:00:44,080 --> 00:00:45,840
+charge on this.
+
+10
+00:00:45,840 --> 00:00:47,480
+I'm a geologist by training.
+
+11
+00:00:47,480 --> 00:00:52,240
+I did my undergraduate in earth sciences at Oxford University.
+
+12
+00:00:52,240 --> 00:00:55,880
+And then I did a master's in mining geology at the Camborne School of Mines.
+
+13
+00:00:56,000 --> 00:01:00,440
+These degrees have really given me a toolkit to start to understand the physical world around
+
+14
+00:01:00,440 --> 00:01:07,200
+me and to give me the opportunity to be part of the solution to combating climate change.
+
+15
+00:01:07,200 --> 00:01:11,120
+So let's start with a little bit of word association.
+
+16
+00:01:11,120 --> 00:01:16,040
+I was involved in a public outreach event recently, and we did this exact exercise.
+
+17
+00:01:16,040 --> 00:01:21,400
+If I say the words mining to you, what words and images pop into your mind?
+
+18
+00:01:21,400 --> 00:01:28,840
+At this outreach event, we got answers such as wasteful, dirty, dangerous, fossil fuels
+
+19
+00:01:28,840 --> 00:01:31,200
+and bad for the environment.
+
+20
+00:01:31,200 --> 00:01:35,120
+We also got pulled up, but that's kind of inevitable these days.
+
+21
+00:01:35,120 --> 00:01:39,360
+So how does this all change when I say renewable energy to you?
+
+22
+00:01:39,360 --> 00:01:41,840
+What words and images pop into your head?
+
+23
+00:01:41,840 --> 00:01:48,640
+At this same outreach event, we got answers such as wind turbines, solar panels, necessary
+
+24
+00:01:48,680 --> 00:01:51,640
+for combating climate change and green.
+
+25
+00:01:51,640 --> 00:01:55,200
+All of these are really valid answers, but I think you'll agree with me that on the
+
+26
+00:01:55,200 --> 00:02:00,360
+whole the associations with mining are pretty negative, whereas the associations with renewable
+
+27
+00:02:00,360 --> 00:02:02,760
+energy are pretty positive.
+
+28
+00:02:02,760 --> 00:02:07,280
+But my question to you is how do we make these solar panels, how do we make these
+
+29
+00:02:07,280 --> 00:02:11,800
+wind turbines, if not by extracting the raw materials that they're made up out of
+
+30
+00:02:11,800 --> 00:02:15,080
+from the ground?
+
+31
+00:02:15,120 --> 00:02:20,200
+At the start of my masters, the lecturer put this phrase up on the board, and it seems
+
+32
+00:02:20,200 --> 00:02:25,400
+obvious when you think about it, but at the time, it really made me sit up and think,
+
+33
+00:02:25,400 --> 00:02:29,240
+if something hasn't been grown, then it has to have been mined.
+
+34
+00:02:29,240 --> 00:02:32,840
+Everything we use in our day-to-day lives has either been grown or it's been extracted
+
+35
+00:02:32,840 --> 00:02:34,320
+from the ground.
+
+36
+00:02:34,320 --> 00:02:37,880
+If we're driving along the motorway and we leave at a junction, there's not a
+
+37
+00:02:37,880 --> 00:02:41,280
+handy hill that just happened to be there where the junction was, that's been built
+
+38
+00:02:41,280 --> 00:02:42,880
+up out of aggregate.
+
+39
+00:02:42,880 --> 00:02:47,200
+The road we're driving on has been mined, the car we're driving in, all of the metals
+
+40
+00:02:47,200 --> 00:02:50,160
+that make that up have been extracted from somewhere.
+
+41
+00:02:50,160 --> 00:02:54,280
+Even the mobile phone in your pocket has on average two-thirds of the elements from
+
+42
+00:02:54,280 --> 00:02:57,120
+the periodic table within your mobile phone.
+
+43
+00:02:57,120 --> 00:03:00,840
+Just think of the suite of mines that they must have come from around the world,
+
+44
+00:03:00,840 --> 00:03:04,120
+and what's the impact on the environment for that?
+
+45
+00:03:04,120 --> 00:03:08,840
+It's time we started to change this conversation, there's such a disconnect in society
+
+46
+00:03:08,920 --> 00:03:13,920
+between what we're actually consuming and where it's coming from.
+
+47
+00:03:13,920 --> 00:03:19,040
+The raw materials that we use do have an impact on the environment.
+
+48
+00:03:19,040 --> 00:03:23,480
+Even low-carbon technologies are going to have a serious impact on the
+
+49
+00:03:23,480 --> 00:03:28,320
+environment, so things like your wind turbines and your solar panels,
+
+50
+00:03:28,320 --> 00:03:30,840
+they're made out of a whole suite of metals that actually we haven't
+
+51
+00:03:30,840 --> 00:03:33,520
+necessarily used that much in the past.
+
+52
+00:03:33,560 --> 00:03:39,160
+And to put quite how resource-intensive this energy transition is going to be
+
+53
+00:03:39,160 --> 00:03:44,920
+into context, let's, for example, look at a wind turbine.
+
+54
+00:03:44,920 --> 00:03:49,840
+And before that, just to give you one little stat to start you thinking,
+
+55
+00:03:49,840 --> 00:03:55,320
+over the last 5,000 years, humanity has extracted about 550 million tons of
+
+56
+00:03:55,320 --> 00:03:57,440
+copper, which is a lot.
+
+57
+00:03:57,440 --> 00:04:02,560
+We need to extract that in the next 25 years to meet this demand from
+
+58
+00:04:02,560 --> 00:04:06,600
+low-carbon technologies, copper wiring, but there's also a growing middle class
+
+59
+00:04:06,600 --> 00:04:10,880
+of people around the world in places like India, China, and Africa.
+
+60
+00:04:10,880 --> 00:04:14,760
+And as people have more disposable income, they aspire to having things
+
+61
+00:04:14,760 --> 00:04:18,800
+like brick-built houses, laptops, mobile phones, and maybe even driving
+
+62
+00:04:18,800 --> 00:04:22,920
+electric cars in the future, and who are we to deny them that right?
+
+63
+00:04:22,920 --> 00:04:27,880
+And this huge increase in demand for raw materials means that recycling the
+
+64
+00:04:27,880 --> 00:04:31,680
+raw materials that are already in circulation simply cannot meet that
+
+65
+00:04:31,680 --> 00:04:32,520
+demand.
+
+66
+00:04:32,520 --> 00:04:35,840
+So we need to think about how we're sourcing these things responsibly and
+
+67
+00:04:35,840 --> 00:04:37,960
+where they're actually coming from.
+
+68
+00:04:37,960 --> 00:04:44,040
+Your average 3 megawatt wind turbine has just under 5 tons of copper wiring in it,
+
+69
+00:04:44,040 --> 00:04:48,560
+2 tons of rare earth elements, and is made up out of 1,200 tons of
+
+70
+00:04:48,560 --> 00:04:52,440
+concrete, and that's just one wind turbine.
+
+71
+00:04:52,440 --> 00:04:57,080
+Everything we consume in our daily lives has an impact, and this negative
+
+72
+00:04:57,080 --> 00:05:01,320
+connotation with the mining industry, we really need to change the conversation.
+
+73
+00:05:01,360 --> 00:05:06,040
+We use these things, so we need to start thinking about how we can source them in
+
+74
+00:05:06,040 --> 00:05:09,440
+an environmentally responsible way.
+
+75
+00:05:09,440 --> 00:05:11,760
+So where do you think that's more likely to happen?
+
+76
+00:05:11,760 --> 00:05:17,520
+In places like Europe, where mines would have high environmental standards,
+
+77
+00:05:17,520 --> 00:05:20,720
+companies are held to account for their actions, and workers are paid
+
+78
+00:05:20,720 --> 00:05:25,240
+fairly, or in places like the DRC or parts of South America where
+
+79
+00:05:25,240 --> 00:05:28,920
+actually local communities can have very little say in what's happening,
+
+80
+00:05:28,920 --> 00:05:31,560
+and environmental standards can be much lower.
+
+81
+00:05:31,560 --> 00:05:34,960
+Surely it's better to have these mines in a place where we can actually keep a
+
+82
+00:05:34,960 --> 00:05:36,760
+good eye on them.
+
+83
+00:05:36,760 --> 00:05:40,200
+What if I was to stand here today and to announce that there's going to
+
+84
+00:05:40,200 --> 00:05:43,600
+be a brand new mine opening two miles from your house?
+
+85
+00:05:43,600 --> 00:05:45,840
+What would be your gut reaction?
+
+86
+00:05:45,840 --> 00:05:49,640
+I bet most of us would fall pretty firmly into the NIMBY camp,
+
+87
+00:05:49,640 --> 00:05:50,960
+not in my backyard.
+
+88
+00:05:50,960 --> 00:05:54,600
+Think of the environmental destruction, think of the disruption to our lives,
+
+89
+00:05:54,600 --> 00:05:55,960
+it'd be dreadful.
+
+90
+00:05:55,960 --> 00:06:01,000
+But in Europe, we've got a huge demand for these natural resources,
+
+91
+00:06:01,000 --> 00:06:04,720
+but we haven't really got any mining here at the moment, there's some,
+
+92
+00:06:04,720 --> 00:06:08,320
+but it's not because we don't have the natural resources,
+
+93
+00:06:08,320 --> 00:06:11,400
+it's because we've got this not-in-my-backyard attitude.
+
+94
+00:06:11,400 --> 00:06:13,960
+We've been outsourcing our problems to other parts of the world for
+
+95
+00:06:13,960 --> 00:06:17,520
+decades, so why should we start to change now?
+
+96
+00:06:17,520 --> 00:06:22,880
+But actually in Europe, this demand for raw materials is huge,
+
+97
+00:06:22,880 --> 00:06:24,120
+and it's growing.
+
+98
+00:06:24,120 --> 00:06:25,800
+So let's have a look in a bit more detail.
+
+99
+00:06:25,840 --> 00:06:32,960
+Something like the car industry, Audi, BMW, Jaguar Land Rover, Nissan,
+
+100
+00:06:32,960 --> 00:06:36,400
+you name it, they've got a factory producing cars in Europe,
+
+101
+00:06:36,400 --> 00:06:38,960
+and it's really important to our economy.
+
+102
+00:06:38,960 --> 00:06:42,800
+And as we move away from an environment where we have cars with
+
+103
+00:06:42,800 --> 00:06:45,560
+combustion engines that are burning fossil fuels,
+
+104
+00:06:45,560 --> 00:06:48,280
+we're going to transition to electric cars.
+
+105
+00:06:48,280 --> 00:06:51,320
+And all of these factories are also going to transition to producing
+
+106
+00:06:51,320 --> 00:06:54,400
+electric cars, even Tesla are building a mega factory,
+
+107
+00:06:54,440 --> 00:06:56,240
+most likely to be in Germany.
+
+108
+00:06:56,240 --> 00:06:59,760
+And to support that, I think there's currently 10 battery mega
+
+109
+00:06:59,760 --> 00:07:02,640
+factories that are either in production or plan to be in
+
+110
+00:07:02,640 --> 00:07:06,280
+production over the next few years, which is great.
+
+111
+00:07:06,280 --> 00:07:10,360
+But where are they sourcing their raw materials from?
+
+112
+00:07:10,360 --> 00:07:12,360
+Let's have a little look at lithium, because it's a world
+
+113
+00:07:12,360 --> 00:07:14,640
+that I know a bit more about.
+
+114
+00:07:14,640 --> 00:07:19,200
+The first lithium-ion battery was actually commercialized in 1991.
+
+115
+00:07:19,200 --> 00:07:22,520
+And if you want something that's lightweight, portable,
+
+116
+00:07:22,560 --> 00:07:25,560
+and can store charge, then a lithium-ion battery is a pretty good bet.
+
+117
+00:07:25,560 --> 00:07:28,240
+So it's used in mobile phones, it's used in laptops, and
+
+118
+00:07:28,240 --> 00:07:31,920
+it's actually used in electric cars and grid storage of energy as well.
+
+119
+00:07:31,920 --> 00:07:35,320
+So the World Bank estimates that our demand for
+
+120
+00:07:35,320 --> 00:07:40,880
+lithium is going to increase 965% from 2017 production
+
+121
+00:07:40,880 --> 00:07:43,480
+levels of about 43,000 tonnes,
+
+122
+00:07:43,480 --> 00:07:49,200
+increasing 965% to about 415,000 tonnes by 2050.
+
+123
+00:07:49,200 --> 00:07:50,760
+That's huge.
+
+124
+00:07:50,760 --> 00:07:53,080
+And as we transition to electric cars,
+
+125
+00:07:53,080 --> 00:07:57,080
+it's really causing this step change in global demand for lithium.
+
+126
+00:07:57,080 --> 00:08:00,280
+But where does that lithium currently come from?
+
+127
+00:08:00,280 --> 00:08:02,160
+Let's have a possible journey for
+
+128
+00:08:02,160 --> 00:08:03,920
+the lithium that might be in your electric car.
+
+129
+00:08:05,600 --> 00:08:09,240
+At the moment, a lot of the world's lithium is either produced from hard
+
+130
+00:08:09,240 --> 00:08:13,160
+rock in places like Australia, so that's your more kind of traditional
+
+131
+00:08:13,160 --> 00:08:17,360
+mining, or you get it in brines in South America.
+
+132
+00:08:17,360 --> 00:08:20,960
+And these brines that form in South America form in really arid places,
+
+133
+00:08:20,960 --> 00:08:26,480
+such as the Atacama Desert, and in places like Chile, Bolivia, and Argentina.
+
+134
+00:08:26,480 --> 00:08:28,080
+What companies will do, they'll come in,
+
+135
+00:08:28,080 --> 00:08:30,680
+they'll find areas that are prospective for these lithium brines.
+
+136
+00:08:30,680 --> 00:08:33,600
+They'll put boreholes down beneath the surface to intercept
+
+137
+00:08:33,600 --> 00:08:35,960
+these kind of salty fluids just beneath the surface.
+
+138
+00:08:35,960 --> 00:08:38,320
+They're often no more than 200 metres deep.
+
+139
+00:08:38,320 --> 00:08:43,080
+And they'll pump them up to the top, where they enter into evaporation ponds.
+
+140
+00:08:43,080 --> 00:08:46,200
+And these evaporation ponds have been dug out of the salt flats.
+
+141
+00:08:46,240 --> 00:08:50,200
+And although that's a huge kind of capital output,
+
+142
+00:08:50,200 --> 00:08:55,440
+once the water's in these evaporation ponds, it just, over about 18 months,
+
+143
+00:08:55,440 --> 00:08:57,920
+the water evaporates off, and it gets saltier and saltier and
+
+144
+00:08:57,920 --> 00:09:02,120
+saltier until it's a really lithium-enriched solution.
+
+145
+00:09:02,120 --> 00:09:06,040
+But just to give you an idea of scale, from the front of that picture
+
+146
+00:09:06,040 --> 00:09:09,400
+to the pond at the back, is about five kilometres.
+
+147
+00:09:09,400 --> 00:09:12,120
+So these things have got a huge environmental footprint.
+
+148
+00:09:12,120 --> 00:09:15,520
+And actually, although it's relying on solar evaporation to concentrate
+
+149
+00:09:15,560 --> 00:09:19,800
+the water, which, you know, is pretty green, over 80% of the water
+
+150
+00:09:19,800 --> 00:09:22,600
+that's pumped up to the surface from these salty brines
+
+151
+00:09:22,600 --> 00:09:25,040
+is lost to the atmosphere through evaporation.
+
+152
+00:09:25,040 --> 00:09:28,480
+And in water-sensitive areas such as the Atacama desert,
+
+153
+00:09:28,480 --> 00:09:31,760
+this has huge environmental ramifications that local communities
+
+154
+00:09:31,760 --> 00:09:34,320
+are really starting to suffer from now.
+
+155
+00:09:34,320 --> 00:09:37,960
+But that aside, we've had 18 months of evaporating off our water.
+
+156
+00:09:39,600 --> 00:09:41,880
+It then enters into a processing plant on site,
+
+157
+00:09:41,880 --> 00:09:45,040
+where it will get made into something like lithium carbonate.
+
+158
+00:09:45,040 --> 00:09:46,400
+What happens next?
+
+159
+00:09:46,400 --> 00:09:50,880
+Well, actually, more likely than not, we ship it over to China
+
+160
+00:09:50,880 --> 00:09:53,840
+to refine it into battery-grade lithium chemicals.
+
+161
+00:09:53,840 --> 00:09:56,960
+We might then ship it to Korea to put it into a battery for
+
+162
+00:09:56,960 --> 00:10:00,880
+an electric car, and then we might ship it back to Europe,
+
+163
+00:10:00,880 --> 00:10:03,600
+to the UK, to be put into an electric vehicle.
+
+164
+00:10:03,600 --> 00:10:05,800
+I read a stat the other day that actually,
+
+165
+00:10:05,800 --> 00:10:09,920
+the average electric car at the moment, the lithium in its batteries
+
+166
+00:10:09,920 --> 00:10:14,720
+travels 50,000 kilometres before the car has even driven a single mile.
+
+167
+00:10:14,720 --> 00:10:16,560
+That's a hell of a carbon footprint,
+
+168
+00:10:16,560 --> 00:10:19,560
+and that's just for one of the elements within it.
+
+169
+00:10:19,560 --> 00:10:24,240
+If we can localise the production of the lithium, for example,
+
+170
+00:10:24,240 --> 00:10:28,320
+that the electric car in Europe industry needs,
+
+171
+00:10:28,320 --> 00:10:30,720
+there's the opportunity to reduce the carbon footprint
+
+172
+00:10:30,720 --> 00:10:33,040
+of that one element that's being used in it
+
+173
+00:10:33,040 --> 00:10:36,320
+to less than 10% of what it currently is.
+
+174
+00:10:36,320 --> 00:10:39,000
+So there's an increasing environmental argument to start
+
+175
+00:10:39,000 --> 00:10:41,720
+localising the production of the raw materials
+
+176
+00:10:41,720 --> 00:10:44,000
+that we're actually consuming.
+
+177
+00:10:44,000 --> 00:10:47,280
+In Cornwall, we actually have huge natural capital.
+
+178
+00:10:47,280 --> 00:10:49,360
+We've got this rich mining heritage,
+
+179
+00:10:49,360 --> 00:10:51,960
+and actually, we've got a hell of a lot of potential
+
+180
+00:10:51,960 --> 00:10:56,080
+to produce some of these metals that the battery industry requires
+
+181
+00:10:56,080 --> 00:10:58,720
+and that we need to help combat climate change.
+
+182
+00:10:58,720 --> 00:11:02,040
+At Cornish Lithium, where I work, we're focused on exploring
+
+183
+00:11:02,040 --> 00:11:05,120
+for lithium contained within the geothermal waters
+
+184
+00:11:05,120 --> 00:11:08,200
+that circulate at depth beneath the county.
+
+185
+00:11:08,200 --> 00:11:10,560
+And ultimately, what we want to do is put boreholes
+
+186
+00:11:10,560 --> 00:11:13,760
+into about a kilometre's depth, pump these fluids up to the surface
+
+187
+00:11:13,800 --> 00:11:17,480
+and then enter a plant where the lithium will be directly extracted from the water.
+
+188
+00:11:17,480 --> 00:11:20,360
+So instead of relying on these evaporation ponds,
+
+189
+00:11:20,360 --> 00:11:23,560
+A, it's a lot more efficient, so it's hours rather than months,
+
+190
+00:11:23,560 --> 00:11:27,120
+and B, we can't rely on evaporation in Cornwall.
+
+191
+00:11:27,120 --> 00:11:30,560
+But, if only!
+
+192
+00:11:30,560 --> 00:11:33,720
+But it just shows that responsible mining is possible.
+
+193
+00:11:33,720 --> 00:11:36,440
+And actually, responsible mining has the chance
+
+194
+00:11:36,440 --> 00:11:40,960
+to contribute positively to all 17 of the sustainable development goals.
+
+195
+00:11:40,960 --> 00:11:44,360
+But responsible really is the key word here.
+
+196
+00:11:44,360 --> 00:11:47,080
+The mining industry historically has an awful reputation,
+
+197
+00:11:47,080 --> 00:11:50,000
+which in parts of the world, it definitely deserves.
+
+198
+00:11:50,000 --> 00:11:53,840
+But overall, the industry is actually less worse for the environment
+
+199
+00:11:53,840 --> 00:11:55,840
+than the fashion industry currently is.
+
+200
+00:11:55,840 --> 00:11:58,120
+But it's still far too variable.
+
+201
+00:11:58,120 --> 00:12:00,040
+So take cobalt, for example.
+
+202
+00:12:00,040 --> 00:12:02,760
+It's another vital component of a lithium-ion battery.
+
+203
+00:12:02,760 --> 00:12:05,960
+But you can't send an email, you can't check social media,
+
+204
+00:12:05,960 --> 00:12:09,280
+you can't drive an electric car, you can't go on holiday on a plane
+
+205
+00:12:09,280 --> 00:12:11,000
+without using cobalt.
+
+206
+00:12:11,000 --> 00:12:15,200
+But over the last few years, the DRC, the not-so-democratic Republic of Congo,
+
+207
+00:12:15,200 --> 00:12:18,720
+has produced about 65% of the world's cobalt.
+
+208
+00:12:18,720 --> 00:12:22,120
+So there's a really high chance that the cobalt in your mobile phone
+
+209
+00:12:22,120 --> 00:12:26,160
+has come from this area with all of its associated problems of conflict,
+
+210
+00:12:26,160 --> 00:12:29,120
+slave labour, children involved in the mining industry.
+
+211
+00:12:29,120 --> 00:12:35,000
+So, think of the outrage when we realised that the UK government
+
+212
+00:12:35,000 --> 00:12:37,280
+was shipping our recycling out to Malaysia
+
+213
+00:12:37,280 --> 00:12:39,040
+rather than dealing with it ourselves.
+
+214
+00:12:39,040 --> 00:12:42,960
+Is claiming ignorance really an excuse to not take responsibility
+
+215
+00:12:42,960 --> 00:12:44,520
+for what we're consuming?
+
+216
+00:12:44,520 --> 00:12:47,880
+We need to change this conversation about mining.
+
+217
+00:12:47,880 --> 00:12:49,720
+We need low-carbon technologies,
+
+218
+00:12:49,720 --> 00:12:51,960
+and there's a growing middle class of people around the world.
+
+219
+00:12:51,960 --> 00:12:55,640
+Who are we to deny them the right to aspire to brick-built houses,
+
+220
+00:12:55,640 --> 00:12:58,840
+mobile phones and driving cars?
+
+221
+00:12:58,840 --> 00:13:01,640
+We really need to change the conversation about mining
+
+222
+00:13:01,640 --> 00:13:05,600
+and start to take responsibility for how we extract these materials.
+
+223
+00:13:05,600 --> 00:13:08,880
+I care about the environment, which is why I work in the mining industry.
+
+224
+00:13:08,880 --> 00:13:10,760
+Do you still think I'm a hypocrite?
+
+225
+00:13:10,760 --> 00:13:11,960
+Thank you.
+
+226
+00:13:11,960 --> 00:13:13,960
+APPLAUSE
+

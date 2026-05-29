@@ -1,0 +1,1336 @@
+1
+00:00:00,000 --> 00:00:05,040
+This summer, the United States made a $559 billion decision.
+
+2
+00:00:05,040 --> 00:00:10,200
+The consequences of that decision could make your next car $7,500 more expensive and send
+
+3
+00:00:10,200 --> 00:00:14,360
+your electricity bills soaring unpredictably if they aren't already.
+
+4
+00:00:14,360 --> 00:00:19,760
+On July 4, 2025, President Trump signed the One Big Beautiful Bill Act into law.
+
+5
+00:00:19,760 --> 00:00:23,440
+But this bill that was evidently supposed to make states more self-sufficient really
+
+6
+00:00:23,440 --> 00:00:25,360
+just gave our energy independence away.
+
+7
+00:00:25,680 --> 00:00:30,920
+That's because 3.5 million people in the U.S. work in clean energy jobs, representing
+
+8
+00:00:30,920 --> 00:00:34,000
+42% of all energy jobs in the country.
+
+9
+00:00:34,000 --> 00:00:37,480
+Meanwhile, coal only employs about 42,000 people.
+
+10
+00:00:37,480 --> 00:00:41,720
+So solar employs nearly seven times more U.S. workers than coal.
+
+11
+00:00:41,720 --> 00:00:45,360
+Yet the current administration is cutting hundreds of billions of dollars from the
+
+12
+00:00:45,360 --> 00:00:50,280
+sector creating jobs while keeping subsidies for the sector that's losing them.
+
+13
+00:00:50,280 --> 00:00:52,640
+Subsidies that have existed for over a century.
+
+14
+00:00:52,640 --> 00:00:55,000
+Today I'll explain what the Big Beautiful Bill actually does.
+
+15
+00:00:55,000 --> 00:00:59,280
+The staggering numbers behind its context and how it impacts your daily life.
+
+16
+00:00:59,280 --> 00:01:03,160
+Because regardless of your politics, we all pay electricity bills, we all need jobs,
+
+17
+00:01:03,160 --> 00:01:07,680
+and we all want to avoid being left at the mercy of another country's supply chain.
+
+18
+00:01:07,680 --> 00:01:08,840
+I'm Matt Ferrell.
+
+19
+00:01:08,840 --> 00:01:10,320
+Welcome to Undecided.
+
+20
+00:01:13,240 --> 00:01:15,640
+This video is brought to you by Surfshark.
+
+21
+00:01:15,640 --> 00:01:16,920
+This video is a little different for me.
+
+22
+00:01:16,920 --> 00:01:20,960
+I try to keep politics off the channel, but the intersection of what this bill does
+
+23
+00:01:20,960 --> 00:01:24,120
+and the topics that I cover, they just can't be ignored.
+
+24
+00:01:24,120 --> 00:01:29,320
+The One Big Beautiful Bill Act fundamentally restructures how the U.S. supports energy development.
+
+25
+00:01:29,320 --> 00:01:30,840
+So let me ask you a question.
+
+26
+00:01:30,840 --> 00:01:34,400
+If you were an investor, which industry would you choose to spend money on?
+
+27
+00:01:34,400 --> 00:01:38,160
+One that's growing fast and creating jobs, or one that's shrinking?
+
+28
+00:01:38,160 --> 00:01:42,160
+This bill essentially takes money from the former and protects the latter.
+
+29
+00:01:42,160 --> 00:01:44,680
+Here's why that's more than just bad business.
+
+30
+00:01:44,680 --> 00:01:48,400
+First the so-called Big Beautiful Bill eliminates electric vehicle tax credits by
+
+31
+00:01:48,400 --> 00:01:50,880
+September 30, 2025.
+
+32
+00:01:50,880 --> 00:01:55,640
+Just the $7,500 credit for new EVs and $4,000 for the used ones.
+
+33
+00:01:55,640 --> 00:01:56,880
+It's just gone.
+
+34
+00:01:56,880 --> 00:02:01,000
+If you're planning to buy an electric car, your window for that discount is closing fast.
+
+35
+00:02:01,000 --> 00:02:04,560
+Second, solar and wind tax credits are now facing a hard cutoff.
+
+36
+00:02:04,560 --> 00:02:09,440
+To qualify, projects must begin construction by July of 2026 and be operational by
+
+37
+00:02:09,440 --> 00:02:12,000
+December 31, 2027.
+
+38
+00:02:12,000 --> 00:02:17,200
+For homeowners, the residential solar credit expires December 31 of this year, 2025.
+
+39
+00:02:17,200 --> 00:02:22,200
+The 30% discount on solar panels that helps keep them affordable is about to disappear.
+
+40
+00:02:22,200 --> 00:02:25,560
+I've got a couple of videos on whether those kind of tax credits are fair, so I'm
+
+41
+00:02:25,560 --> 00:02:26,800
+not going to rehash it all here.
+
+42
+00:02:26,800 --> 00:02:28,160
+You can go watch those videos.
+
+43
+00:02:28,160 --> 00:02:31,920
+Third, the bill adds new foreign entity of concern restrictions.
+
+44
+00:02:31,920 --> 00:02:35,840
+These rules make it incredibly difficult to use any components from China, Russia,
+
+45
+00:02:35,840 --> 00:02:39,760
+Iran, or North Korea in renewable energy projects.
+
+46
+00:02:39,760 --> 00:02:41,240
+Sounds reasonable, right?
+
+47
+00:02:41,240 --> 00:02:46,720
+Except China currently makes 80% of the world's solar panels, 77% of the batteries.
+
+48
+00:02:46,720 --> 00:02:50,680
+With such restrictive foreign entity rules and China's supply chain dominance, this
+
+49
+00:02:50,680 --> 00:02:53,080
+will severely constrain most renewable projects.
+
+50
+00:02:53,080 --> 00:02:56,960
+It's like banning flour and then wondering why the bakery is closed.
+
+51
+00:02:56,960 --> 00:02:59,280
+You might think this would spur US manufacturing.
+
+52
+00:02:59,280 --> 00:03:01,200
+Instead, this might destroy it.
+
+53
+00:03:01,200 --> 00:03:07,120
+The Solar Energy Industries Association estimates that 331 facilities will close or be canceled,
+
+54
+00:03:07,120 --> 00:03:11,600
+and 330,000 clean energy jobs will vanish by 2030.
+
+55
+00:03:11,600 --> 00:03:15,560
+America currently has enough solar manufacturing to meet domestic demand, but Wood Mackenzie
+
+56
+00:03:15,640 --> 00:03:20,400
+projects a 17% decrease in installations because of these policies.
+
+57
+00:03:20,400 --> 00:03:22,720
+We're not replacing Chinese manufacturing.
+
+58
+00:03:22,720 --> 00:03:25,200
+We're ensuring nobody manufactures at all.
+
+59
+00:03:25,200 --> 00:03:26,360
+But here's the kicker.
+
+60
+00:03:26,360 --> 00:03:30,840
+While cutting from renewables, the bill actually expands fossil fuel subsidies beyond
+
+61
+00:03:30,840 --> 00:03:34,280
+their historical $20 billion annual level.
+
+62
+00:03:34,280 --> 00:03:38,560
+The bill reinstates full deductions for intangible drilling costs and reduces royalty
+
+63
+00:03:38,560 --> 00:03:43,360
+rates, the kind of tax breaks oil companies have enjoyed for over a century.
+
+64
+00:03:43,400 --> 00:03:45,800
+The bill even mandates new fossil fuel development.
+
+65
+00:03:45,800 --> 00:03:48,480
+Drill, baby, drill.
+
+66
+00:03:48,480 --> 00:03:53,840
+It requires 30 offshore oil and gas lease sales in the Gulf of Mexico and 15 additional
+
+67
+00:03:53,840 --> 00:03:59,200
+lease sales across Alaska regions, including four in the Arctic National Wildlife Refuge,
+
+68
+00:03:59,200 --> 00:04:00,200
+all by 2035.
+
+69
+00:04:00,200 --> 00:04:04,440
+And coal has now been designated a critical mineral and will go on to receive production
+
+70
+00:04:04,440 --> 00:04:10,160
+tax credits with streamlined permitting processes.
+
+71
+00:04:10,160 --> 00:04:14,440
+The bill used budget reconciliation, which meant it only needed a simple majority to pass
+
+72
+00:04:14,440 --> 00:04:17,600
+rather than the 60 votes that are usually needed in the Senate.
+
+73
+00:04:17,600 --> 00:04:21,000
+This parliamentary move allowed Republicans to push through these changes without any
+
+74
+00:04:21,000 --> 00:04:22,560
+Democratic support.
+
+75
+00:04:22,560 --> 00:04:27,560
+The stated logic is energy independence and reducing reliance on China.
+
+76
+00:04:27,560 --> 00:04:31,560
+Supporters argue that by adding foreign entity restrictions, the bill is protecting
+
+77
+00:04:31,560 --> 00:04:33,360
+U.S. energy security.
+
+78
+00:04:33,360 --> 00:04:34,360
+The problem?
+
+79
+00:04:34,360 --> 00:04:37,600
+We don't currently have the domestic manufacturing capacity to replace Chinese
+
+80
+00:04:38,400 --> 00:04:42,800
+And none of that is factored into the timing of when these new rules go into effect.
+
+81
+00:04:42,800 --> 00:04:46,720
+It also doesn't offer any support to spin up that domestic manufacturing.
+
+82
+00:04:46,720 --> 00:04:47,720
+Think about it this way.
+
+83
+00:04:47,720 --> 00:04:51,480
+If you suddenly banned all foreign made car parts tomorrow, you wouldn't suddenly
+
+84
+00:04:51,480 --> 00:04:55,120
+see more Fords and Jeeps manufactured from sea to shining sea.
+
+85
+00:04:55,120 --> 00:04:59,680
+You'd have no new cars for a very long time until domestic production had time
+
+86
+00:04:59,680 --> 00:05:02,480
+to fill that void, if it ever could.
+
+87
+00:05:02,480 --> 00:05:05,440
+That's essentially what's happening with renewable energy equipment.
+
+88
+00:05:05,560 --> 00:05:07,720
+The timing creates maximum pressure.
+
+89
+00:05:07,720 --> 00:05:12,200
+By setting tight deadlines, the bill forces a rush of activity before credits expire.
+
+90
+00:05:12,200 --> 00:05:16,280
+But renewable energy projects typically take two to four years to develop.
+
+91
+00:05:16,280 --> 00:05:20,760
+Solar panel orders typically have lead times anywhere from six months to a year.
+
+92
+00:05:20,760 --> 00:05:23,520
+Wind turbines can take 18 months to deliver.
+
+93
+00:05:23,520 --> 00:05:25,720
+So the math just doesn't work.
+
+94
+00:05:25,720 --> 00:05:29,920
+What's particularly clever or cynical, depending on your view, is how the bill
+
+95
+00:05:29,920 --> 00:05:33,720
+preserves subsidies for acceptable technologies.
+
+96
+00:05:33,720 --> 00:05:37,480
+The bill keeps its credits, and so does carbon capture, which primarily benefits
+
+97
+00:05:37,480 --> 00:05:42,680
+oil companies that are using captured CO2 for enhanced oil recovery.
+
+98
+00:05:42,680 --> 00:05:44,680
+Even geothermal maintains support.
+
+99
+00:05:44,680 --> 00:05:49,360
+The big beautiful bill is not anti-subsidy, it's anti-specific technologies.
+
+100
+00:05:49,360 --> 00:05:53,840
+It's picking winners and losers based on politics, not performance.
+
+101
+00:05:53,840 --> 00:05:57,320
+And speaking of making smart choices about what technology to trust based on performance,
+
+102
+00:05:57,320 --> 00:06:00,680
+let me tell you about today's sponsor, Surfshark VPN.
+
+103
+00:06:00,680 --> 00:06:05,480
+I was recently traveling to energy conferences, and between airport Wi-Fi and hotel connections,
+
+104
+00:06:05,480 --> 00:06:09,680
+I leaned heavily on Surfshark VPN to keep my browsing secure and private.
+
+105
+00:06:09,680 --> 00:06:13,520
+I've been using Surfshark for what feels like forever, and I get so much use out of it.
+
+106
+00:06:13,520 --> 00:06:18,440
+Surfshark is a fast, easy-to-use VPN full of incredible features that you can install
+
+107
+00:06:18,440 --> 00:06:21,600
+on an unlimited number of devices with one account.
+
+108
+00:06:21,600 --> 00:06:22,600
+But that's not all.
+
+109
+00:06:22,600 --> 00:06:26,320
+Even shopping services will sometimes gate prices based on your location.
+
+110
+00:06:26,320 --> 00:06:29,360
+So you can change your location to make sure you're getting the best deal.
+
+111
+00:06:29,400 --> 00:06:33,280
+They also have add-ons to their VPN service to unlock things like Surfshark Alert, which
+
+112
+00:06:33,280 --> 00:06:36,880
+will let you know if your email or personal details, like passwords, have been leaked
+
+113
+00:06:36,880 --> 00:06:38,640
+in online data breaches.
+
+114
+00:06:38,640 --> 00:06:40,160
+Right now they're running a special deal.
+
+115
+00:06:40,160 --> 00:06:45,120
+Go to surfshark.com slash undecided or use code undecided at checkout to get four
+
+116
+00:06:45,120 --> 00:06:47,800
+extra months of Surfshark VPN.
+
+117
+00:06:47,800 --> 00:06:50,600
+Surfshark offers a 30-day money-back guarantee, so there's no risk to try it
+
+118
+00:06:50,600 --> 00:06:51,600
+out for yourself.
+
+119
+00:06:51,600 --> 00:06:54,560
+I've been using Surfshark for years, and I love it.
+
+120
+00:06:54,560 --> 00:06:55,560
+Don't miss out on this great deal.
+
+121
+00:06:55,560 --> 00:06:58,480
+The link's in the description below, and thanks to Surfshark and to all of
+
+122
+00:06:58,480 --> 00:07:00,440
+you for supporting the channel.
+
+123
+00:07:00,440 --> 00:07:03,480
+So what's the real cost when politics trumps performance?
+
+124
+00:07:06,120 --> 00:07:09,720
+So let's talk money, because that's what really matters to most of us.
+
+125
+00:07:09,720 --> 00:07:11,240
+Money makes the world go round.
+
+126
+00:07:11,240 --> 00:07:16,320
+The bill cuts $559 billion in renewable energy support over the next 10 years.
+
+127
+00:07:16,320 --> 00:07:19,560
+But what does that actually mean in terms of economic impact?
+
+128
+00:07:19,560 --> 00:07:22,560
+To understand the scale, consider what we're giving up.
+
+129
+00:07:22,560 --> 00:07:27,160
+President Biden's Inflation Reduction Act was projected to turn $740 billion in
+
+130
+00:07:27,160 --> 00:07:31,920
+tax credits into $3.8 trillion in economic activity.
+
+131
+00:07:31,920 --> 00:07:35,120
+That's a 4-to-1 return on taxpayer investment.
+
+132
+00:07:35,120 --> 00:07:39,000
+It's like putting a dollar in a vending machine and getting $4 back out.
+
+133
+00:07:39,000 --> 00:07:42,040
+So will the big, beautiful bill deliver similar returns?
+
+134
+00:07:42,040 --> 00:07:43,940
+The research says no.
+
+135
+00:07:43,940 --> 00:07:48,560
+When economists compare renewable and fossil fuel subsidies using the same exact methodology,
+
+136
+00:07:48,560 --> 00:07:50,220
+there's a clear winner.
+
+137
+00:07:50,220 --> 00:07:54,320
+Renewable subsidies generate significantly more economic activity, up to four times
+
+138
+00:07:54,320 --> 00:07:56,840
+more per dollar invested.
+
+139
+00:07:56,840 --> 00:07:58,240
+Thinking about it this way.
+
+140
+00:07:58,240 --> 00:08:01,720
+Fossil fuel subsidies are like watering a plant that's already grown.
+
+141
+00:08:01,720 --> 00:08:06,800
+The Congressional Budget Office found we're spending $90 to $200 in subsidies for each
+
+142
+00:08:06,800 --> 00:08:11,400
+additional barrel of oil that's produced on top of the $80 market price.
+
+143
+00:08:11,400 --> 00:08:14,560
+We're literally paying companies to do what they do anyway.
+
+144
+00:08:14,560 --> 00:08:17,680
+That's like tipping your landlord for collecting your rent.
+
+145
+00:08:17,680 --> 00:08:20,040
+But here's what those comparisons miss entirely.
+
+146
+00:08:20,040 --> 00:08:21,420
+The doctor's bills.
+
+147
+00:08:21,420 --> 00:08:26,620
+Air pollution from fossil fuels costs Americans $820 billion annually in medical expenses.
+
+148
+00:08:26,620 --> 00:08:31,860
+If you break that down, every single American is paying about $2,500 per year in health
+
+149
+00:08:31,860 --> 00:08:34,020
+costs from fossil fuel pollution.
+
+150
+00:08:34,020 --> 00:08:38,720
+When you add these hidden costs, fossil fuel subsidies actually show negative returns
+
+151
+00:08:38,720 --> 00:08:39,720
+to society.
+
+152
+00:08:39,720 --> 00:08:42,540
+Here's where it gets really interesting to me.
+
+153
+00:08:42,540 --> 00:08:46,280
+Clean energy subsidies don't just create government spending, they unlock private
+
+154
+00:08:46,280 --> 00:08:48,680
+investment like nothing else.
+
+155
+00:08:48,680 --> 00:08:54,140
+Research from Crux Climate shows that every federal dollar attracts $5 in private investment.
+
+156
+00:08:54,140 --> 00:08:56,480
+The track record is impressive.
+
+157
+00:08:56,480 --> 00:09:02,880
+Between 2004 and 2022, renewable tax credits triggered $695 billion in private investments.
+
+158
+00:09:02,880 --> 00:09:08,000
+A One World Bank study found a solar project in India attracted 32 private dollars for
+
+159
+00:09:08,000 --> 00:09:09,760
+every public dollar they invested.
+
+160
+00:09:09,760 --> 00:09:12,720
+That's not a subsidy, that's a catalyst.
+
+161
+00:09:12,720 --> 00:09:14,120
+And then there's employment.
+
+162
+00:09:14,120 --> 00:09:19,600
+Solar jobs have tripled since 2010, creating real careers in manufacturing, construction,
+
+163
+00:09:19,600 --> 00:09:20,840
+and engineering.
+
+164
+00:09:20,840 --> 00:09:22,080
+The best part?
+
+165
+00:09:22,080 --> 00:09:24,300
+Most don't require a four-year degree.
+
+166
+00:09:24,300 --> 00:09:29,680
+In 2022, 57% of new solar jobs were accessible without a bachelor's degree.
+
+167
+00:09:29,680 --> 00:09:31,780
+The UN's research is clear.
+
+168
+00:09:31,780 --> 00:09:36,400
+Renewable energy creates three times more jobs per dollar invested than fossil fuels.
+
+169
+00:09:36,400 --> 00:09:40,000
+The International Energy Agency found similar results across multiple countries.
+
+170
+00:09:40,000 --> 00:09:43,080
+So we're not talking about numbers on a spreadsheet.
+
+171
+00:09:43,080 --> 00:09:46,160
+These are middle-class careers in communities across the country.
+
+172
+00:09:46,160 --> 00:09:50,120
+And you'd think these numbers would settle the debate, but watching this unfold reminds
+
+173
+00:09:50,120 --> 00:09:55,040
+me of 2007, when former Microsoft CEO Steve Ballmer laughed at the iPhone.
+
+174
+00:09:55,040 --> 00:09:59,920
+There's no chance that the iPhone is going to get any significant market share.
+
+175
+00:09:59,920 --> 00:10:04,800
+BlackBerry's CEO dismissed it as one more entrant into an already very busy space.
+
+176
+00:10:04,800 --> 00:10:09,360
+Today, Apple is worth more than Microsoft and BlackBerry combined, and BlackBerry
+
+177
+00:10:09,360 --> 00:10:11,280
+doesn't even make phones anymore.
+
+178
+00:10:11,280 --> 00:10:15,260
+This is the innovator's dilemma in action, dismissing disruptive technologies that seem
+
+179
+00:10:15,260 --> 00:10:18,160
+inferior but improve rapidly.
+
+180
+00:10:18,160 --> 00:10:22,420
+Solar and wind started expensive, but now they're the cheapest electricity sources
+
+181
+00:10:22,420 --> 00:10:23,420
+in history.
+
+182
+00:10:23,420 --> 00:10:27,440
+Yet we're protecting the energy equivalent of BlackBerry while the iPhone of energy
+
+183
+00:10:27,440 --> 00:10:29,040
+takes over the world.
+
+184
+00:10:29,040 --> 00:10:32,320
+We want lightbulb moments, but this is nothing but dim decision-making.
+
+185
+00:10:35,320 --> 00:10:37,560
+It's not just the big beautiful bill at issue here.
+
+186
+00:10:37,560 --> 00:10:40,400
+Since Trump came back into office, the writing has been on the wall for renewable
+
+187
+00:10:40,440 --> 00:10:41,800
+energy projects.
+
+188
+00:10:41,800 --> 00:10:44,520
+The impact has been swift and brutal.
+
+189
+00:10:44,520 --> 00:10:48,360
+Companies have canceled over $22 billion in clean energy projects.
+
+190
+00:10:48,360 --> 00:10:53,200
+That's $8 billion in just the first quarter of 2025, nearly four times what was
+
+191
+00:10:53,200 --> 00:10:57,000
+canceled in all of 2022 through 2024 combined.
+
+192
+00:10:57,000 --> 00:10:59,280
+But let me give you some specific examples.
+
+193
+00:10:59,280 --> 00:11:03,680
+Fryer Battery canceled a $2.6 billion facility in Georgia.
+
+194
+00:11:03,680 --> 00:11:08,080
+Core Power abandoned a $1.2 billion plant in Arizona, despite having an
+
+195
+00:11:08,080 --> 00:11:11,520
+$850 million government loan approved.
+
+196
+00:11:11,520 --> 00:11:16,800
+Aspen Aerogels moved a $1 billion investment to Mexico and China, explicitly
+
+197
+00:11:16,800 --> 00:11:21,360
+saying China's 50% EV adoption rate made it the better market.
+
+198
+00:11:21,360 --> 00:11:23,720
+Then there's the brain drain in research.
+
+199
+00:11:23,720 --> 00:11:28,560
+Nature surveyed more than 1200 US-based scientists and found that 75%
+
+200
+00:11:28,560 --> 00:11:30,840
+are considering leaving the country.
+
+201
+00:11:30,840 --> 00:11:34,520
+Europe launched a 600 million euro Choose Europe for Science program
+
+202
+00:11:34,520 --> 00:11:37,080
+specifically to attract these researchers.
+
+203
+00:11:37,120 --> 00:11:41,000
+And France alone added another 100 million euros to the pot.
+
+204
+00:11:41,000 --> 00:11:44,440
+The Department of Energy has already laid off 114 employees at the
+
+205
+00:11:44,440 --> 00:11:46,440
+National Renewable Energy Laboratory.
+
+206
+00:11:46,440 --> 00:11:50,200
+They slashed $405 million in university research grants.
+
+207
+00:11:50,200 --> 00:11:55,880
+24 clean energy demonstration projects worth $3.7 billion terminated.
+
+208
+00:11:55,880 --> 00:12:00,200
+MIT, Caltech and Cornell are all suing over these cuts.
+
+209
+00:12:00,200 --> 00:12:03,960
+China's Thousand Talents Plan, which has recruited over 7,000
+
+210
+00:12:03,960 --> 00:12:08,120
+researchers since 2008, now specifically targets laid off US
+
+211
+00:12:08,120 --> 00:12:09,960
+renewable energy scientists.
+
+212
+00:12:09,960 --> 00:12:12,920
+Chinese cities offer massive incentives.
+
+213
+00:12:12,920 --> 00:12:16,480
+Taizhou is giving out $14,000 signing bonuses.
+
+214
+00:12:16,480 --> 00:12:20,720
+And Guilin County provides $42,000 to PhD graduates.
+
+215
+00:12:20,720 --> 00:12:22,760
+Other countries are buying our talent.
+
+216
+00:12:22,760 --> 00:12:24,600
+For us, it's brain drain.
+
+217
+00:12:24,600 --> 00:12:26,640
+For them, it's a brain gain.
+
+218
+00:12:29,320 --> 00:12:31,240
+So what does this mean for your daily life?
+
+219
+00:12:31,240 --> 00:12:32,640
+Let's start with your wallet.
+
+220
+00:12:32,680 --> 00:12:35,360
+As I mentioned before, if you're planning to buy an electric vehicle,
+
+221
+00:12:35,360 --> 00:12:39,320
+you have until September 30th of this year to get that $7,500 tax credit.
+
+222
+00:12:39,320 --> 00:12:43,520
+After that, some EVs become significantly more expensive overnight.
+
+223
+00:12:43,520 --> 00:12:47,000
+The used EV credit of $4,000, same deadline.
+
+224
+00:12:47,000 --> 00:12:49,520
+And if you're thinking about getting solar panels for your home,
+
+225
+00:12:49,520 --> 00:12:53,720
+well, that 30% tax credit expires December 31st of this year.
+
+226
+00:12:53,720 --> 00:12:58,640
+On a typical $20,000 system, that's a $6,000 discount gone.
+
+227
+00:12:58,640 --> 00:13:01,240
+Many installers are already booked solid through the deadline.
+
+228
+00:13:01,240 --> 00:13:04,000
+So if you're considering solar, I'd hurry.
+
+229
+00:13:04,000 --> 00:13:06,640
+And your electricity bill gets more complicated, too.
+
+230
+00:13:06,640 --> 00:13:09,200
+Renewable energy provides price stability.
+
+231
+00:13:09,200 --> 00:13:14,000
+Wind and solar have no fuel costs, so prices don't spike when oil goes up.
+
+232
+00:13:14,000 --> 00:13:16,320
+The Roosevelt Institute found that renewable electricity
+
+233
+00:13:16,320 --> 00:13:18,960
+has never had extreme price volatility,
+
+234
+00:13:18,960 --> 00:13:21,880
+while fossil fuel spikes historically trigger recessions.
+
+235
+00:13:21,880 --> 00:13:24,920
+Less renewable energy means more price uncertainty.
+
+236
+00:13:24,920 --> 00:13:25,840
+And the irony?
+
+237
+00:13:25,840 --> 00:13:28,280
+Republican districts are getting hit the hardest.
+
+238
+00:13:28,280 --> 00:13:30,720
+They received most of the Inflation Reduction Act investments
+
+239
+00:13:30,720 --> 00:13:33,480
+because they have more open land for large projects.
+
+240
+00:13:33,480 --> 00:13:35,240
+Now they're seeing the most cancellations.
+
+241
+00:13:35,240 --> 00:13:38,720
+It's economic self-sabotage on a massive scale.
+
+242
+00:13:38,720 --> 00:13:41,320
+Long-term, this reshapes entire communities.
+
+243
+00:13:41,320 --> 00:13:44,680
+Coal mining towns have spent decades dying as mines closed.
+
+244
+00:13:44,680 --> 00:13:47,280
+Clean energy jobs were bringing things back.
+
+245
+00:13:47,280 --> 00:13:49,960
+Manufacturing, construction, maintenance.
+
+246
+00:13:49,960 --> 00:13:52,800
+Now those opportunities are vanishing before they ever existed.
+
+247
+00:13:55,320 --> 00:13:58,120
+The global context makes things even more stark.
+
+248
+00:13:58,120 --> 00:14:02,720
+China invested $940 billion into clean energy in 2024.
+
+249
+00:14:02,720 --> 00:14:06,160
+That's nearly triple America's $338 billion.
+
+250
+00:14:06,160 --> 00:14:08,640
+And we're cutting while they're accelerating.
+
+251
+00:14:08,640 --> 00:14:12,440
+Clean energy now represents 10% of China's entire GDP.
+
+252
+00:14:12,440 --> 00:14:15,120
+China isn't just doing this for environmental reasons.
+
+253
+00:14:15,120 --> 00:14:17,440
+It sees the opportunity for economic growth
+
+254
+00:14:17,440 --> 00:14:19,120
+and energy independence.
+
+255
+00:14:19,120 --> 00:14:21,480
+By 2030, China will account for 60%
+
+256
+00:14:21,480 --> 00:14:23,680
+of all global renewable additions.
+
+257
+00:14:23,680 --> 00:14:26,960
+The country already controls 80% of solar manufacturing.
+
+258
+00:14:27,000 --> 00:14:31,240
+95% of silicon wafers and 77% of batteries.
+
+259
+00:14:31,240 --> 00:14:32,800
+The gap isn't closing.
+
+260
+00:14:32,800 --> 00:14:35,880
+It's becoming a chasm that we're helping to dig.
+
+261
+00:14:35,880 --> 00:14:39,560
+Europe added 80 gigawatts of renewable capacity in 2023.
+
+262
+00:14:39,560 --> 00:14:42,600
+India is targeting 500 gigawatts by 2030.
+
+263
+00:14:42,600 --> 00:14:44,640
+Even oil-rich Middle Eastern countries
+
+264
+00:14:44,640 --> 00:14:46,960
+are going all in on solar.
+
+265
+00:14:46,960 --> 00:14:48,560
+The world is moving in one direction
+
+266
+00:14:48,560 --> 00:14:51,560
+and the U.S. just chose another, backward.
+
+267
+00:14:51,560 --> 00:14:54,160
+The impact on innovation could be generational.
+
+268
+00:14:54,160 --> 00:14:56,680
+When researchers leave, they rarely come back.
+
+269
+00:14:56,680 --> 00:14:59,560
+Braintrain recovery typically takes decades,
+
+270
+00:14:59,560 --> 00:15:01,480
+even with policy reversals.
+
+271
+00:15:01,480 --> 00:15:03,800
+Every scientist who moves to Beijing or Berlin
+
+272
+00:15:03,800 --> 00:15:05,840
+takes their knowledge, their networks,
+
+273
+00:15:05,840 --> 00:15:08,320
+and their future innovations with them.
+
+274
+00:15:08,320 --> 00:15:10,520
+Market projections show global renewable energy
+
+275
+00:15:10,520 --> 00:15:14,920
+reaching $4.86 trillion by 2033.
+
+276
+00:15:14,920 --> 00:15:17,720
+That's a 14.9% annual growth.
+
+277
+00:15:17,720 --> 00:15:18,800
+By pulling back now,
+
+278
+00:15:18,800 --> 00:15:21,360
+America isn't just losing current market share.
+
+279
+00:15:21,360 --> 00:15:24,160
+We're giving up position in the fastest growing sector
+
+280
+00:15:24,160 --> 00:15:25,960
+on the global economy.
+
+281
+00:15:25,960 --> 00:15:27,720
+The technology standards being written today
+
+282
+00:15:27,720 --> 00:15:30,280
+will govern energy systems for decades.
+
+283
+00:15:30,280 --> 00:15:32,200
+Without American companies at the table,
+
+284
+00:15:32,200 --> 00:15:34,600
+Chinese firms set the rules.
+
+285
+00:15:34,600 --> 00:15:36,360
+That creates long-term dependencies,
+
+286
+00:15:36,360 --> 00:15:39,880
+security vulnerabilities, and lost export opportunities
+
+287
+00:15:39,880 --> 00:15:41,640
+worth hundreds of billions.
+
+288
+00:15:44,160 --> 00:15:46,960
+The One Big Beautiful Bill Act protects yesterday's energy
+
+289
+00:15:46,960 --> 00:15:48,760
+instead of building tomorrow's.
+
+290
+00:15:48,760 --> 00:15:52,000
+We're cutting $559 billion from renewables,
+
+291
+00:15:52,000 --> 00:15:54,720
+the sector creating more jobs and better returns
+
+292
+00:15:54,720 --> 00:15:57,640
+while maintaining century-old fossil fuel subsidies.
+
+293
+00:15:57,640 --> 00:15:59,200
+This affects everyone.
+
+294
+00:15:59,200 --> 00:16:01,560
+EV credits expire on September 30th,
+
+295
+00:16:01,560 --> 00:16:04,120
+home solar credits expire at December 31st,
+
+296
+00:16:04,120 --> 00:16:06,480
+manufacturing jobs are leaving for China,
+
+297
+00:16:06,480 --> 00:16:08,560
+our best researchers are fleeing to Europe,
+
+298
+00:16:08,560 --> 00:16:10,280
+and these deadlines are real
+
+299
+00:16:10,280 --> 00:16:12,280
+and they're coming really fast.
+
+300
+00:16:12,280 --> 00:16:13,240
+You may have noticed
+
+301
+00:16:13,240 --> 00:16:15,560
+I haven't made a single climate change argument.
+
+302
+00:16:15,560 --> 00:16:16,720
+I don't have to.
+
+303
+00:16:16,720 --> 00:16:18,640
+These are simply better technologies,
+
+304
+00:16:18,640 --> 00:16:22,200
+better investments, and better paths to a livable future.
+
+305
+00:16:22,200 --> 00:16:24,360
+Clean air is essential for our health,
+
+306
+00:16:24,360 --> 00:16:27,120
+lowering energy costs as necessary for our wallets,
+
+307
+00:16:27,120 --> 00:16:29,920
+increasing jobs is crucial for our economy.
+
+308
+00:16:29,920 --> 00:16:33,840
+The case for renewable energy stands on economics alone.
+
+309
+00:16:33,840 --> 00:16:35,200
+So what can you do?
+
+310
+00:16:35,200 --> 00:16:36,040
+Know your deadlines
+
+311
+00:16:36,040 --> 00:16:38,240
+if you're considering an EV or solar panels.
+
+312
+00:16:38,240 --> 00:16:39,480
+Watch your local job market
+
+313
+00:16:39,480 --> 00:16:41,480
+as clean energy employment shifts
+
+314
+00:16:41,480 --> 00:16:42,880
+and vote with your wallet.
+
+315
+00:16:42,880 --> 00:16:44,320
+The market still matters,
+
+316
+00:16:44,320 --> 00:16:46,480
+even when policy works against it.
+
+317
+00:16:46,480 --> 00:16:48,480
+And the renewable energy sector will survive
+
+318
+00:16:48,480 --> 00:16:51,400
+because it's the cheapest electricity ever created.
+
+319
+00:16:51,400 --> 00:16:53,480
+As for the United States' role in this future,
+
+320
+00:16:53,520 --> 00:16:56,200
+decisions like these are making ourselves weaker,
+
+321
+00:16:56,200 --> 00:16:58,840
+not stronger, and that's not great.
+
+322
+00:16:58,840 --> 00:16:59,680
+But what do you think
+
+323
+00:16:59,680 --> 00:17:01,440
+about these massive shifts in energy policy?
+
+324
+00:17:01,440 --> 00:17:03,880
+Are you seeing impacts in your community already?
+
+325
+00:17:03,880 --> 00:17:05,480
+Jump in the comments and let me know.
+
+326
+00:17:05,480 --> 00:17:06,320
+And over on Patreon,
+
+327
+00:17:06,320 --> 00:17:07,560
+I have an extended cut of this video
+
+328
+00:17:07,560 --> 00:17:10,440
+that gets into where scientists are doing their pushback.
+
+329
+00:17:10,440 --> 00:17:12,480
+If you'd like to join, the link's in the description.
+
+330
+00:17:12,480 --> 00:17:14,120
+Be sure to listen to my follow-up podcast
+
+331
+00:17:14,120 --> 00:17:14,960
+still to be determined
+
+332
+00:17:14,960 --> 00:17:16,800
+we'll keep this conversation going.
+
+333
+00:17:16,800 --> 00:17:18,840
+Keep your mind open, stay curious,
+
+334
+00:17:18,840 --> 00:17:20,160
+and I'll see you in the next one.
+

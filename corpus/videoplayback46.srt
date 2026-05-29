@@ -1,0 +1,428 @@
+1
+00:00:00,640 --> 00:00:03,840
+Modern life relies on huge amounts of energy,
+
+2
+00:00:03,840 --> 00:00:07,800
+but 80% of the world's power comes from fossil fuels,
+
+3
+00:00:07,800 --> 00:00:12,240
+and the sector emits the majority of global greenhouse gases.
+
+4
+00:00:12,240 --> 00:00:15,480
+Without a drastic shift to alternative sources,
+
+5
+00:00:15,480 --> 00:00:19,600
+the catastrophic effects of climate change will be felt everywhere.
+
+6
+00:00:19,600 --> 00:00:22,280
+But which forms of energy are the most sustainable
+
+7
+00:00:22,280 --> 00:00:26,000
+and practical to accelerate the green transition?
+
+8
+00:00:26,000 --> 00:00:27,680
+Vijay Vaidhi Swaran,
+
+9
+00:00:27,680 --> 00:00:31,280
+The Economist's global energy and climate innovation editor,
+
+10
+00:00:31,280 --> 00:00:32,880
+answers your questions.
+
+11
+00:00:39,080 --> 00:00:43,640
+So the question of renewables, the answer is more is better.
+
+12
+00:00:43,640 --> 00:00:47,960
+Of course, renewables are not the only form of low carbon energy.
+
+13
+00:00:47,960 --> 00:00:52,040
+So there's a trap in the question that's embedded I'd like to take on.
+
+14
+00:00:52,040 --> 00:00:57,520
+What we need is zero carbon energy or net greenhouse gas
+
+15
+00:00:57,520 --> 00:00:59,840
+negative ways of having an energy system.
+
+16
+00:00:59,840 --> 00:01:01,720
+Renewables are an important source of that,
+
+17
+00:01:01,720 --> 00:01:04,960
+but nuclear energy, which is often overlooked or is controversial,
+
+18
+00:01:04,960 --> 00:01:07,280
+could play a big role in the future as well.
+
+19
+00:01:07,280 --> 00:01:11,920
+And we can imagine forms of bioenergy
+
+20
+00:01:11,920 --> 00:01:15,680
+that can lead to negative kinds of emissions,
+
+21
+00:01:15,680 --> 00:01:18,680
+if done properly, that are expensive at the moment today,
+
+22
+00:01:18,680 --> 00:01:20,400
+that could also play a role.
+
+23
+00:01:20,400 --> 00:01:25,800
+Why isn't nuclear power used more widely when it's a clean energy source?
+
+24
+00:01:25,800 --> 00:01:29,000
+There are strong nuclear advocates in the world who say
+
+25
+00:01:29,000 --> 00:01:35,000
+you can't achieve the net zero carbon goals set by the Paris Climate Accord
+
+26
+00:01:35,000 --> 00:01:38,520
+without a significant amount of the world's electricity coming from nuclear,
+
+27
+00:01:38,520 --> 00:01:41,880
+which is in effect carbon free.
+
+28
+00:01:41,880 --> 00:01:46,440
+But the problem is really political, more than technological and economic.
+
+29
+00:01:46,440 --> 00:01:49,880
+Political because there are strong anti-nuclear movements in Germany,
+
+30
+00:01:49,880 --> 00:01:52,640
+for example, in Japan, and a number of other countries
+
+31
+00:01:52,640 --> 00:01:55,560
+arising from a handful of nuclear accidents
+
+32
+00:01:55,600 --> 00:01:59,480
+like Fukushima, which is fundamentally not a nuclear accident,
+
+33
+00:01:59,480 --> 00:02:04,000
+but nevertheless traumatized the country about the dangers of nuclear.
+
+34
+00:02:04,000 --> 00:02:07,880
+Three Mile Island in America was an accident several decades ago.
+
+35
+00:02:07,880 --> 00:02:09,160
+And of course, Chernobyl in Europe.
+
+36
+00:02:09,160 --> 00:02:10,120
+Those are the obstacles.
+
+37
+00:02:10,120 --> 00:02:13,240
+But if we could increase nuclear power or at least retain its share
+
+38
+00:02:13,240 --> 00:02:16,280
+in global electricity production, it would definitely help
+
+39
+00:02:16,280 --> 00:02:20,360
+because it is a virtually zero carbon source of power.
+
+40
+00:02:20,360 --> 00:02:24,280
+How can solar power be made more efficient?
+
+41
+00:02:24,280 --> 00:02:29,080
+In theory, all of humanity's needs can be met by solar power.
+
+42
+00:02:29,080 --> 00:02:32,440
+In a couple of hours, the Earth receives more energy from the sun
+
+43
+00:02:32,440 --> 00:02:35,560
+than all of the energy used by mankind in a year.
+
+44
+00:02:35,560 --> 00:02:36,600
+But that's a great theory.
+
+45
+00:02:36,600 --> 00:02:39,960
+The practicality is the conversion rate of that energy to capture,
+
+46
+00:02:39,960 --> 00:02:43,680
+conversion and ultimately distribution is extremely inefficient.
+
+47
+00:02:43,680 --> 00:02:47,160
+And so we could improve the efficiency of solar panels.
+
+48
+00:02:47,160 --> 00:02:50,280
+That could be done through better materials, better chemistry.
+
+49
+00:02:50,280 --> 00:02:51,760
+Lots of people are working on this.
+
+50
+00:02:51,760 --> 00:02:53,640
+But also how we store the energy,
+
+51
+00:02:53,640 --> 00:02:55,080
+because of course, it's intermittent.
+
+52
+00:02:55,080 --> 00:02:57,080
+Sun only is out for part of the day.
+
+53
+00:02:57,080 --> 00:02:58,920
+That is energy storage could be improved.
+
+54
+00:02:58,920 --> 00:03:01,880
+Hydrogen, which is an energy carrier, it's like electricity.
+
+55
+00:03:01,880 --> 00:03:04,520
+You got to make it from something, some form of energy,
+
+56
+00:03:04,520 --> 00:03:09,560
+has a second property that is it can also be used for long-term storage.
+
+57
+00:03:09,560 --> 00:03:13,560
+So not just a few hours of storage, like batteries today on the grid,
+
+58
+00:03:13,560 --> 00:03:15,640
+but multi-season storage.
+
+59
+00:03:15,640 --> 00:03:19,320
+You could store when you have lots and lots of hydro or lots of wind
+
+60
+00:03:19,320 --> 00:03:22,920
+and then use it during a peak period some months later.
+
+61
+00:03:23,640 --> 00:03:26,440
+And there are experiments around the world with this at the moment.
+
+62
+00:03:26,440 --> 00:03:29,240
+And ultimately transmission and distribution losses
+
+63
+00:03:29,240 --> 00:03:30,280
+could be improved as well.
+
+64
+00:03:31,160 --> 00:03:33,960
+And so there's lots of ways we can improve the efficiency of solar power.
+
+65
+00:03:38,200 --> 00:03:41,000
+Yeah, I think there's a lot of interest in biofuels.
+
+66
+00:03:41,960 --> 00:03:45,400
+And there's some role for biofuels, but I believe it's limited.
+
+67
+00:03:45,400 --> 00:03:48,680
+I think most of the studies that have looked at biofuels for energy
+
+68
+00:03:49,480 --> 00:03:54,360
+find that there is a real concern about a trade-off between agriculture
+
+69
+00:03:55,160 --> 00:03:59,800
+that is for food supply and growing crops for energy.
+
+70
+00:03:59,800 --> 00:04:02,760
+And particularly in emerging markets or in developing countries,
+
+71
+00:04:02,760 --> 00:04:06,440
+one has to be very careful about giving perverse incentives
+
+72
+00:04:07,160 --> 00:04:08,440
+or even in developed markets.
+
+73
+00:04:08,440 --> 00:04:12,040
+In the U.S., there are subsidies for agriculture for things like corn
+
+74
+00:04:12,040 --> 00:04:15,880
+to create ethanol, which is a terrible subsidy
+
+75
+00:04:16,520 --> 00:04:20,840
+that distorts food markets and also leads to suboptimal energy markets.
+
+76
+00:04:20,840 --> 00:04:24,440
+So I would be very, very careful about using biofuels
+
+77
+00:04:24,440 --> 00:04:27,080
+as a big part of a decarbonisation strategy for the world.
+
+78
+00:04:27,080 --> 00:04:29,720
+Though in certain parts of the world, it can play a limited role.
+
+79
+00:04:34,600 --> 00:04:39,400
+Just getting electric car is just one part of a longer journey.
+
+80
+00:04:39,400 --> 00:04:42,360
+If you plug the electric car into a grid that's predominantly coal,
+
+81
+00:04:42,360 --> 00:04:45,720
+for example, in China or many other countries around the world,
+
+82
+00:04:46,200 --> 00:04:49,800
+you're not actually doing very much to enhance sustainability.
+
+83
+00:04:49,800 --> 00:04:51,880
+It's still worth doing, the argument goes,
+
+84
+00:04:51,880 --> 00:04:53,800
+because the internal combustion engine,
+
+85
+00:04:53,800 --> 00:04:56,040
+which burns either petrol or diesel,
+
+86
+00:04:56,680 --> 00:04:59,560
+in the case of, let's say, big lorries, is a dead end.
+
+87
+00:04:59,560 --> 00:05:02,440
+You'll never get to zero carbon on that technology,
+
+88
+00:05:02,440 --> 00:05:06,040
+whereas electric vehicles ultimately could use a grid
+
+89
+00:05:06,040 --> 00:05:08,280
+that's a zero carbon grid with renewables.
+
+90
+00:05:08,280 --> 00:05:09,960
+And so it's seen as a leverage point.
+
+91
+00:05:10,760 --> 00:05:13,720
+Can heating and air conditioning be made more sustainable?
+
+92
+00:05:14,760 --> 00:05:19,080
+I mean, yes, there are alternatives to air conditioners and heaters.
+
+93
+00:05:19,080 --> 00:05:22,520
+Heat pumps are an example that can be four times as energy efficient.
+
+94
+00:05:22,520 --> 00:05:24,440
+But the bigger question is,
+
+95
+00:05:24,440 --> 00:05:27,160
+how do we actually make buildings more efficient?
+
+96
+00:05:27,160 --> 00:05:28,600
+There's a terrible problem.
+
+97
+00:05:28,600 --> 00:05:32,440
+Britain, for example, is among the worst housing stock in Europe.
+
+98
+00:05:32,440 --> 00:05:33,320
+But around the world,
+
+99
+00:05:33,960 --> 00:05:38,360
+we often build without much attention being paid to energy efficiency.
+
+100
+00:05:38,360 --> 00:05:42,840
+And if we start by not needing so much energy to heat and cool homes,
+
+101
+00:05:42,840 --> 00:05:45,880
+having proper triple glazed windows, for example,
+
+102
+00:05:45,880 --> 00:05:47,720
+and well-constructed homes,
+
+103
+00:05:47,720 --> 00:05:51,160
+we would actually need less of the heat and air conditioning to begin with.
+
+104
+00:05:52,680 --> 00:05:53,560
+Thank you for watching.
+
+105
+00:05:54,200 --> 00:05:57,080
+To read more about making energy more sustainable,
+
+106
+00:05:57,080 --> 00:05:57,720
+click the link.
+
+107
+00:05:58,840 --> 00:06:00,600
+And don't forget to subscribe.
+

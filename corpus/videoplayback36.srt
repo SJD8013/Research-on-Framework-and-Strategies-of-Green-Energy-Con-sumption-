@@ -1,0 +1,356 @@
+1
+00:00:00,000 --> 00:00:03,000
+When I started to hear about climate change,
+
+2
+00:00:03,000 --> 00:00:06,000
+I understood that I needed to do something about it.
+
+3
+00:00:06,000 --> 00:00:09,000
+And the best way for me to contribute as an engineer, I felt,
+
+4
+00:00:09,000 --> 00:00:13,000
+was to work on energy systems and low carbon transitions.
+
+5
+00:00:13,000 --> 00:00:20,000
+And so we want to try and ensure that the transition to a decarbonised system is fair and affordable.
+
+6
+00:00:20,000 --> 00:00:25,000
+It's critical that we have multiple people working together and also working across multiple agendas.
+
+7
+00:00:25,000 --> 00:00:27,000
+Collaboration is absolutely key.
+
+8
+00:00:27,000 --> 00:00:35,000
+This problem is too large and too multi-faceted for any one discipline or organisation to tackle on their own.
+
+9
+00:00:35,000 --> 00:00:40,000
+What do energy networks have to offer or to say about this particular problem?
+
+10
+00:00:40,000 --> 00:00:57,000
+Many people feel that energy networks are actually a barrier to our transition to net zero.
+
+11
+00:00:57,000 --> 00:01:02,000
+And what we're looking to do is change them not just so they're not a barrier, but to make them a driver.
+
+12
+00:01:02,000 --> 00:01:06,000
+We do that through collaboration, through interdisciplinarity,
+
+13
+00:01:06,000 --> 00:01:10,000
+and through building diverse communities who can tackle those challenges.
+
+14
+00:01:10,000 --> 00:01:17,000
+So networks are that transportation mechanism that gets the energy from where it's made to where it's needed.
+
+15
+00:01:17,000 --> 00:01:20,000
+We really support the way that we live.
+
+16
+00:01:20,000 --> 00:01:24,000
+It doesn't matter where you are on the network, we're all entitled to have that power 24-7.
+
+17
+00:01:24,000 --> 00:01:28,000
+If you look at our energy networks and just take electricity networks, for example,
+
+18
+00:01:28,000 --> 00:01:34,000
+if you put the electricity networks in the UK end to end, they would span from here to the moon and back.
+
+19
+00:01:34,000 --> 00:01:38,000
+And most of those energy networks are 30, 40, 50 years old.
+
+20
+00:01:38,000 --> 00:01:46,000
+The SuperGen Energy Networks Hub is a national research centre trying to make the energy networks fit for a net zero future.
+
+21
+00:01:46,000 --> 00:01:54,000
+By looking at local, industrial and national scales, the hub gain a better understanding of what they need to do to achieve this.
+
+22
+00:01:54,000 --> 00:02:02,000
+At different scales, different network solutions are required, but all of those scales are important if we're going to get to net zero.
+
+23
+00:02:02,000 --> 00:02:08,000
+So we need different solutions in different places. It's not going to be entirely the same everywhere.
+
+24
+00:02:08,000 --> 00:02:14,000
+And how do they all fit together as a low-carbon jigsaw puzzle for the UK and internationally?
+
+25
+00:02:17,000 --> 00:02:23,000
+We're at the Bristol Digital Futures Institute here, and this is a socio-technical digital institute.
+
+26
+00:02:23,000 --> 00:02:29,000
+It looks at how we develop new digital technologies, taking society into account at inception.
+
+27
+00:02:29,000 --> 00:02:36,000
+And one of the things that they've got here is some fantastic digital twin and reality emulator capabilities.
+
+28
+00:02:36,000 --> 00:02:44,000
+Bristol University is a partner in SuperGen, helping BDFI to maximise the benefits of their net zero initiatives.
+
+29
+00:02:44,000 --> 00:02:49,000
+This is a very different way of looking at doing digital technology creation.
+
+30
+00:02:49,000 --> 00:02:56,000
+It involves bringing in engineers and social scientists right at the very start of the sort of innovation process,
+
+31
+00:02:56,000 --> 00:03:03,000
+from the very early stages of conception and involving them all the way through the innovation lifecycle.
+
+32
+00:03:03,000 --> 00:03:08,000
+And we do that because we realise that we live in a socio-digital world.
+
+33
+00:03:08,000 --> 00:03:13,000
+Digital technologies are everywhere, and they're impacting on our lives, they're impacting on our health.
+
+34
+00:03:13,000 --> 00:03:18,000
+And in order to make sure that technologies as a future are fit for purpose,
+
+35
+00:03:18,000 --> 00:03:24,000
+we need to involve different types of voices in the discussion about the creation of digital technologies.
+
+36
+00:03:24,000 --> 00:03:31,000
+What we've been able to do here, which is fantastic, is integrate solar generation into this heritage building,
+
+37
+00:03:31,000 --> 00:03:38,000
+and also we're using second life automotive batteries to provide us with an energy storage capability.
+
+38
+00:03:38,000 --> 00:03:43,000
+We're also taking the heat from our data centre, we're using that to heat the building,
+
+39
+00:03:43,000 --> 00:03:48,000
+but we're also now able to export that into a district heating system locally.
+
+40
+00:03:48,000 --> 00:03:53,000
+By optimising these systems, SuperGen can learn from the work being done here
+
+41
+00:03:53,000 --> 00:03:57,000
+and disseminate that learning across the university and other sectors.
+
+42
+00:03:57,000 --> 00:04:05,000
+What we're looking for is what's the sweet spot between low cost, low carbon and grid-friendly operation for a microgrid like this.
+
+43
+00:04:09,000 --> 00:04:14,000
+So one of the really big challenges for Net Zero is how do you decarbonise heavy industry?
+
+44
+00:04:14,000 --> 00:04:21,000
+And we're working at the Tisley Energy Park in Birmingham, which is a collaboration with Birmingham University.
+
+45
+00:04:21,000 --> 00:04:24,000
+By working to find low carbon energy solutions,
+
+46
+00:04:24,000 --> 00:04:31,000
+the industrial centre can continue to provide employment for the UK economy with less impact on the environment.
+
+47
+00:04:31,000 --> 00:04:38,000
+Tisley Energy Park is the land where our 300-year-old family business has been based for the last 170 years.
+
+48
+00:04:38,000 --> 00:04:43,000
+We've been consolidating the property so that the manufacturing sits on a much smaller footprint
+
+49
+00:04:43,000 --> 00:04:50,000
+and we have been developing an estate with lots of companies that are focused on the decarbonisation of heat,
+
+50
+00:04:50,000 --> 00:04:52,000
+power and waste and recycling.
+
+51
+00:04:52,000 --> 00:05:01,000
+So what we are looking to do as part of SuperGen is to use Tisley as a learning platform
+
+52
+00:05:01,000 --> 00:05:07,000
+and SuperGen is looking, as we've described, from the national all the way down to the local.
+
+53
+00:05:07,000 --> 00:05:10,000
+We're in the Birmingham Energy Innovation Centre.
+
+54
+00:05:10,000 --> 00:05:18,000
+This building was constructed to take elements of the research that the university does in collaboration with industry
+
+55
+00:05:18,000 --> 00:05:23,000
+and provide a platform for it to scale up at industrial scale.
+
+56
+00:05:23,000 --> 00:05:30,000
+We want to learn what the energy networks there can do to help decarbonise that industrial park situation.
+
+57
+00:05:30,000 --> 00:05:35,000
+We have the opportunity here to breathe new life into an area with the green growth economy
+
+58
+00:05:35,000 --> 00:05:40,000
+developing in the way it is presents huge opportunities for creating jobs and employment.
+
+59
+00:05:41,000 --> 00:05:46,000
+Northern Paragrid are an example of a large-scale energy system
+
+60
+00:05:46,000 --> 00:05:51,000
+as they serve millions of customers across the north-east of England and Yorkshire.
+
+61
+00:05:51,000 --> 00:05:57,000
+Today we're at Burness. It's the substation that's just been built for our Micro Resilience project.
+
+62
+00:05:57,000 --> 00:06:02,000
+It's a new innovation project that we've got where we've got some battery storage
+
+63
+00:06:02,000 --> 00:06:06,000
+to enable our customers to stay on supply in the event of a fault.
+
+64
+00:06:06,000 --> 00:06:10,000
+Normally over a winter period we'd have two, possibly three storms.
+
+65
+00:06:10,000 --> 00:06:15,000
+This year so far we've had about ten storms and they're not just localised across the whole other network.
+
+66
+00:06:15,000 --> 00:06:18,000
+Micro Resilience is very much what it says in the title.
+
+67
+00:06:18,000 --> 00:06:23,000
+It is a small amount of resilience that we're providing for our more remote customers in this instance.
+
+68
+00:06:23,000 --> 00:06:28,000
+It is a unique opportunity to gain some learning from these remote sites.
+
+69
+00:06:28,000 --> 00:06:34,000
+By putting these battery storages in it means that we will use less generators on the network as well under fault conditions.
+
+70
+00:06:35,000 --> 00:06:38,000
+It's got to be better for the environment overall.
+
+71
+00:06:38,000 --> 00:06:43,000
+The whole idea is to start small, get big. It certainly does have legs in terms of where we can go with this.
+
+72
+00:06:43,000 --> 00:06:47,000
+We can use energy storage mediums in terms of resilience.
+
+73
+00:06:51,000 --> 00:07:00,000
+If we're going to decarbonise by 2050, we do expect that a lot of the current energy demand in the form of gas
+
+74
+00:07:00,000 --> 00:07:05,000
+will need to move to a form of electricity or other alternative fuels.
+
+75
+00:07:05,000 --> 00:07:13,000
+The energy transition to a low carbon future could require our electricity systems to move double the amount of electricity than they do currently.
+
+76
+00:07:13,000 --> 00:07:19,000
+Meaning optimising the capabilities of our energy networks will be critical to this transition.
+
+77
+00:07:19,000 --> 00:07:24,000
+It's really important that we take action now because time is running out.
+
+78
+00:07:24,000 --> 00:07:28,000
+We are behind on our net zero commitments so we're playing catch up
+
+79
+00:07:28,000 --> 00:07:34,000
+and it's incredibly important that we accelerate our efforts in net zero to avoid catastrophic climate change.
+
+80
+00:07:34,000 --> 00:07:40,000
+I believe that the time is now, that we need this, society needs it, industry needs it
+
+81
+00:07:40,000 --> 00:07:46,000
+and the net zero aspects of this, which SuperGen are involved in, is extremely important.
+
+82
+00:07:46,000 --> 00:07:52,000
+The decarbonisation without knowing has also made our business more competitive.
+
+83
+00:07:52,000 --> 00:07:56,000
+It will give you insights into solutions that will be critical for the future.
+
+84
+00:07:56,000 --> 00:08:02,000
+SuperGen definitely makes a difference. We've made a difference across a whole range of industries at different scales.
+
+85
+00:08:02,000 --> 00:08:09,000
+Local scale like here in Bristol Digital Futures Institute, industrial scale like at the Tisley Energy Park
+
+86
+00:08:09,000 --> 00:08:13,000
+and then at a national scale with Northern Power Grid.
+
+87
+00:08:13,000 --> 00:08:19,000
+Obviously the reduction of fossil fuels on the network, we can't always guarantee that the sun's going to shine or the wind's going to blow.
+
+88
+00:08:19,000 --> 00:08:23,000
+So we do need this pocket of resilience on the network to help with that.
+
+89
+00:08:26,000 --> 00:08:30,000
+For more information, visit www.supergen.com
+

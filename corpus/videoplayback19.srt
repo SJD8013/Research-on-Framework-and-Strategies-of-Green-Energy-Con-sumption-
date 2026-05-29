@@ -1,0 +1,560 @@
+1
+00:00:00,000 --> 00:00:05,000
+Wind, solar, hydroelectric, bioenergy.
+
+2
+00:00:05,000 --> 00:00:08,000
+Countries all over the world are switching from fossil fuels
+
+3
+00:00:08,000 --> 00:00:11,000
+to renewable energy sources like these to generate electricity.
+
+4
+00:00:11,000 --> 00:00:14,000
+But what is renewable energy?
+
+5
+00:00:14,000 --> 00:00:16,000
+How does it work?
+
+6
+00:00:16,000 --> 00:00:18,000
+And how will it impact our everyday lives?
+
+7
+00:00:18,000 --> 00:00:21,000
+This is DeComplicated.
+
+8
+00:00:26,000 --> 00:00:29,000
+Renewable energy, also known as renewables,
+
+9
+00:00:29,000 --> 00:00:31,000
+is energy that comes from a source that won't run out
+
+10
+00:00:31,000 --> 00:00:35,000
+because it's replenished faster than it's consumed.
+
+11
+00:00:35,000 --> 00:00:38,000
+Renewables use natural sources of power to generate electricity
+
+12
+00:00:38,000 --> 00:00:43,000
+by harnessing the energy of the sun, wind or tides.
+
+13
+00:00:43,000 --> 00:00:46,000
+This could also come from the burning of organic materials
+
+14
+00:00:46,000 --> 00:00:50,000
+such as plant matter or waste from animals or food.
+
+15
+00:00:50,000 --> 00:00:52,000
+Renewables are self-replenishing
+
+16
+00:00:52,000 --> 00:00:54,000
+as their production only relies on Earth's weather patterns
+
+17
+00:00:54,000 --> 00:00:56,000
+and natural ecosystem
+
+18
+00:00:56,000 --> 00:00:58,000
+rather than the intensive drilling or mining
+
+19
+00:00:58,000 --> 00:01:00,000
+that's used to extract fossil fuels.
+
+20
+00:01:00,000 --> 00:01:04,000
+Fossil fuels like coal, oil and natural gas are non-renewable
+
+21
+00:01:04,000 --> 00:01:06,000
+as they're made from the fossilized, buried remains
+
+22
+00:01:06,000 --> 00:01:10,000
+of plants and animals that take millions of years to form.
+
+23
+00:01:10,000 --> 00:01:12,000
+And, according to scientists,
+
+24
+00:01:12,000 --> 00:01:15,000
+they're liable to run out this century
+
+25
+00:01:15,000 --> 00:01:19,000
+if we keep consuming them at the current rate.
+
+26
+00:01:19,000 --> 00:01:22,000
+How do renewable energy sources work?
+
+27
+00:01:22,000 --> 00:01:24,000
+The most common renewables globally
+
+28
+00:01:24,000 --> 00:01:29,000
+are wind, solar, hydroelectric, bioenergy and geothermal.
+
+29
+00:01:29,000 --> 00:01:33,000
+These generate electricity in different ways.
+
+30
+00:01:33,000 --> 00:01:36,000
+Solar panels work by converting the light radiation
+
+31
+00:01:36,000 --> 00:01:38,000
+from the sun to electricity
+
+32
+00:01:38,000 --> 00:01:42,000
+through a reaction inside silicon layers within the solar panel.
+
+33
+00:01:42,000 --> 00:01:45,000
+This reaction is called a photoelectric effect,
+
+34
+00:01:45,000 --> 00:01:47,000
+where photons of light are absorbed
+
+35
+00:01:47,000 --> 00:01:49,000
+and then electrons are released.
+
+36
+00:01:49,000 --> 00:01:51,000
+The free electrons are captured,
+
+37
+00:01:51,000 --> 00:01:53,000
+resulting in an electric current
+
+38
+00:01:53,000 --> 00:01:56,000
+that can be used as electricity.
+
+39
+00:01:56,000 --> 00:01:59,000
+Wind power generates electricity via movement.
+
+40
+00:01:59,000 --> 00:02:01,000
+On and offshore wind farms
+
+41
+00:02:01,000 --> 00:02:04,000
+use the wind to rotate a turbine's rotor blades,
+
+42
+00:02:04,000 --> 00:02:07,000
+and the rotor connects to an electricity generator.
+
+43
+00:02:07,000 --> 00:02:08,000
+The larger the rotor,
+
+44
+00:02:08,000 --> 00:02:10,000
+the more wind energy it can capture
+
+45
+00:02:10,000 --> 00:02:13,000
+to be converted to electricity.
+
+46
+00:02:13,000 --> 00:02:15,000
+As the wind is stronger offshore,
+
+47
+00:02:15,000 --> 00:02:18,000
+wind turbines located at sea have proven to be more efficient
+
+48
+00:02:18,000 --> 00:02:20,000
+as compared to the onshore turbines.
+
+49
+00:02:20,000 --> 00:02:24,000
+But onshore wind turbines are easier to construct.
+
+50
+00:02:24,000 --> 00:02:27,000
+Hydropower is similar to wind power.
+
+51
+00:02:27,000 --> 00:02:30,000
+Water released from a reservoir flows through a turbine,
+
+52
+00:02:30,000 --> 00:02:31,000
+spinning it,
+
+53
+00:02:31,000 --> 00:02:35,000
+which in turn activates a generator to produce electricity.
+
+54
+00:02:35,000 --> 00:02:38,000
+The power extracted from the water depends on the volume
+
+55
+00:02:38,000 --> 00:02:39,000
+and on the difference in height
+
+56
+00:02:39,000 --> 00:02:42,000
+between the source and the water's outflow.
+
+57
+00:02:42,000 --> 00:02:45,000
+Bioenergy is a little different.
+
+58
+00:02:45,000 --> 00:02:47,000
+Bioenergy refers to electricity and gas
+
+59
+00:02:47,000 --> 00:02:51,000
+that's generated from organic matter known as biomass.
+
+60
+00:02:51,000 --> 00:02:54,000
+Examples of biomass can include plants, timber,
+
+61
+00:02:54,000 --> 00:02:58,000
+agricultural and food waste, and even sewage.
+
+62
+00:02:58,000 --> 00:03:01,000
+There are two types of biomass, dry and wet.
+
+63
+00:03:01,000 --> 00:03:04,000
+Dry biomass, such as wood pellets,
+
+64
+00:03:04,000 --> 00:03:06,000
+are burnt in boilers or furnaces.
+
+65
+00:03:06,000 --> 00:03:09,000
+And wet biomass, like food waste,
+
+66
+00:03:09,000 --> 00:03:10,000
+are put into sealed tanks
+
+67
+00:03:10,000 --> 00:03:12,000
+where they rot and produce methane gas,
+
+68
+00:03:12,000 --> 00:03:14,000
+also called biogas.
+
+69
+00:03:14,000 --> 00:03:17,000
+This gas can then be captured and burnt.
+
+70
+00:03:17,000 --> 00:03:21,000
+The heat from burning either biogas or dry biomass
+
+71
+00:03:21,000 --> 00:03:23,000
+boils water and creates steam,
+
+72
+00:03:23,000 --> 00:03:26,000
+which drives a turbine to generate electricity.
+
+73
+00:03:26,000 --> 00:03:29,000
+Lastly, there's geothermal energy.
+
+74
+00:03:29,000 --> 00:03:31,000
+Its method is to tap into underground reservoirs
+
+75
+00:03:31,000 --> 00:03:33,000
+of steam and hot water.
+
+76
+00:03:33,000 --> 00:03:36,000
+This means drilling underground wells of up to a mile deep
+
+77
+00:03:36,000 --> 00:03:39,000
+and then harnessing the heat to drive turbines
+
+78
+00:03:39,000 --> 00:03:42,000
+that are connected to generators to produce electricity.
+
+79
+00:03:45,000 --> 00:03:48,000
+Why is renewable energy important?
+
+80
+00:03:48,000 --> 00:03:52,000
+Renewable energy is at the heart of the climate challenge.
+
+81
+00:03:52,000 --> 00:03:54,000
+Fossil fuels have been the world's main energy source
+
+82
+00:03:54,000 --> 00:03:56,000
+since the Industrial Revolution,
+
+83
+00:03:56,000 --> 00:04:01,000
+and over 80% of the global energy system still uses them.
+
+84
+00:04:01,000 --> 00:04:03,000
+When burned, fossil fuels produce large amounts
+
+85
+00:04:03,000 --> 00:04:05,000
+of greenhouse gases,
+
+86
+00:04:05,000 --> 00:04:07,000
+notably carbon dioxide and methane,
+
+87
+00:04:07,000 --> 00:04:10,000
+which trap heat in the atmosphere.
+
+88
+00:04:10,000 --> 00:04:12,000
+This is one of the main reasons why global temperatures
+
+89
+00:04:12,000 --> 00:04:15,000
+have risen by approximately 1.1 degrees Celsius,
+
+90
+00:04:15,000 --> 00:04:20,000
+compared with the Earth's average between 1850 and 1900.
+
+91
+00:04:20,000 --> 00:04:23,000
+Rising temperatures have contributed to an increase
+
+92
+00:04:23,000 --> 00:04:26,000
+in the frequency and intensity of extreme weather events,
+
+93
+00:04:26,000 --> 00:04:30,000
+including heat waves, droughts, and heavier rainfall.
+
+94
+00:04:30,000 --> 00:04:33,000
+Wildfires and floods have already seen millions of people
+
+95
+00:04:33,000 --> 00:04:37,000
+lose their homes, and animals lose their lives.
+
+96
+00:04:37,000 --> 00:04:39,000
+It's predicted that in 2023,
+
+97
+00:04:39,000 --> 00:04:44,000
+droughts could see UK farmers struggle to grow fruit and vegetables.
+
+98
+00:04:44,000 --> 00:04:47,000
+Scientists say temperatures will continue to rise,
+
+99
+00:04:47,000 --> 00:04:51,000
+and these events will get even worse until we reach net zero.
+
+100
+00:04:51,000 --> 00:04:53,000
+This is the point at which the amount of carbon emissions
+
+101
+00:04:53,000 --> 00:04:57,000
+we're removing from the atmosphere is at least equal to what we're adding.
+
+102
+00:04:57,000 --> 00:04:59,000
+To achieve net zero,
+
+103
+00:04:59,000 --> 00:05:03,000
+experts say world leaders must rapidly transfer to renewable energy,
+
+104
+00:05:03,000 --> 00:05:06,000
+which produces little to no emissions.
+
+105
+00:05:10,000 --> 00:05:13,000
+Is renewable energy sustainable?
+
+106
+00:05:13,000 --> 00:05:16,000
+Solar, wind, and hydropower produce zero carbon emissions
+
+107
+00:05:16,000 --> 00:05:18,000
+when generating electricity,
+
+108
+00:05:18,000 --> 00:05:22,000
+but they do produce emissions during the building of their infrastructure.
+
+109
+00:05:22,000 --> 00:05:25,000
+And that's because all three energy sources use steel,
+
+110
+00:05:25,000 --> 00:05:28,000
+which produces large amounts of carbon dioxide when it's made,
+
+111
+00:05:28,000 --> 00:05:31,000
+which then contributes to global warming.
+
+112
+00:05:31,000 --> 00:05:35,000
+Bioenergy, which can come from plants, timber, or food waste,
+
+113
+00:05:35,000 --> 00:05:39,000
+also releases carbon emissions when burned to create electricity.
+
+114
+00:05:39,000 --> 00:05:45,000
+But these materials do absorb as much carbon as they emit during their lifespans.
+
+115
+00:05:45,000 --> 00:05:48,000
+Building solar farms often includes deforestation.
+
+116
+00:05:48,000 --> 00:05:51,000
+This is of concern because trees play an important part
+
+117
+00:05:51,000 --> 00:05:53,000
+in absorbing carbon dioxide from the atmosphere,
+
+118
+00:05:53,000 --> 00:05:55,000
+which reduces global warming.
+
+119
+00:05:55,000 --> 00:06:00,000
+So work still needs to be done to ensure renewables are 100% sustainable,
+
+120
+00:06:00,000 --> 00:06:04,000
+but they're still much cleaner for the environment than fossil fuels.
+
+121
+00:06:10,000 --> 00:06:13,000
+The cost of renewables, particularly solar and wind power,
+
+122
+00:06:13,000 --> 00:06:15,000
+are getting cheaper per year,
+
+123
+00:06:15,000 --> 00:06:19,000
+and it's expected to keep falling as investment in the sector continues.
+
+124
+00:06:19,000 --> 00:06:23,000
+Energy providers have also stated that consumers could save on their electricity bills
+
+125
+00:06:23,000 --> 00:06:26,000
+by installing certain infrastructure at home,
+
+126
+00:06:26,000 --> 00:06:29,000
+such as solar panels and battery storage.
+
+127
+00:06:30,000 --> 00:06:33,000
+And it's said that switching to renewables by 2050
+
+128
+00:06:33,000 --> 00:06:36,000
+could amount to saving as much as $12 trillion.
+
+129
+00:06:36,000 --> 00:06:39,000
+That's over £10 trillion worldwide.
+
+130
+00:06:40,000 --> 00:06:43,000
+Countries face a race against time to slash carbon emissions
+
+131
+00:06:43,000 --> 00:06:45,000
+and reduce global warming,
+
+132
+00:06:45,000 --> 00:06:48,000
+to limit the worst impacts of climate change.
+
+133
+00:06:48,000 --> 00:06:52,000
+To do so, they must replace fossil fuels with renewable energy.
+
+134
+00:06:52,000 --> 00:06:55,000
+But there's still a long way to go.
+
+135
+00:06:55,000 --> 00:06:57,000
+Between July and September 2022,
+
+136
+00:06:57,000 --> 00:07:02,000
+almost 40% of the UK's electricity was generated by renewable energy sources.
+
+137
+00:07:02,000 --> 00:07:04,000
+To meet these emission reduction targets,
+
+138
+00:07:04,000 --> 00:07:08,000
+governments will need to invest even more heavily in renewables
+
+139
+00:07:08,000 --> 00:07:12,000
+to ensure a cleaner and more sustainable future for our planet.
+
+140
+00:07:27,000 --> 00:07:31,000
+For more information, visit www.fema.gov
+

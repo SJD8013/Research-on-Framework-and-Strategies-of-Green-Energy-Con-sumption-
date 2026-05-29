@@ -1,0 +1,740 @@
+1
+00:00:00,160 --> 00:00:06,000
+This is a block of graphite, and it's got energy superpowers. Its incredible carbon structure means
+
+2
+00:00:06,000 --> 00:00:11,440
+that it's strong enough to withstand tremendous heat, but soft as a diamond is hard. Well,
+
+3
+00:00:11,440 --> 00:00:15,680
+according to the most hardness scale anyway, I probably wouldn't want to sleep on it.
+
+4
+00:00:15,680 --> 00:00:21,520
+Graphite is a form of solid carbon, and has been powering pencils for centuries, and now,
+
+5
+00:00:21,520 --> 00:00:26,400
+a similar form of solid carbon has delivered a massive breakthrough in renewable energy.
+
+6
+00:00:26,400 --> 00:00:32,160
+I spoke to solid carbon battery pioneers and Tora Energy about their world first thermal energy
+
+7
+00:00:32,160 --> 00:00:37,200
+storage system. It charges blocks that are way bigger than this to insane temperatures so that
+
+8
+00:00:37,200 --> 00:00:43,040
+it can deliver clean and continuous heat or electricity to fossil fuel hungry industries.
+
+9
+00:00:43,680 --> 00:00:47,680
+From the buildings we live in, to the food we eat and the way we communicate,
+
+10
+00:00:47,680 --> 00:00:53,040
+almost everything we do relies on heavy industry burning fossil fuels to get
+
+11
+00:00:53,040 --> 00:00:58,560
+round-the-clock power and heat in degrees of thousands. And Tora isn't the only company
+
+12
+00:00:58,560 --> 00:01:03,200
+trying to solve these challenges using thermal batteries that store energy as heat rather than
+
+13
+00:01:03,200 --> 00:01:08,480
+in chemical bonds. But they found in solid carbon many magical properties that marked a
+
+14
+00:01:08,480 --> 00:01:14,640
+breakthrough. And this has incredible potential to create high-performance, long-lasting batteries
+
+15
+00:01:14,640 --> 00:01:21,360
+with the power to run scorching hot industrial processes on cheap, available renewable energy.
+
+16
+00:01:22,080 --> 00:01:29,200
+And Tora was founded in 2018 by Stanford and MIT graduates determined to tackle climate change.
+
+17
+00:01:29,200 --> 00:01:33,840
+Through their research into thermal energy storage systems, they became convinced that
+
+18
+00:01:33,840 --> 00:01:39,920
+it's not only possible, but profitable for industrial processes to rely on renewables.
+
+19
+00:01:39,920 --> 00:01:43,920
+I spoke to their co-founder Dr. Justin Briggs to find out more about their mission to
+
+20
+00:01:43,920 --> 00:01:49,520
+decarbonize heavy industry. First we take renewable electricity, could be wind, could be solar,
+
+21
+00:01:49,520 --> 00:01:56,880
+could be geothermal, and we use that electricity to resistively heat large blocks of solid carbon.
+
+22
+00:01:56,880 --> 00:02:00,640
+So you can think of this just like your toaster heating up a piece of toast,
+
+23
+00:02:00,640 --> 00:02:04,800
+except for we're doing it at much higher temperatures and we're doing it to solid
+
+24
+00:02:04,800 --> 00:02:10,880
+carbon. So similar to the pencil lead, the graphite inside your pencil. These blocks of
+
+25
+00:02:10,880 --> 00:02:15,760
+solid carbon are stored inside of an insulated container. So imagine a shipping container
+
+26
+00:02:15,760 --> 00:02:22,240
+size unit and then the energy can be discharged as either process heat or electricity directly.
+
+27
+00:02:22,240 --> 00:02:27,920
+And Tora's batteries sit at over 2,000 degrees Celsius. That's a third of the
+
+28
+00:02:27,920 --> 00:02:33,280
+temperature of the surface of the sun and hot enough to melt steel. The temperatures
+
+29
+00:02:33,280 --> 00:02:39,360
+that the battery can deliver are over 1,500 degrees Celsius, which is precisely what
+
+30
+00:02:39,360 --> 00:02:45,040
+processes like steel treatment, glass making, and advanced ceramic engineering need, and up until
+
+31
+00:02:45,040 --> 00:02:50,080
+recently have only been able to get from fossil fuels. Justin explained to me why there's a
+
+32
+00:02:50,080 --> 00:02:54,160
+difference between the temperature of the battery and the temperature that the battery delivers.
+
+33
+00:02:54,800 --> 00:02:59,120
+You need to be able to have a bunch of temperature headroom above that temperature
+
+34
+00:02:59,120 --> 00:03:03,680
+delivery point, because otherwise you're not storing any energy. So if you want to deliver
+
+35
+00:03:03,680 --> 00:03:09,760
+energy at 1,450 Celsius, you can't have a max operating temperature at 1,500 or 1,600 Celsius,
+
+36
+00:03:09,760 --> 00:03:14,000
+because your delta T is so tiny, you're just not storing much energy, and that drives the
+
+37
+00:03:14,000 --> 00:03:19,520
+cost through the roof. So you really need to be able to go up to 18, 19, 2,000 or above
+
+38
+00:03:20,080 --> 00:03:25,280
+to have a cost-effective product at those temperatures. Now there are other amazing thermal
+
+39
+00:03:25,280 --> 00:03:29,760
+energy battery systems out there, from sand batteries to concrete brick toasters, which
+
+40
+00:03:29,760 --> 00:03:34,000
+I've covered in a previous video. But the not-so-secret weapon that makes it possible
+
+41
+00:03:34,000 --> 00:03:40,400
+for Antora's batteries to store and release heat at such high temperatures is the solid carbon,
+
+42
+00:03:40,400 --> 00:03:46,320
+somewhat similar to the cheap low-grade graphite in pencils. Antora can actually
+
+43
+00:03:46,320 --> 00:03:51,840
+use a variety of grades of solid carbon to store heat, including graphitized carbon
+
+44
+00:03:51,840 --> 00:03:56,640
+and non-graphitized carbon. Low-grade graphite, which still has a decent level of
+
+45
+00:03:56,640 --> 00:04:02,400
+graphitization, is what makes pencils possible. This is because of its all-important crystalline
+
+46
+00:04:02,400 --> 00:04:08,000
+structure, formed by stacking layers of graphene arranged in a hexagonal lattice.
+
+47
+00:04:08,000 --> 00:04:13,200
+There are strong covalent bonds in each layer, but the layers themselves are weakly bonded
+
+48
+00:04:13,200 --> 00:04:19,200
+together and slide over each other easily. This is why graphite is used in lubricants.
+
+49
+00:04:19,200 --> 00:04:25,280
+It's also why pencil marks stick to paper. Layers of graphene are slipping off the
+
+50
+00:04:25,280 --> 00:04:30,640
+so-called lead, which has never actually been lead, but that's a whole different story.
+
+51
+00:04:30,640 --> 00:04:35,040
+Another unique property of graphite is that although each of its carbon atoms
+
+52
+00:04:35,040 --> 00:04:39,520
+have four electrons, they're only connected to three other carbon atoms.
+
+53
+00:04:40,160 --> 00:04:45,600
+The fourth delocalized electron can move freely, which is brilliant for conducting
+
+54
+00:04:45,600 --> 00:04:53,040
+electricity and heat, and graphite has these in abundance. Subjected to extreme heat,
+
+55
+00:04:53,040 --> 00:04:58,720
+graphite gives off a thermal glow. Although heat conducts quickly through the graphite,
+
+56
+00:04:58,720 --> 00:05:03,440
+the heat transfer to the environment is primarily happening through the incredibly
+
+57
+00:05:03,440 --> 00:05:09,200
+powerful radiation of light. When you look at something like a rock material or a sand
+
+58
+00:05:09,200 --> 00:05:14,160
+material or a concrete or any sort of fire brick, the thermal conductivity is much lower,
+
+59
+00:05:14,160 --> 00:05:18,800
+and that means it's harder to push heat into the material and harder to pull heat
+
+60
+00:05:18,880 --> 00:05:23,760
+out of the material. So graphite has stellar thermal conductivity relative to these other
+
+61
+00:05:23,760 --> 00:05:30,000
+storage materials, which dramatically simplifies the overall design of the system and allows
+
+62
+00:05:30,000 --> 00:05:34,400
+us to use simpler heat introduction and heat extraction mechanisms.
+
+63
+00:05:34,400 --> 00:05:40,240
+Pioneering the use of solid carbon is what sets Antora's thermal battery apart. Three
+
+64
+00:05:40,240 --> 00:05:45,440
+magical properties of thermal stability, high thermal conductivity and high specific heat
+
+65
+00:05:45,440 --> 00:05:52,160
+capacity, allow a relatively small modularly packed product to deliver continuous and reliable
+
+66
+00:05:52,160 --> 00:05:58,880
+heat and electricity on an industrial scale. Industrial processes like steel, concrete,
+
+67
+00:05:58,880 --> 00:06:04,400
+cement and ceramics are all around us. As a single category, heavy industry is
+
+68
+00:06:04,400 --> 00:06:09,680
+responsible for more emissions than transport and has received much less attention in the
+
+69
+00:06:09,680 --> 00:06:14,560
+quest for zero carbon. Unlike things such as flying around in private jets,
+
+70
+00:06:14,560 --> 00:06:19,760
+network communications and renewable energy infrastructure are not luxuries. We can't just
+
+71
+00:06:19,760 --> 00:06:25,120
+simply reduce our reliance on them. One article I read said that's just because we don't know
+
+72
+00:06:25,120 --> 00:06:32,400
+how to do it. So heavy industry continues to power through 40% of energy produced globally.
+
+73
+00:06:32,400 --> 00:06:37,280
+To me, two reasons seem to stand out of why it seems to be impossible to decarbonise heavy
+
+74
+00:06:37,280 --> 00:06:43,280
+industry. Firstly, the processes demand very reliable heat at very high temperatures.
+
+75
+00:06:43,360 --> 00:06:50,720
+24 hours a day, 365 days a year. And until now, this requirement for a constant supply of heat or
+
+76
+00:06:50,720 --> 00:06:56,240
+power has required fossil fuels. The intermittent supply of energy from renewables just isn't
+
+77
+00:06:56,240 --> 00:07:01,440
+reliable enough. And storage has been prohibitively expensive. Secondly,
+
+78
+00:07:01,440 --> 00:07:07,200
+their capital-intensive industries, whose expensive assets have long lives, so nimble,
+
+79
+00:07:07,200 --> 00:07:12,960
+clean replacement technologies that transport has been able to put in place, aren't an option.
+
+80
+00:07:12,960 --> 00:07:18,000
+Up until recently, this has seemed like a problem without a solution. But the solid carbon battery
+
+81
+00:07:18,000 --> 00:07:22,960
+has real potential to change this. So let's take a closer look at how it works inside the
+
+82
+00:07:22,960 --> 00:07:27,760
+Antora battery. But first, I really need to put this down. There are literally layers of
+
+83
+00:07:27,760 --> 00:07:34,480
+graphene getting everywhere. But thankfully, I actually printed a stand using today's sponsor,
+
+84
+00:07:34,480 --> 00:07:38,560
+Onshape. I'm really excited to be working with Onshape again because I absolutely love
+
+85
+00:07:38,560 --> 00:07:53,520
+their product and I think that you will too. Here's the crazy thing, in two minutes,
+
+86
+00:07:53,520 --> 00:07:57,600
+you can literally go and start making whatever you can think of without downloading anything
+
+87
+00:07:57,600 --> 00:08:02,960
+all within the browser, just like I did with this little stand. Because Onshape is built with
+
+88
+00:08:02,960 --> 00:08:07,680
+a cloud-native architecture, it enables features such as real-time collaboration,
+
+89
+00:08:07,680 --> 00:08:13,520
+seamless integration with mobile and tablet use for iOS and Android, and built-in product data
+
+90
+00:08:13,520 --> 00:08:18,800
+management. Cloud-based autosaving also means you never have to worry about that horrible feeling
+
+91
+00:08:18,800 --> 00:08:23,120
+when you design something and then the computer crashes and you lose all of your work.
+
+92
+00:08:23,120 --> 00:08:28,320
+File sharing can also be as simple as just sending a link. In fact, I've actually shared
+
+93
+00:08:28,320 --> 00:08:32,800
+a file down in the description for the CAD of a plane engine that you can go and check out.
+
+94
+00:08:32,800 --> 00:08:38,560
+Onshape is also continuously adding new features, so make sure to get a free account and start
+
+95
+00:08:38,560 --> 00:08:45,360
+creating whatever you can think of using Onshape.pro which is also linked down in the description.
+
+96
+00:08:46,400 --> 00:08:51,040
+Now, let's see how this is. You know what, that's not too bad.
+
+97
+00:08:51,040 --> 00:08:55,760
+Now back to Antora. There are basically three parts of their system, charging,
+
+98
+00:08:55,760 --> 00:09:00,880
+storing and releasing. The way Antora's thermal battery charges is by electricity
+
+99
+00:09:00,960 --> 00:09:04,560
+from renewables resistively heating the carbon blocks.
+
+100
+00:09:05,280 --> 00:09:12,160
+Think of the solid carbon as bread toasting in a toaster, except it won't burn. As it gets hotter,
+
+101
+00:09:12,160 --> 00:09:18,080
+it just keeps on getting more energy dense, as more and more heat fits into the same space.
+
+102
+00:09:18,080 --> 00:09:23,440
+Because solid carbon blocks can remain stable at temperatures up to 3000 degrees Celsius,
+
+103
+00:09:23,440 --> 00:09:28,160
+a lot of energy can be stored extremely effectively in batteries about the size
+
+104
+00:09:28,320 --> 00:09:33,280
+shipping containers. Just in case you're wondering, not only are they very well insulated,
+
+105
+00:09:33,280 --> 00:09:37,680
+but also covered with a layer of steel, so that the searing temperatures inside can be
+
+106
+00:09:37,680 --> 00:09:42,960
+safely handled. Because of the insulation, the thermal batteries are able to hold their heat
+
+107
+00:09:42,960 --> 00:09:47,280
+for days. But what about releasing or delivering this energy? Because of the
+
+108
+00:09:47,280 --> 00:09:54,400
+high temperatures above 1500 degrees Celsius, well over 90% of heat transfer is accomplished
+
+109
+00:09:54,400 --> 00:09:59,920
+via that thermal glow we saw earlier. Radiation, or the light from the hot carbon,
+
+110
+00:09:59,920 --> 00:10:05,760
+moves the heat. It's incredibly simple, and Antora's developed a genius mechanism
+
+111
+00:10:05,760 --> 00:10:08,400
+to direct this heat to where it's needed.
+
+112
+00:10:24,800 --> 00:10:35,520
+But that is just for delivering heat. Antora's battery can also deliver electricity.
+
+113
+00:10:35,520 --> 00:10:41,840
+Antora's second, not-so-secret weapon is a thermophotovoltaic panel that converts heat
+
+114
+00:10:41,840 --> 00:10:47,760
+to electricity. By shining the flashlight's intense beam of radiant light into a special
+
+115
+00:10:47,760 --> 00:10:54,640
+photovoltaic panel, the infrared radiation of the thermal glow is converted into electricity.
+
+116
+00:10:54,640 --> 00:11:00,080
+It's just like a solar panel, just using infrared radiation instead of the visible light
+
+117
+00:11:00,080 --> 00:11:07,360
+from sunlight. So instead of a regular PV panel, this is a TPV panel. Makes sense.
+
+118
+00:11:07,360 --> 00:11:13,600
+Antora now runs the world's largest production line of these TPV cells, enabling heat-to-power
+
+119
+00:11:13,600 --> 00:11:18,080
+conversion with no moving parts. Through intensive research and development,
+
+120
+00:11:18,080 --> 00:11:24,400
+they've raised thermophotovoltaic efficiency to over 40%. This may sound a little low,
+
+121
+00:11:24,400 --> 00:11:29,200
+but it's actually incredibly impressive compared to the roughly 20% efficiency
+
+122
+00:11:29,200 --> 00:11:33,600
+of standard panels on many rooftops. What makes this possible is all about
+
+123
+00:11:33,600 --> 00:11:35,520
+maxing out the available photons.
+
+124
+00:12:04,160 --> 00:12:10,240
+on the physical efficiency you can achieve from that device, which is about 33% for a single
+
+125
+00:12:10,240 --> 00:12:15,680
+junction solar PV device. In our case, those low energy photons still can't be used directly in
+
+126
+00:12:15,680 --> 00:12:19,680
+the semiconductor because it's the same type of semiconductors that they use in solar PV.
+
+127
+00:12:19,680 --> 00:12:25,520
+But we can put a mirror on the back of the device, which allows us to reflect those low
+
+128
+00:12:25,520 --> 00:12:30,160
+energy photons back to the source where they can be reabsorbed. So they typically pass
+
+129
+00:12:30,160 --> 00:12:33,680
+right through the semiconductor because they can't be absorbed. They hit our mirror,
+
+130
+00:12:33,680 --> 00:12:37,120
+they go back through the semiconductor, come out the front of the semiconductor,
+
+131
+00:12:37,120 --> 00:12:42,000
+and then are reabsorbed in the carbon, thereby keeping its temperature elevated and allowing
+
+132
+00:12:42,000 --> 00:12:47,440
+the chance for another higher energy photon to be emitted that can then generate electricity.
+
+133
+00:12:47,440 --> 00:12:51,920
+I honestly think this idea of a mirroring surface is so smart. However, this idea of
+
+134
+00:12:51,920 --> 00:12:57,440
+giving a photon a second chance wouldn't really work with normal solar PV, because as it comes
+
+135
+00:12:57,520 --> 00:13:02,240
+down, if you reflected it back, it would just go into the atmosphere and you'd never be able to
+
+136
+00:13:02,240 --> 00:13:06,800
+get it again, because there's no thermal battery to shoot it back into. The interconnected
+
+137
+00:13:06,800 --> 00:13:12,240
+advantages of the solid carbon battery are so many, it's hard to summarise them without just
+
+138
+00:13:12,240 --> 00:13:17,760
+sounding like an advert. It uses cheap and abundantly available materials with existing
+
+139
+00:13:17,760 --> 00:13:23,120
+supply chains to create energy dense, modular, and easy to transport batteries that deliver
+
+140
+00:13:23,120 --> 00:13:28,960
+reliable and powerful clean energy to existing industrial assets and processes. This not only
+
+141
+00:13:28,960 --> 00:13:35,200
+lowers carbon emissions, but also reduces operating costs largely because it uses excess
+
+142
+00:13:35,200 --> 00:13:40,240
+renewable energy. Most days in the middle of the day in California, energy is free.
+
+143
+00:13:40,240 --> 00:13:44,880
+Electricity on the wholesale market is worth zero dollars, sometimes even negative dollars,
+
+144
+00:13:44,880 --> 00:13:48,000
+because there's so much solar that's now been installed in California.
+
+145
+00:13:48,000 --> 00:13:53,680
+The reason electricity sometimes can't be given away free is because that if supply and demand
+
+146
+00:13:53,680 --> 00:14:00,000
+are not perfectly balanced, surges can shut down the whole grid. If wind turbines on a windy
+
+147
+00:14:00,000 --> 00:14:05,040
+night are generating more electricity than the people need to use because they're all asleep,
+
+148
+00:14:05,040 --> 00:14:09,200
+then that is excess. And because of the booming renewable energy sector,
+
+149
+00:14:09,200 --> 00:14:14,320
+there often is this excess available. And storing all of our excess renewable energy
+
+150
+00:14:14,400 --> 00:14:19,600
+in currently available lithium ion batteries isn't that sustainable. This is because they
+
+151
+00:14:19,600 --> 00:14:24,160
+require rare metals and minerals that are often difficult and destructive to mine,
+
+152
+00:14:24,160 --> 00:14:30,240
+expensive to produce, and have a relatively short lifespan. So thermal batteries are a
+
+153
+00:14:30,240 --> 00:14:35,680
+real game changer for electricity storage. The reason they can be so great goes beyond
+
+154
+00:14:35,680 --> 00:14:40,080
+their actual efficiency, which to be honest, if you compare it just like for like to
+
+155
+00:14:40,080 --> 00:14:45,680
+lithium ion batteries doesn't look that great. In a lithium ion battery, the roundtrip efficiency
+
+156
+00:14:45,680 --> 00:14:51,840
+of electricity being converted to a chemical bond and back into electricity is between 90
+
+157
+00:14:51,840 --> 00:14:58,560
+and 95%. With resistive heating, thermal energy storage converts 99% of the electricity it
+
+158
+00:14:58,560 --> 00:15:06,640
+receives into heat, and releases between 90 and 95% of it as heat again. So far, so good.
+
+159
+00:15:06,640 --> 00:15:10,960
+But the roundtrip efficiency when you turn the heat back into electricity
+
+160
+00:15:10,960 --> 00:15:17,280
+goes down to about 30-40%. However, you have to take other factors into consideration.
+
+161
+00:15:17,280 --> 00:15:22,240
+When you're storing energy that would otherwise be wasted, and cheaply, using abundant
+
+162
+00:15:22,240 --> 00:15:27,040
+materials already in mass production, it puts the whole question of efficiency
+
+163
+00:15:27,040 --> 00:15:32,080
+into a different light. Especially if you're buying the electricity for next to nothing,
+
+164
+00:15:32,240 --> 00:15:35,120
+discharging it when it's extremely high value.
+
+165
+00:15:35,120 --> 00:15:39,760
+And then there's lifespan. It's hard to directly compare, but the average lifespan
+
+166
+00:15:39,760 --> 00:15:45,840
+of lithium ion batteries in grid energy storage is around 4-6 years. According to Antora,
+
+167
+00:15:45,840 --> 00:15:51,440
+their heat batteries will be able to be used for 30 years or more without degradation.
+
+168
+00:15:51,440 --> 00:15:55,360
+This hasn't been fully tested yet, but there are thermal battery installations
+
+169
+00:15:55,360 --> 00:16:00,320
+at manufacturing facilities in California that have been operating for 15 years
+
+170
+00:16:00,320 --> 00:16:05,760
+with minimal capacity degradation. According to a post from Antora's CEO Andrew Ponek,
+
+171
+00:16:05,760 --> 00:16:10,800
+the combination of low raw material costs, high heat capacity, and a massive thermal
+
+172
+00:16:10,800 --> 00:16:17,280
+temperature swing result in the carbon storage medium coming in as low as $1 per kWh.
+
+173
+00:16:17,280 --> 00:16:22,160
+The low material costs are a big one here, which they say are about 15 times lower than
+
+174
+00:16:22,160 --> 00:16:27,840
+molten salts, and 50 times lower than lithium ion batteries. It is worth noting here that
+
+175
+00:16:27,840 --> 00:16:33,040
+these are just the material costs, rather than the levelized cost of storage. Though,
+
+176
+00:16:33,040 --> 00:16:37,920
+when everything is taken into account, the overall cost of the system will still be an
+
+177
+00:16:37,920 --> 00:16:43,760
+order of magnitude cheaper than the lithium ion batteries they replace when deployed at scale.
+
+178
+00:16:58,800 --> 00:17:07,680
+That, to me, is what makes this such a promising technology for industry.
+
+179
+00:17:07,680 --> 00:17:12,960
+And with 2023 being declared the hottest year on record by 0.15 degrees,
+
+180
+00:17:12,960 --> 00:17:17,680
+finding ways to reduce emissions in practical cost effective ways has never been more
+
+181
+00:17:17,680 --> 00:17:20,880
+important. As you're still watching, please subscribe to the channel as I think you'll
+
+182
+00:17:20,880 --> 00:17:25,440
+like some of the other videos I make here, like this one on the insane design of Fibonacci
+
+183
+00:17:25,440 --> 00:17:29,600
+turbines. It also really helps me to improve the quality of the videos I'm making here,
+
+184
+00:17:29,600 --> 00:17:33,600
+and I'd love to hear any more suggestions for video topics in the comments below.
+
+185
+00:17:33,600 --> 00:17:42,720
+Thanks for watching, and make sure to check out Onshape using my link in the description.
+

@@ -1,0 +1,556 @@
+1
+00:00:00,000 --> 00:00:07,020
+It's astonishing, but clean energy from the sun, solar energy, has become the cheapest
+
+2
+00:00:07,020 --> 00:00:08,880
+way to generate electricity.
+
+3
+00:00:08,880 --> 00:00:11,640
+It's even cheaper than coal.
+
+4
+00:00:11,640 --> 00:00:16,400
+And yet it produces only 3% of the world's electricity.
+
+5
+00:00:16,400 --> 00:00:19,240
+Why aren't we using way, way more of it?
+
+6
+00:00:19,240 --> 00:00:21,660
+How did it get so cheap?
+
+7
+00:00:21,660 --> 00:00:24,760
+And what does all this have to do with ducks?
+
+8
+00:00:24,760 --> 00:00:26,440
+Let's find out.
+
+9
+00:00:30,000 --> 00:00:36,760
+First, let's take a look at how much the price for solar has fallen.
+
+10
+00:00:36,760 --> 00:00:42,200
+I started this job as an analyst of solar in 2005.
+
+11
+00:00:42,200 --> 00:00:45,560
+And then I thought solar was ridiculously expensive.
+
+12
+00:00:45,560 --> 00:00:49,680
+Jenny Chase is the head solar analyst at research firm Bloomberg NEF.
+
+13
+00:00:49,680 --> 00:00:53,480
+You'd pay about $4 a watt for a solar panel.
+
+14
+00:00:53,480 --> 00:00:57,480
+And today you'd pay about 20 cents for that same watch.
+
+15
+00:00:57,480 --> 00:00:59,960
+And that is just the last 15 years.
+
+16
+00:00:59,960 --> 00:01:04,120
+If you look further back, the price drop is even more impressive.
+
+17
+00:01:04,120 --> 00:01:05,120
+How did this happen?
+
+18
+00:01:05,120 --> 00:01:08,720
+It's been a long story, but it's unbelievable.
+
+19
+00:01:08,720 --> 00:01:12,520
+Gregory Nemet has written a book about this.
+
+20
+00:01:12,520 --> 00:01:13,600
+One country did it.
+
+21
+00:01:13,600 --> 00:01:17,000
+It was an exchange of one country building on another one.
+
+22
+00:01:17,000 --> 00:01:19,480
+The U.S. created the technology.
+
+23
+00:01:19,480 --> 00:01:24,920
+The modern-day solar cell made from silicon was invented in the U.S. in 1954.
+
+24
+00:01:24,920 --> 00:01:29,360
+Back then it mainly got used in the space industry and was still super expensive.
+
+25
+00:01:29,360 --> 00:01:33,120
+But as the technology progressed, prices started to fall.
+
+26
+00:01:33,120 --> 00:01:35,640
+Two, Germany created a market.
+
+27
+00:01:35,640 --> 00:01:40,280
+In 2000, Germany passed a law to boost renewable energy development.
+
+28
+00:01:40,280 --> 00:01:44,360
+This was big, because they put a fixed price on energy generated from sources like wind
+
+29
+00:01:44,360 --> 00:01:45,360
+or solar.
+
+30
+00:01:45,360 --> 00:01:49,200
+That gave people and companies a reason to set up solar panels.
+
+31
+00:01:49,200 --> 00:01:53,040
+And for them to do that, someone needed to build these solar panels.
+
+32
+00:01:53,040 --> 00:01:55,880
+Three, China made it cheap.
+
+33
+00:01:55,880 --> 00:02:00,080
+As the German law had come into force, China really started to pump out their solar cells.
+
+34
+00:02:00,080 --> 00:02:06,200
+So basically it built a whole industry for this on a scale that the West really
+
+35
+00:02:06,200 --> 00:02:07,760
+didn't keep up with.
+
+36
+00:02:07,760 --> 00:02:12,480
+China was almost a non-existent player 20 years ago.
+
+37
+00:02:12,480 --> 00:02:17,600
+And today they're the biggest producer of solar panels, about 70% of the world's
+
+38
+00:02:17,600 --> 00:02:18,600
+production.
+
+39
+00:02:18,600 --> 00:02:20,480
+So this is how we ended up where we are now.
+
+40
+00:02:20,480 --> 00:02:23,320
+With clean energy, that also makes business sense.
+
+41
+00:02:23,760 --> 00:02:28,000
+But if solar is so great, why don't we rely on it much, much more and just switch
+
+42
+00:02:28,000 --> 00:02:30,480
+off all these dirty power plants?
+
+43
+00:02:30,480 --> 00:02:36,160
+Well, solar has always had this one big problem.
+
+44
+00:02:36,160 --> 00:02:40,080
+It only really works when the sun is shining.
+
+45
+00:02:40,080 --> 00:02:46,160
+When it's cloudy or, even worse, dark, even the best solar cells are pretty useless.
+
+46
+00:02:46,160 --> 00:02:49,800
+And that's a real shame, because that's when we need them the most.
+
+47
+00:02:49,800 --> 00:02:53,160
+Let's take a look at how we use energy.
+
+48
+00:02:53,160 --> 00:02:57,880
+In the morning, when most people get up and get ready, we need energy.
+
+49
+00:02:57,880 --> 00:03:02,360
+The so-called duck curve charts our demand for power from non-renewable sources, like
+
+50
+00:03:02,360 --> 00:03:06,720
+coal and gas throughout the day, first in places without much solar.
+
+51
+00:03:06,720 --> 00:03:10,600
+After the morning spike, it stays pretty level.
+
+52
+00:03:10,600 --> 00:03:14,800
+When people come home in the evening, it goes up again and then drops at night.
+
+53
+00:03:14,800 --> 00:03:19,600
+At this point, you might get an idea why they call it the duck curve, because it
+
+54
+00:03:19,600 --> 00:03:23,120
+kind of looks like a duck.
+
+55
+00:03:23,120 --> 00:03:28,960
+Anyway, in places with lots of solar, like California, this curve changes.
+
+56
+00:03:28,960 --> 00:03:31,320
+The mornings are pretty much the same.
+
+57
+00:03:31,320 --> 00:03:34,760
+Then the sun rises and solar energy production kicks in.
+
+58
+00:03:34,760 --> 00:03:38,780
+This lets demand for non-renewable energy drop.
+
+59
+00:03:38,780 --> 00:03:41,240
+Until the sun sets, that is.
+
+60
+00:03:41,240 --> 00:03:44,720
+That is when conventional demand shoots up again, way steeper than in the first
+
+61
+00:03:44,720 --> 00:03:45,720
+curve.
+
+62
+00:03:45,720 --> 00:03:47,200
+Two problems with this.
+
+63
+00:03:47,200 --> 00:03:50,600
+One, traditional power plants suck at ramping up this quickly.
+
+64
+00:03:50,600 --> 00:03:53,560
+That means you have to keep them running at a certain output all day, even though
+
+65
+00:03:53,560 --> 00:03:54,960
+there's lots of solar.
+
+66
+00:03:54,960 --> 00:03:55,960
+And that means…
+
+67
+00:03:55,960 --> 00:04:00,320
+You can end up with more power produced in the middle of the day than it's used.
+
+68
+00:04:00,320 --> 00:04:01,840
+And that leads to the second problem.
+
+69
+00:04:01,840 --> 00:04:05,640
+There are limits to how much energy you can put into the grid.
+
+70
+00:04:05,640 --> 00:04:09,640
+Too much solar could overpower it, so it needs to be thrown away.
+
+71
+00:04:09,640 --> 00:04:13,800
+This has always made it super difficult to add lots of solar to power systems.
+
+72
+00:04:13,800 --> 00:04:15,280
+But guess what?
+
+73
+00:04:15,280 --> 00:04:17,640
+There is now a solution to this.
+
+74
+00:04:18,080 --> 00:04:21,800
+And chances are you have part of it in front of you right now.
+
+75
+00:04:21,800 --> 00:04:24,520
+A lithium-ion battery.
+
+76
+00:04:24,520 --> 00:04:29,560
+We're just taking that same construction, stringing together many, many of those cells
+
+77
+00:04:29,560 --> 00:04:32,400
+and making battery packs that we can use for cars.
+
+78
+00:04:32,400 --> 00:04:38,040
+And then we can also scale that up to use for stationary power to go next to
+
+79
+00:04:38,040 --> 00:04:41,360
+wind parks or solar farms.
+
+80
+00:04:41,360 --> 00:04:45,520
+What's been quite good over the last few years is that batteries have got a
+
+81
+00:04:45,520 --> 00:04:46,520
+lot cheaper as well.
+
+82
+00:04:47,080 --> 00:04:51,320
+And we're now seeing solar projects built with a couple of hours of storage in the
+
+83
+00:04:51,320 --> 00:04:57,560
+battery so that they can shift solar generation from the middle of the day to the evening,
+
+84
+00:04:57,560 --> 00:05:00,320
+where there's often a peak in electricity demand.
+
+85
+00:05:00,320 --> 00:05:04,040
+In the US, for example, the state of New Mexico just decided to shut down a coal
+
+86
+00:05:04,040 --> 00:05:08,240
+plant and instead build new solar farms that store large amounts of the energy
+
+87
+00:05:08,240 --> 00:05:11,040
+they produce in batteries.
+
+88
+00:05:11,040 --> 00:05:14,680
+Lithium-ion batteries have become a lot better and a lot cheaper than expected
+
+89
+00:05:14,720 --> 00:05:16,520
+in the last few years.
+
+90
+00:05:16,520 --> 00:05:20,600
+They're now a viable option for storing and shifting at least a few hours worth of
+
+91
+00:05:20,600 --> 00:05:22,920
+solar energy as needed.
+
+92
+00:05:22,920 --> 00:05:26,600
+So the storage problem that solar always had is actually not that much of a
+
+93
+00:05:26,600 --> 00:05:28,560
+problem anymore.
+
+94
+00:05:28,560 --> 00:05:32,680
+Sometimes, though, we might want longer-term storage in places without much
+
+95
+00:05:32,680 --> 00:05:34,400
+sunshine, for example.
+
+96
+00:05:34,400 --> 00:05:37,480
+And that's why companies are offering other solutions.
+
+97
+00:05:37,480 --> 00:05:38,480
+Let's just run through a few.
+
+98
+00:05:38,480 --> 00:05:43,480
+Another type of battery, called a flow battery, separates the charge outside a cell.
+
+99
+00:05:43,480 --> 00:05:45,480
+That has two advantages.
+
+100
+00:05:45,480 --> 00:05:48,480
+It can store more energy and for longer.
+
+101
+00:05:48,480 --> 00:05:51,480
+The problem is, they're still relatively expensive.
+
+102
+00:05:51,480 --> 00:05:56,480
+Then there's pumped hydro storage, which is already used quite a bit.
+
+103
+00:05:56,480 --> 00:05:59,480
+You need two lakes and one of them needs to be in a hill.
+
+104
+00:05:59,480 --> 00:06:03,480
+During the day, you use solar energy to pump water from the lower lake up to
+
+105
+00:06:03,480 --> 00:06:04,480
+the higher lake.
+
+106
+00:06:04,480 --> 00:06:08,480
+When you need energy at night, you can just let it run down through a turbine.
+
+107
+00:06:08,480 --> 00:06:12,480
+But for that, you need to find lakes and, well, a hill.
+
+108
+00:06:12,480 --> 00:06:16,480
+Another solution using gravity comes from a Swiss company.
+
+109
+00:06:16,480 --> 00:06:20,480
+It's working on a tower that raises building blocks with solar energy and
+
+110
+00:06:20,480 --> 00:06:23,480
+then releases the energy by lowering them again.
+
+111
+00:06:23,480 --> 00:06:25,480
+But for this, too, you need space.
+
+112
+00:06:25,480 --> 00:06:28,480
+And there's also the option of using solar to produce hydrogen.
+
+113
+00:06:28,480 --> 00:06:32,480
+And with that hydrogen, you could then do a number of things, like fuel
+
+114
+00:06:33,480 --> 00:06:35,480
+cars or even make steel.
+
+115
+00:06:35,480 --> 00:06:38,480
+But the whole process is still pretty costly.
+
+116
+00:06:38,480 --> 00:06:42,480
+I think that the storage will mostly be lithium ion with some hydrogen and
+
+117
+00:06:42,480 --> 00:06:44,480
+maybe a few other options.
+
+118
+00:06:44,480 --> 00:06:46,480
+There are alternatives.
+
+119
+00:06:46,480 --> 00:06:50,480
+It's just that lithium ion batteries are becoming so flexible and so
+
+120
+00:06:50,480 --> 00:06:54,480
+inexpensive that it'll be hard for these alternatives to compete them.
+
+121
+00:06:54,480 --> 00:06:57,480
+But they do have other attributes like they hold the charge longer,
+
+122
+00:06:57,480 --> 00:07:00,480
+which could turn out to play a pretty important role in some
+
+123
+00:07:00,480 --> 00:07:01,480
+applications.
+
+124
+00:07:01,480 --> 00:07:05,480
+So solar has become cheap and has pretty much fixed its biggest problem.
+
+125
+00:07:05,480 --> 00:07:06,480
+So what's next?
+
+126
+00:07:06,480 --> 00:07:07,480
+It's going to be big.
+
+127
+00:07:07,480 --> 00:07:09,480
+It's going to be everywhere.
+
+128
+00:07:09,480 --> 00:07:13,480
+We forecast that even with no further policy, solar would supply about
+
+129
+00:07:13,480 --> 00:07:16,480
+23 percent of global electricity by 2050.
+
+130
+00:07:16,480 --> 00:07:18,480
+I personally think it's going to be much higher than that.
+
+131
+00:07:18,480 --> 00:07:22,480
+I would not be surprised if by 2030 we're talking about solar doing a
+
+132
+00:07:22,480 --> 00:07:25,480
+large part of the world's electricity supply.
+
+133
+00:07:25,480 --> 00:07:28,480
+Solar has come a long, long way.
+
+134
+00:07:28,480 --> 00:07:32,480
+But now that the technology is in place, it really looks like it's time
+
+135
+00:07:32,480 --> 00:07:34,480
+to shine.
+
+136
+00:07:36,480 --> 00:07:38,480
+We'd like to hear from you.
+
+137
+00:07:38,480 --> 00:07:40,480
+What are your thoughts on solar energy?
+
+138
+00:07:40,480 --> 00:07:43,480
+Let us know in the comments and hit subscribe for more videos like
+
+139
+00:07:43,480 --> 00:07:45,480
+this every Friday.
+

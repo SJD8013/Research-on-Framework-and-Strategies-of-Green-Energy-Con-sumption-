@@ -1,0 +1,636 @@
+1
+00:00:00,000 --> 00:00:12,300
+You've probably all heard that solar modules are cheap,
+
+2
+00:00:12,320 --> 00:00:15,620
+but I'm not sure you appreciate just how cheap.
+
+3
+00:00:15,640 --> 00:00:18,580
+You can buy a solar module for the price of about eight cups
+
+4
+00:00:18,600 --> 00:00:21,860
+of the posh coffee you get here in Brussels.
+
+5
+00:00:21,880 --> 00:00:24,180
+You can make solar panels into a fence,
+
+6
+00:00:24,200 --> 00:00:28,160
+and it's not significantly more expensive than ordinary fencing material.
+
+7
+00:00:28,160 --> 00:00:34,260
+But this isn't just great news for rich Europeans who drink posh coffee.
+
+8
+00:00:34,280 --> 00:00:37,020
+Solar power is starting to displace fossil fuels
+
+9
+00:00:37,040 --> 00:00:41,860
+in the countries that most need cheap and clean electricity.
+
+10
+00:00:41,880 --> 00:00:46,740
+Now, I have been an analyst of this sector for nearly 20 years,
+
+11
+00:00:46,760 --> 00:00:49,420
+and the growth is really impressive.
+
+12
+00:00:49,440 --> 00:00:53,300
+This chart shows new solar built every year,
+
+13
+00:00:53,340 --> 00:01:00,000
+and last year, 444 gigawatts of solar modules got installed worldwide.
+
+14
+00:01:00,020 --> 00:01:03,080
+More than half of that was in China, actually.
+
+15
+00:01:03,100 --> 00:01:05,920
+444 gigawatts is quite a lot.
+
+16
+00:01:05,940 --> 00:01:08,800
+It's more than the power capacity of Japan,
+
+17
+00:01:08,820 --> 00:01:11,040
+and even more is being installed this year.
+
+18
+00:01:11,060 --> 00:01:13,580
+It's probably just under 600 gigawatts.
+
+19
+00:01:15,100 --> 00:01:17,360
+But I have to take you off on a diversion now
+
+20
+00:01:17,380 --> 00:01:20,020
+to complain about how hard my job is.
+
+21
+00:01:20,020 --> 00:01:24,080
+Back in 2007, there were about 12 countries installing solar,
+
+22
+00:01:24,100 --> 00:01:27,100
+and the official data coming out of them was good.
+
+23
+00:01:27,140 --> 00:01:31,480
+Now my team is trying to cover 146 solar markets,
+
+24
+00:01:31,500 --> 00:01:34,560
+and some of the data is really bad.
+
+25
+00:01:34,580 --> 00:01:37,720
+Even Germany and Spain are installing more solar
+
+26
+00:01:37,740 --> 00:01:39,360
+than is in their official data.
+
+27
+00:01:39,380 --> 00:01:41,320
+So what hope is there for good data
+
+28
+00:01:41,340 --> 00:01:44,580
+about countries in Africa or Southeast Asia?
+
+29
+00:01:45,820 --> 00:01:48,420
+Take, for example, Pakistan.
+
+30
+00:01:48,460 --> 00:01:53,080
+Now, this chart shows the exports of solar modules
+
+31
+00:01:53,100 --> 00:01:56,800
+from China to Pakistan according to China customs.
+
+32
+00:01:56,820 --> 00:02:01,000
+It reports in dollars, but we convert to gigawatts using average prices.
+
+33
+00:02:01,020 --> 00:02:05,160
+So the official data on how much solar is installed in Pakistan
+
+34
+00:02:05,180 --> 00:02:08,680
+is that there's less than three gigawatts in the country.
+
+35
+00:02:08,700 --> 00:02:12,460
+But more solar modules left China for Pakistan in 2022 alone.
+
+36
+00:02:13,420 --> 00:02:16,440
+Now, we did think that substantial amounts of those
+
+37
+00:02:16,440 --> 00:02:20,580
+were being re-exported to Afghanistan to run irrigation pumps,
+
+38
+00:02:20,600 --> 00:02:23,000
+to grow poppies, to make heroin.
+
+39
+00:02:23,920 --> 00:02:27,860
+And there's also a money-laundering scheme which distorts the data.
+
+40
+00:02:27,880 --> 00:02:31,060
+But these don't seem to be that big.
+
+41
+00:02:31,080 --> 00:02:34,180
+And in 2024, things got ridiculous.
+
+42
+00:02:34,200 --> 00:02:38,900
+16 gigawatts of solar modules have left China for Pakistan
+
+43
+00:02:38,920 --> 00:02:41,140
+in the first eight months of this year.
+
+44
+00:02:41,160 --> 00:02:43,220
+What is going on here?
+
+45
+00:02:43,240 --> 00:02:46,220
+I worked with a machine learning and satellite data firm
+
+46
+00:02:46,220 --> 00:02:50,640
+called Atlas Maps to detect the solar modules in Pakistan.
+
+47
+00:02:50,660 --> 00:02:54,160
+Now, the great thing about detecting solar modules using satellite data
+
+48
+00:02:54,180 --> 00:02:56,300
+is you can't really hide solar modules.
+
+49
+00:02:57,740 --> 00:03:01,400
+The bad thing is that they are distributed.
+
+50
+00:03:01,420 --> 00:03:03,320
+They're quite small installations,
+
+51
+00:03:03,340 --> 00:03:06,680
+and sometimes they look a lot like greenhouses or skylights.
+
+52
+00:03:06,700 --> 00:03:11,600
+But Atlas Maps found 443 installations in Pakistan,
+
+53
+00:03:11,620 --> 00:03:13,920
+many of which we had no idea existed,
+
+54
+00:03:13,960 --> 00:03:16,500
+and looking a lot like the ones on the right of this map.
+
+55
+00:03:16,520 --> 00:03:18,540
+That's some rooftop solar.
+
+56
+00:03:18,560 --> 00:03:19,900
+It also missed some.
+
+57
+00:03:19,920 --> 00:03:21,820
+You can see some on the left of this map
+
+58
+00:03:21,840 --> 00:03:24,660
+that the machine learning algorithm just did not detect.
+
+59
+00:03:24,680 --> 00:03:26,260
+But you can see them.
+
+60
+00:03:26,280 --> 00:03:28,900
+You would see them better if the picture was better.
+
+61
+00:03:28,920 --> 00:03:30,020
+But they're there.
+
+62
+00:03:30,040 --> 00:03:32,700
+What the satellite data did confirm
+
+63
+00:03:32,720 --> 00:03:34,580
+is that solar modules in Pakistan
+
+64
+00:03:34,600 --> 00:03:40,220
+are installed near the industrial clusters of Lahore, Karachi, and Islamabad.
+
+65
+00:03:40,240 --> 00:03:42,140
+And actually, if you go on Google Earth
+
+66
+00:03:42,140 --> 00:03:45,400
+and just look at a random spot somewhere in Pakistan in these cities,
+
+67
+00:03:45,420 --> 00:03:49,660
+you can see loads of the roofs have solar panels on them.
+
+68
+00:03:51,100 --> 00:03:52,720
+It's really incredible.
+
+69
+00:03:52,740 --> 00:03:55,800
+So the solar boom in Pakistan is really happening.
+
+70
+00:03:55,820 --> 00:03:58,580
+It's not just an artifact of China customs data.
+
+71
+00:04:00,500 --> 00:04:02,300
+So why?
+
+72
+00:04:02,340 --> 00:04:06,960
+So unfortunately, Pakistan is vulnerable to extreme temperatures.
+
+73
+00:04:06,980 --> 00:04:11,600
+In 2024, 500 people have died in Pakistan in heatwaves,
+
+74
+00:04:11,600 --> 00:04:14,900
+and temperatures reached 52 degrees Celsius.
+
+75
+00:04:14,920 --> 00:04:20,920
+So this is a country where people really need fans and air conditioning to survive.
+
+76
+00:04:21,920 --> 00:04:25,860
+But power is expensive in Pakistan, increasingly expensive.
+
+77
+00:04:25,880 --> 00:04:30,900
+And the total power capacity per person in Pakistan is 1 18th
+
+78
+00:04:30,920 --> 00:04:33,420
+as much as it is in the United States.
+
+79
+00:04:33,440 --> 00:04:35,920
+This is a country that really needs power.
+
+80
+00:04:37,640 --> 00:04:39,860
+Now, the good thing about solar panels
+
+81
+00:04:39,860 --> 00:04:42,160
+is that they generate in the daytime.
+
+82
+00:04:42,180 --> 00:04:45,360
+So if you want to run air conditioning and fans,
+
+83
+00:04:45,380 --> 00:04:48,000
+they're generating at the right time to do that.
+
+84
+00:04:48,020 --> 00:04:52,080
+And we're pretty sure that this is what businesses and homes in Pakistan are doing.
+
+85
+00:04:52,100 --> 00:04:55,840
+They're installing solar panels to reduce how much they have to pay the grid
+
+86
+00:04:55,860 --> 00:04:59,860
+and to run their cooling systems, as well as the other stuff that they do.
+
+87
+00:05:01,180 --> 00:05:05,320
+But this is a problem for the largely coal-fired grid in Pakistan
+
+88
+00:05:05,340 --> 00:05:08,380
+because it's losing its best customers,
+
+89
+00:05:08,380 --> 00:05:12,440
+which means it has to put up the prices for its remaining customers
+
+90
+00:05:12,460 --> 00:05:15,700
+to fund the continuing operation of its coal plants,
+
+91
+00:05:16,940 --> 00:05:19,280
+which means that those remaining customers
+
+92
+00:05:19,300 --> 00:05:22,100
+have higher prices and even more reason to go solar.
+
+93
+00:05:23,060 --> 00:05:27,400
+And the power demand in Pakistan fell 9% in 2023,
+
+94
+00:05:27,420 --> 00:05:28,640
+as tracked by the grid.
+
+95
+00:05:28,660 --> 00:05:31,280
+And this is probably partly because power is expensive,
+
+96
+00:05:31,300 --> 00:05:33,520
+but also because of all these solar panels
+
+97
+00:05:33,540 --> 00:05:35,380
+that are not being seen by the grid.
+
+98
+00:05:35,780 --> 00:05:45,120
+So, as analysts, obviously this is complicated,
+
+99
+00:05:45,140 --> 00:05:49,120
+but we feel generally glad that Pakistanis are getting their power
+
+100
+00:05:49,140 --> 00:05:50,600
+from cheap and clean sources.
+
+101
+00:05:50,620 --> 00:05:52,520
+It seems, in general, a good thing.
+
+102
+00:05:52,540 --> 00:05:56,360
+But you can't always expect solar bill to just go steadily up.
+
+103
+00:05:56,380 --> 00:05:59,240
+Solar markets are more like a roller coaster.
+
+104
+00:05:59,260 --> 00:06:01,340
+Actually, we call it the solar coaster.
+
+105
+00:06:02,300 --> 00:06:04,940
+Take, for example, South Africa.
+
+106
+00:06:04,980 --> 00:06:08,040
+This is data on rooftop solar new build by month
+
+107
+00:06:08,060 --> 00:06:10,080
+from state utility Eskom,
+
+108
+00:06:10,100 --> 00:06:12,880
+which has a really interesting way of tracking this data.
+
+109
+00:06:12,900 --> 00:06:15,480
+It estimates rooftop solar build by the power demand
+
+110
+00:06:15,500 --> 00:06:18,240
+it doesn't see on the grid at particular times.
+
+111
+00:06:18,260 --> 00:06:22,360
+There was a boom in solar installations in South Africa
+
+112
+00:06:22,380 --> 00:06:25,440
+because it was a really bad blackout season,
+
+113
+00:06:25,460 --> 00:06:28,140
+and people literally built solar so they had power.
+
+114
+00:06:29,660 --> 00:06:32,840
+And as analysts, we got really excited about this.
+
+115
+00:06:32,880 --> 00:06:35,540
+A gigawatt of rooftop solar was built in two months.
+
+116
+00:06:35,560 --> 00:06:39,180
+A gigawatt is the size of a medium-sized coal-fired power plant.
+
+117
+00:06:39,200 --> 00:06:43,000
+OK, it only runs in the daytime, but it works.
+
+118
+00:06:43,040 --> 00:06:44,340
+So we got really excited.
+
+119
+00:06:44,360 --> 00:06:47,340
+We thought that South Africans would copy their neighbors,
+
+120
+00:06:47,360 --> 00:06:51,200
+and the South Africa solar market would keep going up and up and up.
+
+121
+00:06:51,240 --> 00:06:52,780
+We were wrong about that.
+
+122
+00:06:52,800 --> 00:06:56,820
+The solar market has fallen back, actually, in South Africa in 2024,
+
+123
+00:06:56,840 --> 00:06:59,220
+and this is because there are fewer blackouts.
+
+124
+00:06:59,220 --> 00:07:04,420
+And this is partly because Eskom fixed its coal-fired power plants, yay,
+
+125
+00:07:04,460 --> 00:07:07,460
+but also because the solar is helping to support the grid.
+
+126
+00:07:08,740 --> 00:07:13,360
+So it's not always simple,
+
+127
+00:07:13,380 --> 00:07:17,360
+but cheaper solar power is helping poorer countries
+
+128
+00:07:17,380 --> 00:07:20,560
+to meet their power demand without increasing fossil fuel use.
+
+129
+00:07:20,580 --> 00:07:22,800
+And this is what makes my job interesting.
+
+130
+00:07:22,820 --> 00:07:26,880
+But what we need is to stop burning fossil fuels,
+
+131
+00:07:26,920 --> 00:07:29,220
+and it's most obvious that solar is helping there
+
+132
+00:07:29,240 --> 00:07:31,960
+in markets with less unmet need for power.
+
+133
+00:07:33,160 --> 00:07:35,520
+Take California, for example.
+
+134
+00:07:35,560 --> 00:07:41,040
+This is an average day of power supply on each year from 2012 to 2023.
+
+135
+00:07:41,880 --> 00:07:47,500
+In 2012, California got 43 percent of its power from gas burned in-state,
+
+136
+00:07:47,520 --> 00:07:49,560
+and it imported 29 percent.
+
+137
+00:07:50,320 --> 00:07:54,220
+By 2015, you can see the little yellow bit in this chart
+
+138
+00:07:54,220 --> 00:07:58,320
+that's large-scale solar eating into power imports in the middle of the day.
+
+139
+00:07:58,340 --> 00:08:02,040
+And by 2023, on an average day,
+
+140
+00:08:02,060 --> 00:08:06,980
+there is so much solar that the state is exporting power around noon.
+
+141
+00:08:07,020 --> 00:08:09,560
+So this is having an impact.
+
+142
+00:08:09,580 --> 00:08:10,600
+What's next?
+
+143
+00:08:10,620 --> 00:08:14,040
+Well, do you see the little pink bit in 2022 and 2023?
+
+144
+00:08:14,060 --> 00:08:15,520
+That's batteries.
+
+145
+00:08:15,540 --> 00:08:18,040
+Batteries are doing exactly what they're meant to do.
+
+146
+00:08:18,060 --> 00:08:20,280
+They're charging on solar in the daytime,
+
+147
+00:08:20,300 --> 00:08:22,480
+and they're discharging in the evening
+
+148
+00:08:22,520 --> 00:08:25,460
+so that power plants don't have to be ramped up.
+
+149
+00:08:25,480 --> 00:08:27,860
+And thanks to all these trends,
+
+150
+00:08:27,880 --> 00:08:31,020
+California carbon emissions per unit of electricity generation
+
+151
+00:08:31,040 --> 00:08:33,680
+have fallen over 30 percent since 2012.
+
+152
+00:08:34,720 --> 00:08:38,420
+So solar power is pushing out fossil fuels
+
+153
+00:08:38,440 --> 00:08:41,320
+in both richer and poorer countries.
+
+154
+00:08:41,360 --> 00:08:44,940
+And the next step is probably batteries working with solar
+
+155
+00:08:44,960 --> 00:08:47,060
+and working with wind and other renewables
+
+156
+00:08:47,080 --> 00:08:49,700
+to continue to push out fossil fuels.
+
+157
+00:08:49,720 --> 00:08:51,820
+This is actually working,
+
+158
+00:08:51,820 --> 00:08:56,120
+and that is why I have hope that we can beat climate change.
+
+159
+00:08:56,140 --> 00:08:57,320
+Thank you.
+

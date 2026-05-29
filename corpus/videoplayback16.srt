@@ -1,0 +1,320 @@
+1
+00:00:00,000 --> 00:00:14,380
+The Earth intercepts a lot of solar power, 173,000 terawatts.
+
+2
+00:00:14,380 --> 00:00:19,140
+That's 10,000 times more power than the planet's population uses.
+
+3
+00:00:19,140 --> 00:00:24,320
+So is it possible that one day the world could be completely reliant on solar energy?
+
+4
+00:00:24,320 --> 00:00:28,320
+To answer that question, we first need to examine how solar panels
+
+5
+00:00:28,320 --> 00:00:32,120
+convert solar energy to electrical energy.
+
+6
+00:00:32,120 --> 00:00:36,120
+Solar panels are made up of smaller units called solar cells.
+
+7
+00:00:36,120 --> 00:00:39,080
+The most common solar cells are made from silicon,
+
+8
+00:00:39,080 --> 00:00:43,520
+a semiconductor that is the second most abundant element on Earth.
+
+9
+00:00:43,520 --> 00:00:48,880
+In a solar cell, crystalline silicon is sandwiched between conductive layers.
+
+10
+00:00:48,880 --> 00:00:53,760
+Each silicon atom is connected to its neighbors by four strong bonds,
+
+11
+00:00:53,760 --> 00:00:57,960
+which keep the electrons in place so no current can flow.
+
+12
+00:00:58,240 --> 00:00:59,280
+Here's the key.
+
+13
+00:00:59,280 --> 00:01:04,200
+A silicon solar cell uses two different layers of silicon.
+
+14
+00:01:04,200 --> 00:01:07,400
+An N-type silicon has extra electrons,
+
+15
+00:01:07,400 --> 00:01:12,720
+and P-type silicon has extra spaces for electrons, called holes.
+
+16
+00:01:12,720 --> 00:01:14,720
+Where the two types of silicon meet,
+
+17
+00:01:14,720 --> 00:01:18,160
+electrons can wander across the P-N junction,
+
+18
+00:01:18,160 --> 00:01:23,720
+leaving a positive charge on one side and creating negative charge on the other.
+
+19
+00:01:23,720 --> 00:01:27,080
+You can think of light as the flow of tiny particles,
+
+20
+00:01:27,080 --> 00:01:30,320
+called photons, shooting out from the sun.
+
+21
+00:01:30,320 --> 00:01:34,520
+When one of these photons strikes the silicon cell with enough energy,
+
+22
+00:01:34,520 --> 00:01:38,880
+it can knock an electron from its bond, leaving a hole.
+
+23
+00:01:38,880 --> 00:01:43,600
+The negatively charged electron and location of the positively charged hole
+
+24
+00:01:43,600 --> 00:01:46,120
+are now free to move around.
+
+25
+00:01:46,120 --> 00:01:49,080
+But because of the electric field at the P-N junction,
+
+26
+00:01:49,080 --> 00:01:51,440
+they'll only go one way.
+
+27
+00:01:51,480 --> 00:01:56,520
+The electron is drawn to the N side, while the hole is drawn to the P side.
+
+28
+00:01:56,520 --> 00:02:02,240
+The mobile electrons are collected by thin metal fingers at the top of the cell.
+
+29
+00:02:02,240 --> 00:02:05,080
+From there, they flow through an external circuit,
+
+30
+00:02:05,080 --> 00:02:07,640
+doing electrical work like powering a light bulb,
+
+31
+00:02:07,640 --> 00:02:12,120
+before returning through the conductive aluminum sheet on the back.
+
+32
+00:02:12,120 --> 00:02:15,240
+Each silicon cell only puts out half a volt,
+
+33
+00:02:15,240 --> 00:02:19,200
+but you can string them together in modules to get more power.
+
+34
+00:02:19,200 --> 00:02:22,800
+Cell photovoltaic cells are enough to charge a cell phone,
+
+35
+00:02:22,800 --> 00:02:26,480
+while it takes many modules to power an entire house.
+
+36
+00:02:26,480 --> 00:02:29,760
+Electrons are the only moving parts in a solar cell,
+
+37
+00:02:29,760 --> 00:02:31,920
+and they all go back where they came from.
+
+38
+00:02:31,920 --> 00:02:34,240
+There's nothing to get worn out or used up,
+
+39
+00:02:34,240 --> 00:02:37,400
+so solar cells can last for decades.
+
+40
+00:02:37,400 --> 00:02:43,120
+So what's stopping us from being completely reliant on solar power?
+
+41
+00:02:43,120 --> 00:02:45,160
+There are political factors at play,
+
+42
+00:02:45,160 --> 00:02:49,040
+not to mention businesses that lobby to maintain the status quo.
+
+43
+00:02:49,040 --> 00:02:53,200
+But for now, let's focus on the physical and logistical challenges.
+
+44
+00:02:53,200 --> 00:02:56,120
+And the most obvious of those is that solar energy
+
+45
+00:02:56,120 --> 00:02:59,240
+is unevenly distributed across the planet.
+
+46
+00:02:59,240 --> 00:03:01,640
+Some areas are sunnier than others.
+
+47
+00:03:01,640 --> 00:03:03,320
+It's also inconsistent.
+
+48
+00:03:03,320 --> 00:03:07,640
+Less solar energy is available on cloudy days or at night.
+
+49
+00:03:07,640 --> 00:03:12,120
+So a total reliance would require efficient ways to get electricity
+
+50
+00:03:12,120 --> 00:03:17,200
+from sunny spots to cloudy ones and effective storage of energy.
+
+51
+00:03:17,240 --> 00:03:20,760
+The efficiency of the cell itself is a challenge, too.
+
+52
+00:03:20,760 --> 00:03:23,720
+If sunlight is reflected instead of absorbed,
+
+53
+00:03:23,720 --> 00:03:26,960
+or if dislodged electrons fall back into a hole
+
+54
+00:03:26,960 --> 00:03:28,640
+before going through the circuit,
+
+55
+00:03:28,640 --> 00:03:31,360
+that photon's energy is lost.
+
+56
+00:03:31,360 --> 00:03:36,440
+The most efficient solar cell yet still only converts 46%
+
+57
+00:03:36,440 --> 00:03:38,920
+of the available sunlight to electricity,
+
+58
+00:03:38,920 --> 00:03:44,280
+and most commercial systems are currently 15 to 20% efficient.
+
+59
+00:03:44,280 --> 00:03:45,880
+In spite of these limitations,
+
+60
+00:03:45,880 --> 00:03:48,960
+it actually would be possible to power the entire world
+
+61
+00:03:48,960 --> 00:03:50,960
+with today's solar technology.
+
+62
+00:03:50,960 --> 00:03:53,280
+We'd need the funding to build the infrastructure
+
+63
+00:03:53,280 --> 00:03:55,000
+and a good deal of space.
+
+64
+00:03:55,000 --> 00:03:59,800
+Estimates range from tens to hundreds of thousands of square miles,
+
+65
+00:03:59,800 --> 00:04:01,240
+which seems like a lot,
+
+66
+00:04:01,240 --> 00:04:06,320
+but the Sahara Desert alone is over 3 million square miles in area.
+
+67
+00:04:06,320 --> 00:04:09,360
+Meanwhile, solar cells are getting better, cheaper,
+
+68
+00:04:09,360 --> 00:04:12,000
+and are competing with electricity from the grid.
+
+69
+00:04:12,000 --> 00:04:14,680
+And innovations like floating solar farms
+
+70
+00:04:14,680 --> 00:04:17,560
+may change the landscape entirely.
+
+71
+00:04:17,560 --> 00:04:19,160
+Thought experiments aside,
+
+72
+00:04:19,160 --> 00:04:22,760
+there's the fact that over a billion people don't have access
+
+73
+00:04:22,760 --> 00:04:24,720
+to a reliable electric grid,
+
+74
+00:04:24,720 --> 00:04:26,720
+especially in developing countries,
+
+75
+00:04:26,720 --> 00:04:28,880
+many of which are sunny.
+
+76
+00:04:28,880 --> 00:04:30,200
+So in places like that,
+
+77
+00:04:30,200 --> 00:04:33,800
+solar energy is already much cheaper and safer
+
+78
+00:04:33,800 --> 00:04:36,600
+than available alternatives like kerosene.
+
+79
+00:04:36,600 --> 00:04:38,960
+For, say, Finland or Seattle, though,
+
+80
+00:04:38,960 --> 00:04:42,240
+effective solar energy may still be a little way off.
+

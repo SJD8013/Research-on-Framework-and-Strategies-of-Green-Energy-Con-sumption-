@@ -1,0 +1,276 @@
+1
+00:00:00,000 --> 00:00:03,800
+It was 1931 when Thomas Edison said,
+
+2
+00:00:03,800 --> 00:00:07,040
+I'd put my money on the sun and solar energy.
+
+3
+00:00:07,040 --> 00:00:08,960
+What a source of power.
+
+4
+00:00:08,960 --> 00:00:11,760
+I hope we don't have to wait until oil and coal run out
+
+5
+00:00:11,760 --> 00:00:13,440
+before we tackle that.
+
+6
+00:00:13,440 --> 00:00:16,760
+Well, there were no solar stocks in 1931,
+
+7
+00:00:16,760 --> 00:00:19,280
+so he couldn't quite put his money on it.
+
+8
+00:00:19,280 --> 00:00:23,400
+But more than 85 years since Edison spoke those words,
+
+9
+00:00:23,400 --> 00:00:28,240
+oil, gas, and coal continue to be our main sources of energy.
+
+10
+00:00:28,360 --> 00:00:31,800
+But renewables are growing rapidly.
+
+11
+00:00:31,800 --> 00:00:35,760
+By 2040, 37% of power generation
+
+12
+00:00:35,760 --> 00:00:38,360
+is expected to come from renewables.
+
+13
+00:00:38,360 --> 00:00:41,480
+That's compared to 23% today,
+
+14
+00:00:41,480 --> 00:00:44,480
+which would probably make Thomas Edison happy.
+
+15
+00:00:44,480 --> 00:00:48,160
+But what is considered renewable energy anyway?
+
+16
+00:00:48,160 --> 00:00:49,800
+Let's take a closer look.
+
+17
+00:00:49,800 --> 00:00:53,480
+The Earth's core is as hot as the surface of the sun,
+
+18
+00:00:53,480 --> 00:00:57,400
+so geothermal energy makes use of that internal heat
+
+19
+00:00:57,440 --> 00:00:59,440
+from the hot water just below ground
+
+20
+00:00:59,440 --> 00:01:02,400
+to make the steam created by molten rock.
+
+21
+00:01:02,400 --> 00:01:04,040
+And for places like Iceland,
+
+22
+00:01:04,040 --> 00:01:06,560
+with plenty of hot springs and volcanoes,
+
+23
+00:01:06,560 --> 00:01:08,680
+it's a serious energy source.
+
+24
+00:01:08,680 --> 00:01:11,400
+A whopping quarter of Iceland's electricity
+
+25
+00:01:11,400 --> 00:01:14,160
+is produced by geothermal resources.
+
+26
+00:01:14,160 --> 00:01:16,640
+Hydropower is actually one of the world's
+
+27
+00:01:16,640 --> 00:01:18,280
+oldest energy sources.
+
+28
+00:01:18,280 --> 00:01:20,520
+It captures the energy of flowing water
+
+29
+00:01:20,520 --> 00:01:22,320
+by using dams, for example,
+
+30
+00:01:22,320 --> 00:01:24,840
+and converts it into electricity.
+
+31
+00:01:24,880 --> 00:01:28,640
+The Itepudam, located on the border of Brazil and Paraguay,
+
+32
+00:01:28,640 --> 00:01:32,400
+is the biggest generator of renewable energy in the world.
+
+33
+00:01:32,400 --> 00:01:35,360
+Since it began operating in 1984,
+
+34
+00:01:35,360 --> 00:01:40,360
+it's generated more than 2.4 billion megawatt hours.
+
+35
+00:01:40,560 --> 00:01:43,160
+Solar panels are being used by homes,
+
+36
+00:01:43,160 --> 00:01:46,200
+businesses, and large-scale solar facilities.
+
+37
+00:01:46,200 --> 00:01:48,280
+And as solar technology evolves,
+
+38
+00:01:48,280 --> 00:01:51,640
+panels are becoming less expensive and more efficient,
+
+39
+00:01:51,680 --> 00:01:54,880
+making it more competitive with other technologies.
+
+40
+00:01:54,880 --> 00:01:56,960
+Prices are coming down so fast,
+
+41
+00:01:56,960 --> 00:01:59,400
+there's been an 85% drop in the price
+
+42
+00:01:59,400 --> 00:02:03,200
+of solar modules per watt since 2008.
+
+43
+00:02:03,200 --> 00:02:05,600
+Wind turbines produce some of the lowest
+
+44
+00:02:05,600 --> 00:02:07,200
+price energy available,
+
+45
+00:02:07,200 --> 00:02:10,240
+particularly if you live in a windy location.
+
+46
+00:02:10,240 --> 00:02:12,560
+Those places are already cost competitive
+
+47
+00:02:12,560 --> 00:02:13,840
+with government subsidies,
+
+48
+00:02:13,840 --> 00:02:15,200
+and in some regions,
+
+49
+00:02:15,200 --> 00:02:18,520
+it's even less expensive than fossil fuels.
+
+50
+00:02:18,560 --> 00:02:23,560
+Globally, wind energy has grown by 24% annually on average.
+
+51
+00:02:23,960 --> 00:02:25,640
+And then there's biomass,
+
+52
+00:02:25,640 --> 00:02:27,880
+which is the term for generating energy
+
+53
+00:02:27,880 --> 00:02:30,920
+from living or recently living organisms.
+
+54
+00:02:30,920 --> 00:02:34,160
+The most obvious example is burning wood to make a fire,
+
+55
+00:02:34,160 --> 00:02:35,880
+but things like forest residue,
+
+56
+00:02:35,880 --> 00:02:39,160
+algae, and switchgrass are also used.
+
+57
+00:02:39,160 --> 00:02:43,960
+21% of Brazil's industrial sector is powered by biomass.
+
+58
+00:02:43,960 --> 00:02:46,640
+New advancements combined with more environmental
+
+59
+00:02:46,680 --> 00:02:49,600
+awareness have fueled the rise of clean energy.
+
+60
+00:02:49,600 --> 00:02:52,000
+But when oil prices are low,
+
+61
+00:02:52,000 --> 00:02:56,400
+sources of energy like wind and solar are less attractive.
+
+62
+00:02:56,400 --> 00:02:58,480
+And that could be the biggest threat
+
+63
+00:02:58,480 --> 00:03:01,360
+to the world's transition to clean energy.
+
+64
+00:03:01,360 --> 00:03:02,600
+If that's the case,
+
+65
+00:03:02,600 --> 00:03:06,600
+Thomas Edison may have to wait around a bit longer.
+
+66
+00:03:06,600 --> 00:03:08,480
+Up to Nsaidi, CNBC.
+
+67
+00:03:16,760 --> 00:03:17,960
+Nsaidi, CNBC International.
+
+68
+00:03:17,960 --> 00:03:20,640
+Oh, and don't forget to subscribe.
+
+69
+00:03:20,640 --> 00:03:21,880
+Thanks for watching.
+

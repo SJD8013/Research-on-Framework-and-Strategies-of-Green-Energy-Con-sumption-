@@ -1,0 +1,184 @@
+1
+00:00:00,000 --> 00:00:10,000
+Since 1850 global CO2 emissions have increased 186 times, reaching over 36,500 megatons in 2019.
+
+2
+00:00:10,000 --> 00:00:18,000
+The global atmospheric CO2 concentration reached an all-time high, and the last five years have been the hottest on record.
+
+3
+00:00:18,000 --> 00:00:25,000
+There's a gap between today's path and the changes that need to happen to limit the increase in global temperatures.
+
+4
+00:00:25,000 --> 00:00:30,000
+Reducing the amount of fossil fuels used is critical to closing this gap.
+
+5
+00:00:30,000 --> 00:00:33,000
+This is Energy Transition Unpacked.
+
+6
+00:00:33,000 --> 00:00:39,000
+With more urgency around climate change, conversations are turning to energy transition.
+
+7
+00:00:39,000 --> 00:00:46,000
+This happens by rapidly increasing the use of renewable energy to replace or offset the use of fossil fuels.
+
+8
+00:00:46,000 --> 00:00:52,000
+In 2015, the impact of carbon emissions prompted governments to join the Paris Agreement.
+
+9
+00:00:52,000 --> 00:00:57,000
+Since then, it has driven countries to embed sustainability into their economies.
+
+10
+00:00:57,000 --> 00:01:02,000
+The overall goal of the agreement is to limit the increase of the average global temperature
+
+11
+00:01:02,000 --> 00:01:09,000
+to less than 2 degrees Celsius above pre-industrial levels, ideally 1.5 degrees Celsius.
+
+12
+00:01:09,000 --> 00:01:15,000
+To do it, the world needs to achieve net zero carbon emissions by 2050.
+
+13
+00:01:15,000 --> 00:01:22,000
+And in 2021, business leaders and policymakers came together at the United Nations Climate Change Conference
+
+14
+00:01:22,000 --> 00:01:25,000
+to advance the transition to a low-carbon economy.
+
+15
+00:01:25,000 --> 00:01:32,000
+Here, 40 countries and the EU agreed on a plan to speed up affordable and clean technology.
+
+16
+00:01:32,000 --> 00:01:40,000
+The goal is to achieve breakthrough innovation across power, transportation, steel, hydrogen, and agriculture, all by 2030.
+
+17
+00:01:40,000 --> 00:01:46,000
+Rapid decarbonization also requires changing how energy is produced and consumed.
+
+18
+00:01:46,000 --> 00:01:50,000
+While the oil and gas industry receives a lot of negative public sentiment,
+
+19
+00:01:50,000 --> 00:01:56,000
+many companies are making changes, like building new divisions that develop wind and solar energy.
+
+20
+00:01:56,000 --> 00:02:00,000
+And more than 100 city and state governments and major car companies
+
+21
+00:02:00,000 --> 00:02:04,000
+signed the Glasgow Declaration on Zero Emission Cars and Vans,
+
+22
+00:02:04,000 --> 00:02:09,000
+pledging to end the sale of internal combustion engines by 2035 in leading markets.
+
+23
+00:02:09,000 --> 00:02:12,000
+And by 2040, worldwide.
+
+24
+00:02:12,000 --> 00:02:16,000
+Industries are also convening to accelerate decarbonization.
+
+25
+00:02:16,000 --> 00:02:20,000
+For example, the Net Zero Banking Alliance, formed in 2021,
+
+26
+00:02:20,000 --> 00:02:28,000
+is the commitment of banks worldwide to align their lending and investment portfolio with net zero emissions by 2050.
+
+27
+00:02:28,000 --> 00:02:34,000
+Energy transition is about all industries adopting low-carbon solutions.
+
+28
+00:02:34,000 --> 00:02:38,000
+These include renewable energy, clean transportation vehicles,
+
+29
+00:02:38,000 --> 00:02:43,000
+battery storage to hold energy from the sun or wind, biofuel, and more.
+
+30
+00:02:43,000 --> 00:02:46,000
+There are, however, challenges to energy transition.
+
+31
+00:02:46,000 --> 00:02:52,000
+Supply of clean fuels is low, and solar and wind power aren't available 24 hours a day.
+
+32
+00:02:52,000 --> 00:02:55,000
+There's also a lack of battery storage,
+
+33
+00:02:55,000 --> 00:03:01,000
+and we're currently unable to produce enough clean energy to make an impact on carbon neutrality.
+
+34
+00:03:01,000 --> 00:03:05,000
+Plus, clean energy production and storage can be very costly.
+
+35
+00:03:05,000 --> 00:03:11,000
+Another common misperception is that energy transition means eliminating fossil fuels.
+
+36
+00:03:11,000 --> 00:03:14,000
+But today's technology can't support that.
+
+37
+00:03:14,000 --> 00:03:18,000
+It's likely that the world will still use fossil fuels in 2050.
+
+38
+00:03:18,000 --> 00:03:24,000
+That's why the key to addressing climate change is about the dramatic reduction of fossil fuels.
+
+39
+00:03:24,000 --> 00:03:28,000
+And carbon capture and storage has an important role to play in this.
+
+40
+00:03:28,000 --> 00:03:33,000
+CCS involves taking CO2 from power stations or industrial sites
+
+41
+00:03:33,000 --> 00:03:38,000
+and turning it into liquid that's injected underground to avoid entering the atmosphere.
+
+42
+00:03:38,000 --> 00:03:43,000
+And all of these solutions require capital for further research and development.
+
+43
+00:03:43,000 --> 00:03:45,000
+To reach net zero by 2050,
+
+44
+00:03:45,000 --> 00:03:51,000
+about 45% of emissions savings would come from technology that isn't available yet.
+
+45
+00:03:51,000 --> 00:03:54,000
+While there are challenges to reaching net zero,
+
+46
+00:03:54,000 --> 00:04:02,000
+COP26 demonstrated the urgency in addressing key questions to help the world transition to a low-carbon economy.
+

@@ -1,0 +1,760 @@
+1
+00:00:00,000 --> 00:00:06,020
+This is a map of the world's wind resources. With it we can see why the middle plains of
+
+2
+00:00:06,020 --> 00:00:11,820
+America has by far the highest concentrations of wind turbines in the country. More wind
+
+3
+00:00:11,820 --> 00:00:17,320
+means more power. However, one small island off the mainland of Europe maxes out the
+
+4
+00:00:17,320 --> 00:00:19,400
+average wind speed chart.
+
+5
+00:00:19,400 --> 00:00:25,280
+Ireland is a wind energy paradise. During one powerful storm, wind energy powered the
+
+6
+00:00:25,280 --> 00:00:31,320
+entire country for three hours, and it is not uncommon for wind to provide the majority
+
+7
+00:00:31,320 --> 00:00:34,720
+of the country's power on any single day.
+
+8
+00:00:34,720 --> 00:00:39,960
+This natural resource has the potential to transform Ireland's future, but increasing
+
+9
+00:00:39,960 --> 00:00:44,960
+wind energy on an energy grid comes with a lot of logistical problems, which are
+
+10
+00:00:44,960 --> 00:00:49,320
+all the more difficult for a small, isolated island power grid.
+
+11
+00:00:49,320 --> 00:00:54,440
+Mismanaged wind turbines can easily destabilise a power grid. From power storage to grid
+
+12
+00:00:54,440 --> 00:00:59,640
+frequency stabilisation, wind energy is a difficult resource to build a stable grid
+
+13
+00:00:59,640 --> 00:01:04,880
+upon. To understand why, we need to take these engineering marvels apart and see how
+
+14
+00:01:04,880 --> 00:01:10,360
+they work.
+
+15
+00:01:10,360 --> 00:01:14,720
+Hidden within the turbine nacelle is a wonder of engineering. We cannot generate
+
+16
+00:01:14,720 --> 00:01:19,240
+useful electricity with the low speed, high torque rotation of these massive turbine
+
+17
+00:01:20,240 --> 00:01:25,280
+They rotate about 10 to 20 times a minute. The generator needs a shaft spinning around
+
+18
+00:01:25,280 --> 00:01:31,280
+1800 times per minute to work effectively. So, a gearbox is needed between the rotor
+
+19
+00:01:31,280 --> 00:01:33,560
+shaft and the generator shaft.
+
+20
+00:01:33,560 --> 00:01:38,800
+The gearboxes are designed in stages. Planetary gears are directly attached to the blades
+
+21
+00:01:38,800 --> 00:01:43,720
+to convert the extremely high torque into faster rotations. This stage increases
+
+22
+00:01:43,720 --> 00:01:49,360
+rotational speed by four. Planetary gears are used for high torque conversion because
+
+23
+00:01:49,360 --> 00:01:54,720
+they have more contact points, allowing the load to be shared between more gear teeth.
+
+24
+00:01:54,720 --> 00:01:59,360
+Moving deeper into the gearbox, a second stage set of helical gears multiplies the
+
+25
+00:01:59,360 --> 00:02:04,540
+rotational speed by six and the third stage multiplies it again by four to achieve
+
+26
+00:02:04,540 --> 00:02:10,640
+the 1500 to 1800 revolutions per minute needed for the generator.
+
+27
+00:02:10,640 --> 00:02:16,920
+These heavy 15 ton gearboxes have been a major source of frustration for power companies.
+
+28
+00:02:16,920 --> 00:02:21,100
+Although they've been designed to have a 20 year lifespan, most don't last more
+
+29
+00:02:21,100 --> 00:02:27,080
+than seven years without extensive maintenance. This is not a problem exclusive to gearboxes
+
+30
+00:02:27,080 --> 00:02:31,260
+in wind turbines, but changing a gearbox in your car is different from having a
+
+31
+00:02:31,260 --> 00:02:36,760
+team climb up over 50 metres to replace a multi-million dollar gearbox. Extreme
+
+32
+00:02:36,760 --> 00:02:42,480
+gusts of wind, salty conditions and difficult to access offshore turbines increases maintenance
+
+33
+00:02:42,480 --> 00:02:47,960
+costs even more. The maintenance costs of wind turbines can reach almost 20% of the
+
+34
+00:02:47,960 --> 00:02:53,640
+levelized cost of energy, but in the grand scheme of things wind is still incredibly cheap.
+
+35
+00:02:53,640 --> 00:02:59,760
+However, we don't know the precise mechanisms causing these gearbox failures. What we do know
+
+36
+00:02:59,760 --> 00:03:04,520
+is that the wear shows up as these small cracks that form on the bearings. They are
+
+37
+00:03:04,520 --> 00:03:10,600
+called white edge cracks from the pale material that surrounds the damaged areas. This problem
+
+38
+00:03:10,600 --> 00:03:15,720
+only gets worse as wind turbines get bigger and more powerful, requiring even more gear
+
+39
+00:03:15,720 --> 00:03:21,980
+stages to convert the incredibly high torque being developed by the large diameter rotors.
+
+40
+00:03:21,980 --> 00:03:26,380
+One way of avoiding all of these maintenance costs is to skip the gearbox and connect
+
+41
+00:03:26,380 --> 00:03:31,420
+the blades directly to the generator. But a different kind of generator is needed.
+
+42
+00:03:31,420 --> 00:03:36,700
+The output frequency of the generator needs to match the grid frequency. Slower revolutions
+
+43
+00:03:36,700 --> 00:03:41,460
+in the generator need to be compensated for with a very large diameter generator
+
+44
+00:03:41,460 --> 00:03:46,340
+that has many more magnetic poles, meaning a single revolution of the generator passes
+
+45
+00:03:46,340 --> 00:03:51,840
+through more alternating magnetic fields, which increases the output frequency.
+
+46
+00:03:51,840 --> 00:03:57,180
+The largest wind turbine ever made, the Haliet X, uses a direct drive system. You
+
+47
+00:03:57,180 --> 00:04:02,460
+can see the large diameter generator positioned directly behind the blades here. This rotor
+
+48
+00:04:02,460 --> 00:04:09,140
+disc is 10 metres wide with 200 poles and weighs 250 tonnes. But this comes with its
+
+49
+00:04:09,140 --> 00:04:15,580
+own set of issues. Permanent magnets require neodymium and dysprosium, and China controls
+
+50
+00:04:15,580 --> 00:04:22,160
+90% of the supply of these rare earth metals. Unfortunately trade negotiations and embargoes
+
+51
+00:04:22,240 --> 00:04:28,080
+lead to fluctuating material costs that add extra risk and complexity to direct drive wind
+
+52
+00:04:28,080 --> 00:04:33,600
+turbines. Ireland is testing these new wind turbines here in the Galway wind park. The
+
+53
+00:04:33,600 --> 00:04:38,400
+blades were so large that this road passing underneath the Locataglia rail bridge, which
+
+54
+00:04:38,400 --> 00:04:43,120
+I use to walk home from school every day, had to be lowered to facilitate the transport
+
+55
+00:04:43,120 --> 00:04:48,040
+of the blades from the nearby docks. It takes years to assess the benefit of new
+
+56
+00:04:48,040 --> 00:04:53,360
+energy technologies like this, but as wind turbines get bigger and more expensive, direct
+
+57
+00:04:53,360 --> 00:04:57,960
+drive systems become more attractive. The next challenge is getting the electricity
+
+58
+00:04:57,960 --> 00:05:02,480
+created inside these generators to match the grid frequency when the speed of the
+
+59
+00:05:02,480 --> 00:05:08,440
+wind constantly changes. The frequency of current created by permanent magnet generators
+
+60
+00:05:08,440 --> 00:05:13,520
+matches the speed of the shaft. If we wanted the generator to output the US standard
+
+61
+00:05:13,960 --> 00:05:20,840
+we could design a rotor to rotate 1800 times per minute. With 4 poles, 2 north and 2 south,
+
+62
+00:05:20,840 --> 00:05:27,160
+this will result in 60 cycles per second. This has to be exact. Mismatched frequencies
+
+63
+00:05:27,160 --> 00:05:32,600
+will lead to chaos on the grid, bringing the whole system down. Managing grid frequency is
+
+64
+00:05:32,600 --> 00:05:39,440
+a 24-7 job. In the UK, grid operators had to watch a popular TV show themselves so they
+
+65
+00:05:39,440 --> 00:05:44,880
+could bring pumped hydro stations online because a huge portion of the population went to turn
+
+66
+00:05:44,880 --> 00:05:50,560
+on kettles to make tea during the ad breaks. This increased the load on the grid and without
+
+67
+00:05:50,560 --> 00:05:55,900
+a matching increase in supply the frequency would have dropped. The grid is very sensitive
+
+68
+00:05:55,900 --> 00:06:01,480
+to these shifts. A small 1Hz change can bring a lot of destruction.
+
+69
+00:06:01,480 --> 00:06:08,200
+During the 2021 freeze in Texas the grid fell incredibly close to 59Hz. It was teetering
+
+70
+00:06:08,320 --> 00:06:13,240
+on the edge of a full scale blackout that would have lasted for months. Many people
+
+71
+00:06:13,240 --> 00:06:18,600
+solely blamed wind turbines not running for causing this issue, but they were only partly
+
+72
+00:06:18,600 --> 00:06:23,940
+to blame as the natural gas stations also failed. While the Texas grid also refuses
+
+73
+00:06:23,940 --> 00:06:30,000
+to connect to the wider North American grid to avoid federal regulations. Rather oddly
+
+74
+00:06:30,000 --> 00:06:35,920
+Texas is also an isolated power grid that has a large percentage of wind energy.
+
+75
+00:06:35,920 --> 00:06:40,920
+The problem with wind energy is that it is incapable of raising the grid frequency
+
+76
+00:06:40,920 --> 00:06:46,920
+if it drops. Wind turbines are non-synchronous and increasing the percentage of wind energy
+
+77
+00:06:46,920 --> 00:06:52,920
+on the grid requires additional infrastructure to maintain a stable grid. To understand
+
+78
+00:06:52,920 --> 00:06:57,200
+what non-synchronous means we need to dive into the engineering of wind turbines
+
+79
+00:06:57,200 --> 00:06:58,720
+once again.
+
+80
+00:06:58,720 --> 00:07:02,360
+The first electric wind turbines connected to the grid were designed to spin the
+
+81
+00:07:02,360 --> 00:07:08,840
+generator shaft at exactly 1,800 RPM. The prevailing winds dictated the size and shape
+
+82
+00:07:08,840 --> 00:07:13,800
+of the blades. The aim was to have the tips of the blades move at around 7 times the
+
+83
+00:07:13,800 --> 00:07:18,360
+speed of the prevailing wind. The tips of the blades were designed to stall if
+
+84
+00:07:18,360 --> 00:07:22,920
+the wind speed picked up. This let them have a passive control and keep the blades
+
+85
+00:07:22,920 --> 00:07:27,600
+rotating at a constant speed. While this allowed the wind turbines to be connected
+
+86
+00:07:27,600 --> 00:07:33,200
+straight to the grid, the constant rotational speed did induce large forces onto the blades.
+
+87
+00:07:33,200 --> 00:07:38,000
+Gusts of wind would increase torque rapidly, which was a recipe for fatigue failures in the
+
+88
+00:07:38,000 --> 00:07:43,760
+drive train. So to extract more power, variable speed wind turbines were introduced.
+
+89
+00:07:43,760 --> 00:07:47,840
+Instead of fixed blades that depended on a stall mechanism for control,
+
+90
+00:07:47,840 --> 00:07:51,920
+the blades were attached to the hub with massive bearings that would allow the blades
+
+91
+00:07:51,920 --> 00:07:56,560
+to change their angle of attack. This provided an active method of speed control.
+
+92
+00:07:56,560 --> 00:08:01,280
+But now another problem emerged. The rotor operated at different speeds,
+
+93
+00:08:01,280 --> 00:08:06,800
+and the frequency coming from the generator was variable. A wind turbine like this cannot
+
+94
+00:08:06,800 --> 00:08:12,160
+be connected directly to the grid. To connect a variant frequency generator to the grid,
+
+95
+00:08:12,160 --> 00:08:17,520
+the power has to be passed through two inverters. The first converts the varying AC
+
+96
+00:08:17,520 --> 00:08:23,600
+to DC using a rectifier. Then the second converter takes the DC current and converts it
+
+97
+00:08:23,600 --> 00:08:28,480
+back to AC at the correct frequency. This is done with electronic switches
+
+98
+00:08:28,480 --> 00:08:32,480
+that rapidly turn on and off to create the oscillating wave.
+
+99
+00:08:32,480 --> 00:08:37,360
+We lose some power in this process, but the larger issue for the grid as a whole
+
+100
+00:08:37,360 --> 00:08:40,720
+is that this removes the benefit of the wind turbine's inertia.
+
+101
+00:08:40,720 --> 00:08:46,000
+Slowing something heavy like a train is difficult because it has a lot of inertia.
+
+102
+00:08:46,000 --> 00:08:51,200
+Power grids have inertia too. Huge rotating steam turbines connected directly to the grid
+
+103
+00:08:51,280 --> 00:08:54,880
+are like these trains. They can't be slowed down easily.
+
+104
+00:08:54,880 --> 00:09:00,160
+So a grid with lots of large turbines like nuclear power and coal power turbines can
+
+105
+00:09:00,160 --> 00:09:05,840
+handle a large load suddenly appearing and won't experience a sudden drop in grid frequency.
+
+106
+00:09:05,840 --> 00:09:10,800
+This helps smooth out sudden increases in demand on the grid and gives grid operators
+
+107
+00:09:10,800 --> 00:09:16,800
+more time to bring on new power sources. Wind turbines of course have inertia. They are
+
+108
+00:09:16,800 --> 00:09:22,240
+large rotating masses, but those inverters mean their masses aren't connected directly to the
+
+109
+00:09:22,240 --> 00:09:28,560
+grid, and so their inertia can't help stabilise the grid. Solar panels suffer from the same
+
+110
+00:09:28,560 --> 00:09:34,480
+problem, but they couldn't add inertia either way as they don't move. This is an issue for
+
+111
+00:09:34,480 --> 00:09:39,440
+renewables that can become a critical vulnerability when politicians push to increase
+
+112
+00:09:39,440 --> 00:09:44,240
+the percentage of renewables onto a grid without considering the impacts it can have
+
+113
+00:09:44,240 --> 00:09:50,000
+on grid stability. Additional infrastructure is needed to manage this problem, especially
+
+114
+00:09:50,000 --> 00:09:56,560
+as older energy sources that do provide inertia begin to shut down, like coal power plants.
+
+115
+00:09:56,560 --> 00:09:59,600
+But Ireland had a creative solution to this problem.
+
+116
+00:10:00,240 --> 00:10:07,760
+In 2023 the world's largest flywheel, a 120 tonne steel shaft that rotates 3,000 times
+
+117
+00:10:07,760 --> 00:10:13,440
+per minute was installed in the location of a former coal power plant, a location that already
+
+118
+00:10:13,440 --> 00:10:18,560
+had all the grid infrastructure needed to connect to the grid. This flywheel takes
+
+119
+00:10:18,560 --> 00:10:24,240
+about 20 minutes to get up to speed using grid power, but it is kept rotating constantly
+
+120
+00:10:24,240 --> 00:10:30,240
+inside a vacuum to minimise power lost to friction. When needed it can instantly provide
+
+121
+00:10:30,240 --> 00:10:36,320
+power at the exact 50 hertz required by the grid. This flywheel provides the inertia needed
+
+122
+00:10:36,320 --> 00:10:41,920
+to keep the grid stable, but it's estimated that Ireland will need 5 more of these flywheels
+
+123
+00:10:42,000 --> 00:10:46,000
+to reach its climate goals with increasing amounts of wind energy.
+
+124
+00:10:46,000 --> 00:10:51,280
+But they aren't designed for long term energy storage, they are purely designed for grid
+
+125
+00:10:51,280 --> 00:10:57,280
+frequency regulation. Ireland's next problem is more difficult to overcome. It's an isolated
+
+126
+00:10:57,280 --> 00:11:02,720
+island with few interconnections. Connecting to other energy grids and trading energy
+
+127
+00:11:02,720 --> 00:11:08,800
+is one of the best ways to stabilise a grid. Larger grids are just inherently more stable.
+
+128
+00:11:08,800 --> 00:11:13,920
+In an ideal world Ireland could sell wind energy to France when winds are high,
+
+129
+00:11:13,920 --> 00:11:19,600
+and buy nuclear energy when they are low. Instead, right now Ireland needs to have
+
+130
+00:11:19,600 --> 00:11:24,400
+redundancy in its grid, with enough natural gas power available to ramp up
+
+131
+00:11:24,400 --> 00:11:29,600
+when wind energy is forecasted to drop. Currently Ireland has two interconnections
+
+132
+00:11:29,600 --> 00:11:34,320
+with Great Britain, but none to mainland Europe. That is hopefully about to change
+
+133
+00:11:34,320 --> 00:11:39,680
+with the 700 MW interconnection currently planned with France. With Ireland's average
+
+134
+00:11:39,680 --> 00:11:46,240
+demand at 4000 MW, this interconnection can provide 17.5% of the country's power needs
+
+135
+00:11:46,240 --> 00:11:52,240
+when wind is low, or sell that wind to France when it is high. This allows Ireland to remove
+
+136
+00:11:52,240 --> 00:11:57,200
+some of that redundancy from its grid, while making it worthwhile to invest in more wind
+
+137
+00:11:57,200 --> 00:12:02,800
+power as the excess now has somewhere to go. The final piece of the puzzle is to develop
+
+138
+00:12:02,800 --> 00:12:08,640
+long term energy storage infrastructure. Ireland now has 1 GWh of energy storage,
+
+139
+00:12:08,640 --> 00:12:13,600
+but this isn't anywhere close to the amount needed. Ireland's government has plans to
+
+140
+00:12:13,600 --> 00:12:19,440
+develop a hydrogen fuel economy for longer term storage and energy exports. In the
+
+141
+00:12:19,440 --> 00:12:24,560
+National Hydrogen Plan they set up a pathway to become Europe's main producer of green
+
+142
+00:12:24,560 --> 00:12:29,840
+hydrogen, both for home use and for exports. With Ireland's abundance of fresh water,
+
+143
+00:12:29,840 --> 00:12:35,360
+thanks to our absolutely miserable weather, and our prime location along world shipping routes,
+
+144
+00:12:35,360 --> 00:12:40,400
+and being a hub for the third largest airline in the world, Ireland is very well positioned
+
+145
+00:12:40,400 --> 00:12:46,240
+to develop a hydrogen economy. These transport methods aren't easily decarbonised, and will
+
+146
+00:12:46,240 --> 00:12:51,520
+need some form of renewably sourced synthetic fuel which hydrogen will be needed for, whether
+
+147
+00:12:51,520 --> 00:12:57,440
+that's hydrogen itself, ammonia, or synthetic hydrocarbons. Synthetic hydrocarbons can be
+
+148
+00:12:57,440 --> 00:13:03,120
+created using hydrogen and carbon dioxide captured from the air. Ireland's winning combination
+
+149
+00:13:03,120 --> 00:13:09,280
+of cheap renewable energy, abundant fresh water, and its strategically advantageous location
+
+150
+00:13:09,280 --> 00:13:13,360
+positions it well for this future renewable energy economy.
+
+151
+00:13:13,360 --> 00:13:18,480
+Ireland plans to begin the project by generating hydrogen with electrolysis with wind energy
+
+152
+00:13:18,480 --> 00:13:24,720
+that has been shut off due to oversupply. It's basically free energy. As the market matures,
+
+153
+00:13:24,720 --> 00:13:30,080
+phase two of the plan is to finally begin tapping into Ireland's vast offshore wind potential
+
+154
+00:13:30,080 --> 00:13:37,120
+exclusively for hydrogen production, with the lofty goal of 39 TWh of production by 2050
+
+155
+00:13:37,120 --> 00:13:41,760
+for use in energy storage, fuel for transportation, and for industrial heating.
+
+156
+00:13:42,400 --> 00:13:49,200
+Ireland is legally bound by EU law to achieve net zero emissions by 2050, but even without
+
+157
+00:13:49,200 --> 00:13:54,800
+these lofty expectations, it's in Ireland's best interest to develop these technologies.
+
+158
+00:13:55,360 --> 00:13:59,520
+Ireland has some of the most expensive electricity prices in Europe due to its
+
+159
+00:13:59,520 --> 00:14:04,080
+reliance on fossil fuel imports, which increased in price drastically due to the
+
+160
+00:14:04,080 --> 00:14:09,360
+war in Ukraine. Making this transition won't be easy, and there are many challenges to
+
+161
+00:14:09,360 --> 00:14:14,000
+overcome, but Ireland has the potential to not only become more energy secure,
+
+162
+00:14:14,080 --> 00:14:20,160
+but has the potential to develop its economy massively. Wind is a valuable resource by itself,
+
+163
+00:14:20,160 --> 00:14:23,360
+but in combination with its abundance of fresh water,
+
+164
+00:14:23,360 --> 00:14:26,880
+it could become one of the most energy rich countries in the world.
+
+165
+00:14:27,760 --> 00:14:33,040
+Energy commodity trading has always been a big business, but the nature of that business is
+
+166
+00:14:33,040 --> 00:14:38,800
+changing from physical goods like barrels of oil to less tangible assets like electrons
+
+167
+00:14:38,880 --> 00:14:44,720
+stored in batteries. There is a rising business sector of private battery storage units that
+
+168
+00:14:44,720 --> 00:14:50,160
+buy electricity when it's cheap, like when wind is high, and sell it when it's expensive.
+
+169
+00:14:50,160 --> 00:14:55,760
+This business depends on algorithms that sort through data on the weather and power consumption
+
+170
+00:14:55,760 --> 00:15:00,880
+to optimise when they buy and sell. It's essentially commodity day trading.
+
+171
+00:15:00,880 --> 00:15:05,360
+This is just one of many jobs in the marketplace that need people with knowledge
+
+172
+00:15:05,360 --> 00:15:11,760
+of programming, data analytics and algorithms, all of which you can learn about on brilliant.org.
+
+173
+00:15:11,760 --> 00:15:16,640
+Before I tell you everything I love about Brilliant, you can try it for free yourself
+
+174
+00:15:16,640 --> 00:15:21,840
+and click off this video right now. Just go to brilliant.org forward slash real engineering
+
+175
+00:15:21,840 --> 00:15:26,080
+or click the link in the description to get a full 30 days for free.
+
+176
+00:15:26,080 --> 00:15:30,560
+Brilliant.org have courses on python if you want to learn one of the most versatile
+
+177
+00:15:30,880 --> 00:15:35,680
+programming languages. Or you can deep dive into perhaps the biggest talking point in
+
+178
+00:15:35,680 --> 00:15:40,800
+technology lately with Brilliant's course on large language models, which will teach
+
+179
+00:15:40,800 --> 00:15:45,920
+you how they build vocabulary and learn how they are tuned for specific tasks.
+
+180
+00:15:45,920 --> 00:15:50,240
+Or maybe you're a parent with a kid that you want to help with math homework,
+
+181
+00:15:50,240 --> 00:15:54,640
+but it's been 20 years since you did any differentiation or integration.
+
+182
+00:15:54,640 --> 00:15:59,120
+You remember the basic rules and just need a quick and easy way to brush up.
+
+183
+00:15:59,360 --> 00:16:02,240
+Brilliant.org is the perfect place to do that.
+
+184
+00:16:02,240 --> 00:16:06,640
+There are so many useful applications to the things you can learn on Brilliant.
+
+185
+00:16:06,640 --> 00:16:11,440
+I wanted to download my YouTube analytics data to try and find some meaningful trends
+
+186
+00:16:11,440 --> 00:16:15,280
+to make better business decisions, and Brilliant's data analysis and
+
+187
+00:16:15,280 --> 00:16:18,480
+probability course were perfect to get me going.
+
+188
+00:16:18,480 --> 00:16:23,360
+To try everything Brilliant has to offer for free for a full 30 days,
+
+189
+00:16:23,440 --> 00:16:29,280
+visit brilliant.org forward slash real engineering or click on the link in the description.
+
+190
+00:16:29,280 --> 00:16:39,120
+You'll also get 20% off an annual premium subscription.
+

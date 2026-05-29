@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:12,000
+Renewable energy is a term used to describe a group of energy technologies derived from sources that do not deplete or that can be replenished within a human's lifetime.
+
+2
+00:00:12,000 --> 00:00:23,000
+The most common renewable energy sources are solar, which harnesses the sun for energy, wind, which utilizes the motion of wind to create electricity,
+
+3
+00:00:23,000 --> 00:00:35,000
+hydropower, which uses moving water to generate power, biomass, which refers to a large group of technologies that use living or recently living organisms and waste to create energy,
+
+4
+00:00:35,000 --> 00:00:45,000
+tidal, tidal uses the rise and fall of the tides to create electricity, geothermal, which uses the internal heat from the earth for energy.
+
+5
+00:00:45,000 --> 00:00:51,000
+Nuclear energy is not considered a renewable energy source. It is considered an alternative energy source.
+
+6
+00:00:51,000 --> 00:00:59,000
+While renewable energy accounts for a minority share of the world's energy supply, it is also the fastest growing energy supply on the planet.
+
+7
+00:00:59,000 --> 00:01:08,000
+Renewable energy is sought after because it is a clean source of energy, meaning that it does not directly produce greenhouse gas emissions or air pollutants.
+
+8
+00:01:08,000 --> 00:01:19,000
+While renewable energy sources are better for the environment, they also face several challenges, the main ones being low efficiencies, high capital costs, and intermittency.
+
+9
+00:01:19,000 --> 00:01:21,000
+That's renewable energy.
+

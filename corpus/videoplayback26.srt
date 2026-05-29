@@ -1,0 +1,536 @@
+1
+00:00:00,000 --> 00:00:01,920
+7 Types of Renewable Energy
+
+2
+00:00:04,080 --> 00:00:05,120
+1. Solar
+
+3
+00:00:07,360 --> 00:00:12,560
+Solar energy is derived by capturing radiant energy from sunlight and converting it into heat,
+
+4
+00:00:12,560 --> 00:00:18,720
+electricity, or hot water. Photovoltaic PV systems can convert direct sunlight into
+
+5
+00:00:18,720 --> 00:00:22,160
+electricity through the use of solar cells. Benefits
+
+6
+00:00:22,720 --> 00:00:26,960
+One of the benefits of solar energy is that sunlight is functionally endless.
+
+7
+00:00:26,960 --> 00:00:31,600
+With the technology to harvest it, there is a limitless supply of solar energy, meaning it
+
+8
+00:00:31,600 --> 00:00:37,600
+could render fossil fuels obsolete. Relying on solar energy rather than fossil fuels also helps
+
+9
+00:00:37,600 --> 00:00:42,640
+us improve public health and environmental conditions. In the long term, solar energy
+
+10
+00:00:42,640 --> 00:00:47,200
+could also eliminate energy costs, and in the short term, reduce your energy bills.
+
+11
+00:00:47,760 --> 00:00:52,640
+Many federal, local, state, and federal governments also incentivize the investment
+
+12
+00:00:52,640 --> 00:00:55,680
+in solar energy by providing rebates or tax credits.
+
+13
+00:00:56,240 --> 00:00:57,440
+Current Limitations
+
+14
+00:00:58,000 --> 00:01:02,480
+Although solar energy will save you money in the long run, it tends to be a significant
+
+15
+00:01:02,480 --> 00:01:07,760
+upfront cost and is an unrealistic expenses for most households. For personal homes,
+
+16
+00:01:07,760 --> 00:01:12,400
+homeowners also need to have the ample sunlight and space to arrange their solar panels,
+
+17
+00:01:12,400 --> 00:01:16,320
+which limits who can realistically adopt this technology at the individual level.
+
+18
+00:01:16,960 --> 00:01:17,840
+2. Wind
+
+19
+00:01:18,720 --> 00:01:24,560
+Wind farms capture the energy of wind flow by using turbines and converting it into
+
+20
+00:01:24,560 --> 00:01:30,080
+electricity. There are several forms of systems used to convert wind energy and each vary.
+
+21
+00:01:30,080 --> 00:01:34,880
+Commercial-grade wind-powered generating systems can power many different organizations,
+
+22
+00:01:34,880 --> 00:01:40,000
+while single wind turbines are used to help supplement pre-existing energy organizations.
+
+23
+00:01:40,000 --> 00:01:45,280
+Another form is utility-scale wind farms, which are purchased by contract or wholesale.
+
+24
+00:01:45,360 --> 00:01:50,160
+Technically, wind energy is a form of solar energy. The phenomenon we call
+
+25
+00:01:50,160 --> 00:01:55,040
+wind is caused by the differences in temperature in the atmosphere combined with the rotation of
+
+26
+00:01:55,040 --> 00:01:57,920
+Earth and the geography of the planet. Benefits
+
+27
+00:01:58,480 --> 00:02:02,320
+Wind energy is a clean energy source, which means that it doesn't pollute the
+
+28
+00:02:02,320 --> 00:02:07,040
+air like other forms of energy. Wind energy doesn't produce carbon dioxide,
+
+29
+00:02:07,040 --> 00:02:11,600
+or release any harmful products that can cause environmental degradation or negatively
+
+30
+00:02:11,600 --> 00:02:15,840
+affect human health like smog, acid rain, or other heat-trapping gases.
+
+31
+00:02:15,840 --> 00:02:17,520
+2. Investment in wind energy
+
+32
+00:02:17,520 --> 00:02:21,440
+Technology can also open up new avenues for jobs and job training,
+
+33
+00:02:21,440 --> 00:02:25,600
+as the turbines on farms need to be serviced and maintained to keep running.
+
+34
+00:02:25,600 --> 00:02:26,720
+Current Limitations
+
+35
+00:02:27,360 --> 00:02:31,920
+Since wind farms tend to be built in rural or remote areas, they are usually far from
+
+36
+00:02:31,920 --> 00:02:36,880
+bustling cities where the electricity is needed most. Wind energy must be transported
+
+37
+00:02:36,880 --> 00:02:42,320
+via transition lines, leading to higher costs. Although wind turbines produce very little
+
+38
+00:02:42,320 --> 00:02:47,200
+pollution, some cities oppose them since they dominate skylines and generate noise.
+
+39
+00:02:47,200 --> 00:02:50,480
+Wind turbines also threaten local wildlife like birds,
+
+40
+00:02:50,480 --> 00:02:54,000
+which are sometimes killed by striking the arms of the turbine while flying.
+
+41
+00:02:54,560 --> 00:02:56,160
+3. Hydroelectric
+
+42
+00:02:58,320 --> 00:03:02,480
+Dams are what people most associate when it comes to hydroelectric power.
+
+43
+00:03:02,560 --> 00:03:05,920
+Water flows through the dam's turbines to produce electricity,
+
+44
+00:03:05,920 --> 00:03:10,560
+known as pumped storage hydropower. Run-of-river hydropower uses a channel
+
+45
+00:03:10,560 --> 00:03:13,200
+to funnel water through rather than powering it through a dam.
+
+46
+00:03:13,760 --> 00:03:14,320
+Benefits
+
+47
+00:03:14,960 --> 00:03:20,320
+Hydroelectric power is very versatile and can be generated using both large-scale projects,
+
+48
+00:03:20,320 --> 00:03:24,320
+like the Hoover Dam, and small-scale projects like underwater turbines and
+
+49
+00:03:24,320 --> 00:03:29,120
+lower dams on small rivers and streams. Hydroelectric power does not generate
+
+50
+00:03:29,120 --> 00:03:33,360
+pollution, and therefore is a much more environmentally friendly energy option for
+
+51
+00:03:33,360 --> 00:03:35,840
+our environment. Current limitations
+
+52
+00:03:36,480 --> 00:03:41,200
+Most U.S. hydroelectricity facilities use more energy than they are able to produce for
+
+53
+00:03:41,200 --> 00:03:45,760
+consumption. The storage systems may need to use fossil fuel to pump water.
+
+54
+00:03:45,760 --> 00:03:50,080
+3. Although hydroelectric power does not pollute the air, it disrupts waterways
+
+55
+00:03:50,080 --> 00:03:54,480
+and negatively affects the animals that live in them, changing water levels, currents,
+
+56
+00:03:54,480 --> 00:03:58,080
+and migration paths for many fish and other freshwater ecosystems.
+
+57
+00:03:58,720 --> 00:04:00,080
+4. Geothermal
+
+58
+00:04:02,240 --> 00:04:05,600
+Geothermal heat is heat that is trapped beneath the Earth's crust from the
+
+59
+00:04:05,600 --> 00:04:10,400
+formation of the Earth 4.5 billion years ago and from radioactive decay.
+
+60
+00:04:10,400 --> 00:04:14,320
+Sometimes large amounts of this heat escapes naturally, but all at once,
+
+61
+00:04:14,320 --> 00:04:18,880
+resulting in familiar occurrences, such as volcanic eruptions and geysers.
+
+62
+00:04:18,880 --> 00:04:22,800
+This heat can be captured and used to produce geothermal energy by using
+
+63
+00:04:22,800 --> 00:04:25,920
+steam that comes from the heated water pumping below the surface,
+
+64
+00:04:25,920 --> 00:04:29,040
+which then rises to the top and can be used to operate a turbine.
+
+65
+00:04:29,680 --> 00:04:30,320
+Benefits
+
+66
+00:04:30,960 --> 00:04:35,440
+Geothermal energy is not as common as other types of renewable energy sources,
+
+67
+00:04:35,440 --> 00:04:38,640
+but it has a significant potential for energy supply.
+
+68
+00:04:38,640 --> 00:04:42,800
+Since it can be built underground, it leaves very little footprint on land.
+
+69
+00:04:42,800 --> 00:04:47,440
+Geothermal energy is naturally replenished and therefore does not run a risk of depleting
+
+70
+00:04:47,440 --> 00:04:50,400
+on a human time scale. Current limitations
+
+71
+00:04:51,040 --> 00:04:55,760
+Cost plays a major factor when it comes to disadvantages of geothermal energy.
+
+72
+00:04:55,840 --> 00:04:59,840
+Not only is it costly to build the infrastructure, but another major concern
+
+73
+00:04:59,840 --> 00:05:03,120
+is its vulnerability to earthquakes in certain regions of the world.
+
+74
+00:05:03,760 --> 00:05:04,720
+5. Ocean
+
+75
+00:05:06,800 --> 00:05:10,800
+The ocean can produce two types of energy, thermal and mechanical.
+
+76
+00:05:10,800 --> 00:05:15,440
+Ocean thermal energy relies on warm water surface temperatures to generate energy
+
+77
+00:05:15,440 --> 00:05:20,080
+through a variety of different systems. Ocean mechanical energy uses the ebbs and
+
+78
+00:05:20,080 --> 00:05:24,320
+flows of the tides to generate energy, which is created by the Earth's rotation
+
+79
+00:05:24,320 --> 00:05:25,440
+and gravity from the Moon.
+
+80
+00:05:26,000 --> 00:05:26,640
+Benefits
+
+81
+00:05:27,200 --> 00:05:31,680
+Unlike other forms of renewable energy, wave energy is predictable and it's easy
+
+82
+00:05:31,680 --> 00:05:36,320
+to estimate the amount of energy that will be produced. Instead of relying on varying
+
+83
+00:05:36,320 --> 00:05:40,560
+factors, such as sun and wind, wave energy is much more consistent.
+
+84
+00:05:40,560 --> 00:05:44,720
+This type of renewable energy is also abundant, the most populated cities
+
+85
+00:05:44,720 --> 00:05:48,480
+tend to be near oceans and harbors, making it easier to harness this energy
+
+86
+00:05:48,480 --> 00:05:52,080
+for the local population. The potential of wave energy is an
+
+87
+00:05:52,080 --> 00:05:56,000
+astounding as yet untapped energy resource with an estimated ability to
+
+88
+00:05:56,000 --> 00:06:03,040
+produce 2,640 TWh per year. Just 1 TWh per year of energy can power around
+
+89
+00:06:03,040 --> 00:06:08,400
+93,850 average US homes with power annually, or about twice than the
+
+90
+00:06:08,400 --> 00:06:11,280
+number of homes that currently exist in the US at present.
+
+91
+00:06:11,920 --> 00:06:13,040
+Current limitations
+
+92
+00:06:13,680 --> 00:06:17,520
+Those who live near the ocean definitely benefit from wave energy, but those who
+
+93
+00:06:17,520 --> 00:06:21,120
+live in landlocked states won't have ready access to this energy.
+
+94
+00:06:21,120 --> 00:06:25,120
+Another disadvantage to ocean energy is that it can disturb the ocean's many
+
+95
+00:06:25,120 --> 00:06:29,120
+delicate ecosystems. Although it is a very clean source of energy,
+
+96
+00:06:29,120 --> 00:06:33,120
+large machinery needs to be built nearby to help capture this form energy,
+
+97
+00:06:33,120 --> 00:06:37,440
+which can cause disruptions to the ocean floor and the sea life that habitats it.
+
+98
+00:06:37,440 --> 00:06:40,880
+Another factor to consider is weather. When rough weather occurs it
+
+99
+00:06:40,880 --> 00:06:44,880
+changes the consistency of the waves, thus producing lower energy output
+
+100
+00:06:44,880 --> 00:06:47,360
+when compared to normal waves without stormy weather.
+
+101
+00:06:48,000 --> 00:06:49,280
+6. Hydrogen
+
+102
+00:06:51,360 --> 00:06:55,280
+Hydrogen needs to be combined with other elements, such as oxygen to make
+
+103
+00:06:55,280 --> 00:06:58,560
+water as it does not occur naturally as a gas on its own.
+
+104
+00:06:58,560 --> 00:07:02,240
+When hydrogen is separated from another element it can be used for both
+
+105
+00:07:02,240 --> 00:07:04,560
+fuel and electricity. Benefits
+
+106
+00:07:05,200 --> 00:07:08,720
+Hydrogen can be used as a clean burning fuel, which leads to less
+
+107
+00:07:08,720 --> 00:07:12,720
+pollution and a cleaner environment. It can also be used for fuel cells
+
+108
+00:07:12,720 --> 00:07:16,080
+which are similar to batteries and can be used for powering an electric
+
+109
+00:07:16,080 --> 00:07:18,160
+motor. Current limitations
+
+110
+00:07:18,800 --> 00:07:22,400
+Since hydrogen needs energy to be produced, it is inefficient when it
+
+111
+00:07:22,400 --> 00:07:23,760
+comes to preventing pollution.
+
+112
+00:07:24,400 --> 00:07:25,760
+7. Biomass
+
+113
+00:07:27,920 --> 00:07:32,560
+Bioenergy is a renewable energy derived from biomass. Biomass is
+
+114
+00:07:32,560 --> 00:07:35,520
+organic matter that comes from recently living plants and
+
+115
+00:07:35,520 --> 00:07:39,760
+organisms. Using wood in your fireplace is an example of biomass
+
+116
+00:07:39,760 --> 00:07:43,600
+that most people are familiar with. There are various methods used to
+
+117
+00:07:43,600 --> 00:07:47,120
+generate energy through the use of biomass. This can be done by
+
+118
+00:07:47,120 --> 00:07:50,800
+burning biomass, or harnessing methane gas which is produced by the
+
+119
+00:07:50,800 --> 00:07:54,880
+natural decomposition of organic materials in ponds or even landfills.
+
+120
+00:07:55,520 --> 00:07:56,080
+Benefits
+
+121
+00:07:56,640 --> 00:08:00,560
+The use of biomass in energy production creates carbon dioxide
+
+122
+00:08:00,560 --> 00:08:03,920
+that is put into the air, but the regeneration of plants consumes
+
+123
+00:08:03,920 --> 00:08:07,040
+the same amount of carbon dioxide, which is said to create a
+
+124
+00:08:07,040 --> 00:08:10,480
+balanced atmosphere. Biomass can be used in a number of
+
+125
+00:08:10,480 --> 00:08:14,000
+different ways in our daily lives, not only for personal use,
+
+126
+00:08:14,000 --> 00:08:18,640
+but businesses as well. In 2017, energy from biomass made up
+
+127
+00:08:18,640 --> 00:08:21,680
+about 5% of the total energy used in the U.S.
+
+128
+00:08:22,480 --> 00:08:26,160
+This energy came from wood, biofuels like ethanol, and energy
+
+129
+00:08:26,160 --> 00:08:29,280
+generated from methane captured from landfills or by burning
+
+130
+00:08:29,280 --> 00:08:30,240
+municipal waste.
+
+131
+00:08:30,800 --> 00:08:32,000
+Current limitations
+
+132
+00:08:32,560 --> 00:08:36,160
+Although new plants need carbon dioxide to grow, plants take
+
+133
+00:08:36,160 --> 00:08:39,920
+time to grow. We also don't yet have widespread technology that
+
+134
+00:08:39,920 --> 00:08:42,160
+can use biomass in lieu of fossil fuels.
+

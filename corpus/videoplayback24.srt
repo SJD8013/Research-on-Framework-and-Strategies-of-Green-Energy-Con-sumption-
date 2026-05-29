@@ -1,0 +1,780 @@
+1
+00:00:00,480 --> 00:00:05,600
+Every crashing wave delivers a pulse of power. Add them all up and the ocean carries more energy
+
+2
+00:00:05,600 --> 00:00:11,440
+than the roughly 30,000 terawatt hours of electricity that was generated globally in 2023.
+
+3
+00:00:11,440 --> 00:00:17,040
+But for decades, wave power has been a sea of broken dreams, sunk prototypes, busted budgets,
+
+4
+00:00:17,040 --> 00:00:23,440
+and forgotten startups. Until now. In 2023, buoys from a Swedish company called Core Power
+
+5
+00:00:23,440 --> 00:00:28,560
+survived record-breaking 60-foot waves and kept sending clean power to the grid. They don't
+
+6
+00:00:28,560 --> 00:00:33,760
+just ride the waves, they tune into them, using smart engineering to amplify their motion and
+
+7
+00:00:33,760 --> 00:00:39,280
+squeeze out more energy from every swell. With cost plunging and the first full wave farms on the
+
+8
+00:00:39,280 --> 00:00:44,480
+horizon, a decades-old dream might finally be about to break through. So the question is,
+
+9
+00:00:44,480 --> 00:00:48,560
+is wave energy finally ready for prime time, or will it just be another shipwreck
+
+10
+00:00:48,560 --> 00:00:52,720
+in the history of clean power? I'm Matt Ferrell. Welcome to Undecided.
+
+11
+00:00:53,280 --> 00:00:57,280
+This video is brought to you by Ground News.
+
+12
+00:00:57,920 --> 00:01:03,200
+2024 marked a milestone in global electricity. For the first time, more than 30% came from
+
+13
+00:01:03,200 --> 00:01:08,400
+renewables like hydropower, solar, and wind. We've harnessed the power of the sun, skies,
+
+14
+00:01:08,400 --> 00:01:13,520
+and rivers, but the ocean's immense energy remains largely untapped. According to the U.S.
+
+15
+00:01:13,520 --> 00:01:18,400
+National Renewable Energy Laboratory, or NREL, wave energy converters, or WECs, installed
+
+16
+00:01:18,400 --> 00:01:25,120
+within 10 miles of the U.S. coastline could generate 770 TWh annually. That's enough to
+
+17
+00:01:25,120 --> 00:01:31,600
+power 71 million homes and cover 18% of the country's electricity needs as of 2023. Go further
+
+18
+00:01:31,600 --> 00:01:36,240
+offshore, and wave energy could potentially supply up to a third of U.S. demand.
+
+19
+00:01:36,240 --> 00:01:40,560
+So why aren't we doing it? Well, it turns out we've been trying, for decades,
+
+20
+00:01:40,560 --> 00:01:44,720
+and have a trail of sunken costs to prove it. Ocean Links, for example, lost two
+
+21
+00:01:44,720 --> 00:01:49,360
+floating generators off the coast of Australia. Then there's Palamas, the Sea Snake WEC,
+
+22
+00:01:49,360 --> 00:01:54,160
+that launched the world's first wave farm in Portugal and folded during the 2008 financial
+
+23
+00:01:54,160 --> 00:01:59,040
+crash. Newer concepts like Eel Energy's undulating membrane show promise, but most
+
+24
+00:01:59,040 --> 00:02:03,920
+never make it past the small-scale testing. In the choppy waters of R&D, funding gaps
+
+25
+00:02:03,920 --> 00:02:08,320
+have scuttled more projects than storms ever did. Part of the challenge is that
+
+26
+00:02:08,320 --> 00:02:13,200
+wave motion isn't the steady push of wind, rivers, or even tides. You can't just stick
+
+27
+00:02:13,200 --> 00:02:17,680
+a turbine in the water and let spinning blades do the work. Throw a rubber duck or a floating
+
+28
+00:02:17,680 --> 00:02:23,520
+WEC into a wave and it follows a looping path, rising and surging forward with the crest,
+
+29
+00:02:23,520 --> 00:02:27,360
+then sinking and drifting back with the trough. After decades of research,
+
+30
+00:02:27,360 --> 00:02:32,480
+we still don't have a single go-to design that can reliably turn those water loop-de-loops
+
+31
+00:02:32,480 --> 00:02:37,120
+into electricity. Whatever design wins out will need to handle more than just the open sea.
+
+32
+00:02:37,120 --> 00:02:41,920
+It has to ride out shifting wave heights in periods that survive violent winter storms
+
+33
+00:02:42,000 --> 00:02:47,760
+and endure decades in harsh corrosive marine environments. Testing that design takes permits,
+
+34
+00:02:47,760 --> 00:02:52,960
+subsea electric cables, and yes, money, money, and more money.
+
+35
+00:02:52,960 --> 00:02:57,040
+But once a viable solution is locked in, the potential to deliver clean energy in a
+
+36
+00:02:57,040 --> 00:03:02,240
+world of surging electricity demand is too good to ignore. Wave energy shines where other
+
+37
+00:03:02,240 --> 00:03:06,560
+renewables fall short. According to Stanford researchers, offshore wind in California can
+
+38
+00:03:06,640 --> 00:03:13,280
+stall for around 1,000 hours a year, but the ocean only goes still for 200. Combine wind and
+
+39
+00:03:13,280 --> 00:03:18,240
+wave and that downtime shrinks to just 100 hours annually. Waves also make a great
+
+40
+00:03:18,240 --> 00:03:24,000
+companion to solar. Not just because they roll in 24-7, but because they peak in winter,
+
+41
+00:03:24,000 --> 00:03:29,200
+when the sun is low and solar generation drops. Along the US west coast, wave energy in
+
+42
+00:03:29,200 --> 00:03:34,640
+winter is roughly four times higher than in summer. That reliability has real grid-level
+
+43
+00:03:34,640 --> 00:03:38,880
+benefits. Organizations like Australia's Blue Economy Cooperative Research Center
+
+44
+00:03:38,880 --> 00:03:44,480
+argue that wave energy's consistency can ease our reliance on costly, large-scale battery storage
+
+45
+00:03:44,480 --> 00:03:50,080
+by filling the gaps left by wind and solar. If wave and wind power gets cheaper as expected
+
+46
+00:03:50,080 --> 00:03:54,560
+by 2050, pairing them could reduce the total amount of energy we need to generate for a
+
+47
+00:03:54,560 --> 00:04:00,320
+zero-emissions grid in the western US by as much as 17%. There's also a cost-saving
+
+48
+00:04:00,320 --> 00:04:06,640
+kicker. Co-locating wave energy converters with offshore wind farms, one permit, one survey,
+
+49
+00:04:06,640 --> 00:04:11,680
+shared vessels, shared crews, and most importantly, a shared subsea cable,
+
+50
+00:04:11,680 --> 00:04:15,840
+which is one of the priciest parts of getting offshore electricity to shore.
+
+51
+00:04:15,840 --> 00:04:20,960
+Wave Energy Scotland estimates that pairing a 100-megawatt wave farm with a 500-megawatt
+
+52
+00:04:20,960 --> 00:04:26,880
+wind farm could cut the wind project's capital costs by 7% and the wave projects
+
+53
+00:04:26,960 --> 00:04:31,520
+by a whopping 40%. Bundle them together and the total costs drop to 12%
+
+54
+00:04:32,480 --> 00:04:37,360
+just by sharing infrastructure and operations. But what happens when a wave startup finally gets
+
+55
+00:04:37,360 --> 00:04:41,680
+it right? How do you turn a floating 30-foot buoy into a resilient power plant? Well,
+
+56
+00:04:41,680 --> 00:04:45,920
+depending on which headlines you read, you'd think wave energy is either the next big thing
+
+57
+00:04:45,920 --> 00:04:50,000
+or a total boondoggle. And that's where today's sponsor, Ground News, comes in.
+
+58
+00:04:50,000 --> 00:04:54,480
+Created by a former NASA engineer, Ground News gathers news from over 50,000 sources
+
+59
+00:04:54,480 --> 00:04:59,120
+analyzing political bias, credibility, and even financial incentives behind the coverage.
+
+60
+00:04:59,120 --> 00:05:03,760
+A great example is this story about how Trump's tariffs are impacting the stock market and US
+
+61
+00:05:03,760 --> 00:05:08,560
+trading partners. With one click, I can see a summary of political bias, ownership details,
+
+62
+00:05:08,560 --> 00:05:12,880
+and a factuality breakdown of every source that's covering it. For instance, a center
+
+63
+00:05:12,880 --> 00:05:17,120
+leaning source presents it as a straightforward report. It states the purpose and the results
+
+64
+00:05:17,120 --> 00:05:21,120
+without adding judgment. Meanwhile, a left leaning source takes a more critical stance,
+
+65
+00:05:21,120 --> 00:05:25,600
+framing the heavy financial losses. And a right leaning source focuses on the 50 nations that are
+
+66
+00:05:25,600 --> 00:05:29,680
+ready to talk trade. As someone who watches my videos, you probably like digging deeper
+
+67
+00:05:29,680 --> 00:05:33,280
+into the facts to understand the bigger picture. Ground News makes it easy to compare
+
+68
+00:05:33,280 --> 00:05:38,160
+coverage, spot bias, and see the full story. One of my favorite features is the blind spot
+
+69
+00:05:38,160 --> 00:05:42,000
+feed, which reveals stories underreported by one side of the political spectrum.
+
+70
+00:05:42,000 --> 00:05:45,600
+It's helped me to recognize blind spots and see the nuance in different stories.
+
+71
+00:05:45,600 --> 00:05:49,360
+For a limited time, you can get the same plan I use for nearly half the price.
+
+72
+00:05:49,360 --> 00:05:54,960
+Just go to ground.news.undecided or scan the QR code to save 40% off their vantage plan.
+
+73
+00:05:54,960 --> 00:05:59,200
+I only promote bands I trust and I think you'll find Ground News just as valuable as I do.
+
+74
+00:05:59,200 --> 00:06:02,320
+Thanks to Ground News and to all of you for supporting the channel.
+
+75
+00:06:02,320 --> 00:06:05,280
+Now back to what happens when a wave startup gets it right.
+
+76
+00:06:05,280 --> 00:06:08,960
+Another wave energy contender has raced ahead towards commercialization.
+
+77
+00:06:08,960 --> 00:06:13,360
+In 2018, Swedish company Core Power Ocean tested a prototype at the European Marine
+
+78
+00:06:13,360 --> 00:06:18,400
+Energy Center in Scotland. Think of EMEC as Europe's version of PacWave, except it
+
+79
+00:06:18,400 --> 00:06:23,920
+launched way back in 2003, decades earlier. After Brexit, Core Power relocated to mainland
+
+80
+00:06:23,920 --> 00:06:28,480
+Europe, taking over the very site of the failed Portuguese wave farm I mentioned earlier.
+
+81
+00:06:28,480 --> 00:06:33,360
+By 2023, Core Power's latest commercial-scale WEC, rated at 300 kilowatts,
+
+82
+00:06:33,360 --> 00:06:37,600
+was already peaking at 600 kilowatts on the grid. With a few design tweaks,
+
+83
+00:06:37,600 --> 00:06:41,440
+the company now believes a single unit could hit 850 kilowatts.
+
+84
+00:06:41,440 --> 00:06:46,000
+Core Power's 9-meter wide or about 30 feet buoy doesn't spin like a turbine.
+
+85
+00:06:46,000 --> 00:06:51,200
+It bobs and it pulls. What's known as a point absorber design floats on the surface, tethered
+
+86
+00:06:51,200 --> 00:06:56,480
+to the seafloor, by a tension mooring line. As waves roll around it, it moves up, down,
+
+87
+00:06:56,480 --> 00:07:01,200
+and side to side, driving a mechanical system inside the buoy that generates electricity.
+
+88
+00:07:01,200 --> 00:07:05,600
+Well, the clever part? A built-in tension system pulls the buoy downward between the
+
+89
+00:07:05,600 --> 00:07:11,040
+crests, letting it harvest energy not just as it rises, but also as it sinks, squeezing
+
+90
+00:07:11,040 --> 00:07:15,360
+more power from every wave cycle. But the real magic is WaveSpring,
+
+91
+00:07:15,360 --> 00:07:20,640
+a resonance tech developed with NTNU that times the buoy's motion to the rhythm of the sea.
+
+92
+00:07:20,640 --> 00:07:25,680
+Like a trampoline jumper sinking every bounce, WaveSpring boosts energy capture even in small
+
+93
+00:07:25,680 --> 00:07:30,880
+waves. In tests, Core Power's buoy moved nearly 3 meters in 1-meter waves. And now
+
+94
+00:07:30,880 --> 00:07:35,120
+Core Power is adding AI control systems to fine-tune performance in real time.
+
+95
+00:07:35,120 --> 00:07:40,080
+In storms, the system can detune the buoy, making it more transparent to the waves,
+
+96
+00:07:40,080 --> 00:07:43,920
+like how turbines feather their blades to spill wind and survive high gusts.
+
+97
+00:07:44,480 --> 00:07:48,480
+Core Power's buoys faced their ultimate stress test when four winter storms battered its
+
+98
+00:07:48,480 --> 00:07:54,400
+Portuguese test site. One of those storms brought record-breaking waves up to 18.5 meters high.
+
+99
+00:07:54,400 --> 00:07:58,400
+Yes, those were the six-story breakers I mentioned earlier. Not only did the four
+
+100
+00:07:58,400 --> 00:08:02,640
+buoys survive, but they retuned themselves and resumed delivering power to the grid once the
+
+101
+00:08:02,640 --> 00:08:07,120
+storm fronts passed. That's a major win, but there's another kind of test you can't
+
+102
+00:08:07,120 --> 00:08:11,680
+fast-track. The test of time. The ocean is a punishing place for machinery.
+
+103
+00:08:11,680 --> 00:08:15,840
+Salt water corrodes metal, and constant wave motion stresses every moving part.
+
+104
+00:08:15,840 --> 00:08:19,680
+Core Power currently estimates a 20-year lifespan for its buoys, with the potential
+
+105
+00:08:19,680 --> 00:08:24,080
+to stretch that to 25 or maybe even 30 years as the tech matures. That puts it on
+
+106
+00:08:24,080 --> 00:08:28,640
+par with wind and solar, at least on paper. But one big question mark is how well the
+
+107
+00:08:28,640 --> 00:08:33,680
+buoy's seals will hold up. These seals are crucial, keeping sensitive internal systems dry
+
+108
+00:08:33,680 --> 00:08:38,640
+as the buoy moves up and down along its shaft. As you can imagine, that doesn't exactly scream
+
+109
+00:08:38,640 --> 00:08:43,760
+low-maintenance or eco-friendly. Leaking hydraulic fluids or debris from damaged WECs
+
+110
+00:08:43,760 --> 00:08:48,320
+are an environmental concern. But there's more. Underwater noise, both from installation
+
+111
+00:08:48,320 --> 00:08:53,280
+and operation, can disrupt marine life, stress animals, drive away fish, dolphins and whales,
+
+112
+00:08:53,280 --> 00:08:58,080
+or interfere with our communications. That said, Core Power is doing things a bit differently.
+
+113
+00:08:58,080 --> 00:09:01,840
+Unlike offshore wind turbines, which are typically anchored with steel piles
+
+114
+00:09:01,840 --> 00:09:07,440
+hammered into the seabed, Core Power's UMAC anchor is vibrated into place, a process that's
+
+115
+00:09:07,440 --> 00:09:12,880
+15 to 20 decibels quieter. As for day-to-day noise, Core Power did measure ambient underwater
+
+116
+00:09:12,880 --> 00:09:17,120
+sound levels at the Portuguese site before deployment, but we're still waiting on data
+
+117
+00:09:17,120 --> 00:09:21,120
+showing how the buoys may have changed the underwater soundscape. That kind of monitoring
+
+118
+00:09:21,120 --> 00:09:25,200
+will be key to understanding the full acoustic footprint of future wave farms.
+
+119
+00:09:25,200 --> 00:09:29,360
+There's still a lot we don't know about how dense wave farms might affect marine ecosystems.
+
+120
+00:09:29,360 --> 00:09:34,560
+On the plus side, by soaking up wave energy, WECs could reduce storm surge and help protect
+
+121
+00:09:34,560 --> 00:09:39,520
+coastlines. On the flip side, they might alter sediment flows or affect water quality.
+
+122
+00:09:39,520 --> 00:09:44,080
+The devices themselves, along with their anchors and cables, can act like artificial reefs,
+
+123
+00:09:44,080 --> 00:09:48,720
+creating new habitat for marine life, but they can also attract invasive species.
+
+124
+00:09:48,720 --> 00:09:52,560
+Another big unknown? Electromagnetic fields from underwater power cables.
+
+125
+00:09:52,560 --> 00:09:56,560
+Some species like sharks, rays, and sea turtles can sense these fields,
+
+126
+00:09:56,640 --> 00:10:00,960
+and we still don't fully understand how that might affect their behavior. Even bottom-dwelling
+
+127
+00:10:00,960 --> 00:10:05,200
+creatures near the cables could experience changes in development or growth. That's why
+
+128
+00:10:05,200 --> 00:10:09,600
+the first wave farms will need serious environmental monitoring. Not just good vibes,
+
+129
+00:10:09,600 --> 00:10:15,360
+but real data, before we go all in on scaling up. In some ways, it's still a wait and see,
+
+130
+00:10:15,360 --> 00:10:20,160
+but we might not have to wait too long. Just 4 kilometers, or about 2.5 miles off the coast
+
+131
+00:10:20,160 --> 00:10:24,480
+of County Clare in Western Ireland, Core Power plans to deploy its first 5-megawatt
+
+132
+00:10:24,480 --> 00:10:30,960
+wave array in 2026, scaling up to 30 megawatts by 2028 alongside a floating offshore wind farm.
+
+133
+00:10:30,960 --> 00:10:35,120
+The project is backed by public-private partnerships between Ireland's utility
+
+134
+00:10:35,120 --> 00:10:41,520
+ESB and Blue Economy developers Simply Blue, with up to €39.5 million in co-funding from
+
+135
+00:10:41,520 --> 00:10:46,080
+the EU Innovation Fund. Once online, the array is expected to generate 15 gigawatt
+
+136
+00:10:46,080 --> 00:10:52,320
+hours per year, or enough to power 4,200 homes and avoid 27,000 tons of CO2 emissions
+
+137
+00:10:52,320 --> 00:10:58,640
+over its first 10 years. That 30-megawatt Irish project is a big step, but it's just the beginning.
+
+138
+00:10:58,640 --> 00:11:02,480
+An independently verified cost model suggests that Core Power's levelized cost of energy,
+
+139
+00:11:02,480 --> 00:11:08,640
+or LCOE, could eventually match solar and onshore wind falling between $32 and $43 per
+
+140
+00:11:08,640 --> 00:11:13,360
+megawatt hour. But the catch? We won't see that price until wave energy scales up to
+
+141
+00:11:13,360 --> 00:11:19,040
+around 20 gigawatts of capacity. That's about 67,000 buoys, assuming each one stays
+
+142
+00:11:19,040 --> 00:11:24,640
+at 300 kilowatts. But the cost curve starts bending earlier. After just 2,000 buoys or
+
+143
+00:11:24,640 --> 00:11:29,760
+600 megawatts, the LCOE is expected to drop below $76 per megawatt hour, landing on par
+
+144
+00:11:29,760 --> 00:11:35,120
+with offshore wind. That milestone could be hit as soon as 2035. And because wave power kicks
+
+145
+00:11:35,120 --> 00:11:40,240
+in when wind and solar dip, the real system cost might end up being even cheaper than that.
+
+146
+00:11:40,240 --> 00:11:44,640
+So how is it getting so cheap, so fast? Well, Core Power says it's prioritized
+
+147
+00:11:44,640 --> 00:11:49,680
+LCOE from day one of its design process. Rather than using a typical heavy-steel hull,
+
+148
+00:11:49,680 --> 00:11:54,000
+which is costly, corrosion-prone, and tied to unpredictable metal prices,
+
+149
+00:11:54,000 --> 00:11:58,000
+the company opted for a composite fiberglass and resin structure. It's the same kind
+
+150
+00:11:58,000 --> 00:12:02,720
+of material used in speedboat hulls and wind turbine blades. Strong, lightweight,
+
+151
+00:12:02,720 --> 00:12:06,160
+and cheaper to manufacture and scale. As Core Power's former managing director,
+
+152
+00:12:06,160 --> 00:12:09,440
+Miguel Silva, explained to Inlet in April of 2024,
+
+153
+00:12:09,440 --> 00:12:13,760
+we moved to a high-efficiency, mostly fully automated process to manufacture from resin
+
+154
+00:12:13,760 --> 00:12:18,400
+and fiberglass. So this immediately gave us a 70% reduction on LCOE.
+
+155
+00:12:18,400 --> 00:12:22,000
+That said, wind power has taken heat for its fiberglass turbine blades,
+
+156
+00:12:22,000 --> 00:12:26,080
+which are notoriously difficult to recycle. But a new resin might be changing that,
+
+157
+00:12:26,080 --> 00:12:28,720
+which we covered in a past episode which I'll link to in the description.
+
+158
+00:12:29,280 --> 00:12:33,360
+Core Power's next power move? Mobile factories. The company plans to build a
+
+159
+00:12:33,360 --> 00:12:38,720
+drivetrain in Sweden, but the buoys themselves on-site, wherever the site happens to be.
+
+160
+00:12:38,720 --> 00:12:43,520
+When the job's done, the whole buoy-making setup packs up and moves on like a clean
+
+161
+00:12:43,520 --> 00:12:48,720
+energy traveling circus. It's a big deal when your devices are nearly 30 feet wide and 60 feet
+
+162
+00:12:48,720 --> 00:12:54,480
+tall. Hollow, but huge. Building on location keeps transport costs down, trims the carbon
+
+163
+00:12:54,480 --> 00:12:59,840
+footprint, and helps keep the rollout rolling. And that matters because the fastest way to
+
+164
+00:12:59,840 --> 00:13:05,280
+lower wave energy's LCOE is to build as many devices as possible, as quickly as possible.
+
+165
+00:13:05,280 --> 00:13:09,920
+Just like solar and wind, wave power needs economies of scale and a whole lot of learning
+
+166
+00:13:09,920 --> 00:13:13,840
+by doing. It also needs public research funding and financial incentives,
+
+167
+00:13:13,840 --> 00:13:17,680
+the same boost wind and solar got to reach escape velocity.
+
+168
+00:13:17,680 --> 00:13:21,680
+The International Energy Agency crunched the numbers. Getting wave energy to market
+
+169
+00:13:21,680 --> 00:13:27,360
+price by the mid-2040s could require $74 billion in public subsidies, if we invest
+
+170
+00:13:27,360 --> 00:13:32,080
+early in R&D. But if we underfund the early stages, we could end up spending more
+
+171
+00:13:32,080 --> 00:13:36,480
+than twice as much waiting for the tech to catch up. The good news? It doesn't take a
+
+172
+00:13:36,480 --> 00:13:43,280
+tidal wave of cash. The IEA estimates that if just 20 countries chip in $11 million a year now
+
+173
+00:13:43,280 --> 00:13:48,480
+and $7 million after 2030, we could ride the cost curve all the way to parity.
+
+174
+00:13:48,480 --> 00:13:53,920
+Europe's already waxing its board. Between 2007 and 2019, European nations invested
+
+175
+00:13:53,920 --> 00:13:59,360
+around $530 million into wave and tidal projects. Core Power Ocean alone raised
+
+176
+00:13:59,360 --> 00:14:04,320
+$34 million in venture capital in late 2024 and then secured another $18 million from
+
+177
+00:14:04,320 --> 00:14:09,360
+the European Innovation Council Accelerator in early 2025, bringing its total funding to
+
+178
+00:14:09,360 --> 00:14:14,560
+over $100 million. With nearly half of the world's wave energy patents and 10 grid-connected
+
+179
+00:14:14,560 --> 00:14:19,520
+test sites, Europe is pulling ahead. The US is paddling hard to catch up though.
+
+180
+00:14:19,520 --> 00:14:25,120
+Since 2019, it's approved $520 million in ocean energy funding. Oregon's test site is
+
+181
+00:14:25,120 --> 00:14:29,440
+expected to go live soon and California has passed a bill requiring the state to identify
+
+182
+00:14:29,440 --> 00:14:33,920
+sites for future wave farms. But recently, federal clean energy funding was blocked before
+
+183
+00:14:33,920 --> 00:14:38,560
+a court ruling got things flowing again. And with offshore wind permitting still paused,
+
+184
+00:14:38,560 --> 00:14:43,840
+it's fair to ask, is the tide of US support for ocean energy coming in or going out?
+
+185
+00:14:44,480 --> 00:14:48,000
+Then there's Australia. With the mighty southern ocean at its doorstep
+
+186
+00:14:48,000 --> 00:14:53,120
+and the largest wave energy resource on Earth, it's somehow still just watching from the
+
+187
+00:14:53,120 --> 00:14:58,960
+shore. Less than 2% of the $1.5 billion invested by its renewable energy agency
+
+188
+00:14:58,960 --> 00:15:03,840
+has gone to wave power, though the Blue Economy Cooperative Research Center is hoping to coax
+
+189
+00:15:03,840 --> 00:15:08,160
+the government into finally wading in. With public and private funding finally starting
+
+190
+00:15:08,160 --> 00:15:12,400
+to flow, companies like Core Power Ocean are moving beyond prototypes and into real
+
+191
+00:15:12,400 --> 00:15:16,880
+world projects. But what do you think? After decades of false starts, is wave power finally
+
+192
+00:15:16,880 --> 00:15:20,320
+ready to deliver? Jump into the comments and let me know. And be sure to listen to my
+
+193
+00:15:20,320 --> 00:15:23,600
+follow-up podcasts still to be determined what will keep this conversation going.
+
+194
+00:15:23,600 --> 00:15:26,240
+Thanks as always to my patrons for your continued support and helping to keep the
+
+195
+00:15:26,240 --> 00:15:30,480
+channel going. Keep your mind open, stay curious, and I'll see you in the next one.
+

@@ -1,0 +1,1200 @@
+1
+00:00:00,000 --> 00:00:03,680
+Earth is, objectively speaking, the best planet.
+
+2
+00:00:03,680 --> 00:00:09,880
+We've got oceans filled with things that look like this, and this, and also this.
+
+3
+00:00:09,880 --> 00:00:15,680
+Towering forests full of things that literally eat light and air, clouds, rainbows, clouds
+
+4
+00:00:15,680 --> 00:00:19,840
+that look like rainbows, adorable sloths, funky looking caterpillars, and a universe
+
+5
+00:00:19,840 --> 00:00:25,360
+of invisible tiny things that can do everything from make food to power the cycle of nitrogen
+
+6
+00:00:25,360 --> 00:00:27,280
+on this hunk of rock.
+
+7
+00:00:27,280 --> 00:00:32,600
+This beautiful, weird corner of the universe has everything a person could need, and that's
+
+8
+00:00:32,600 --> 00:00:35,000
+because of the environment.
+
+9
+00:00:35,000 --> 00:00:36,000
+What is the environment?
+
+10
+00:00:36,000 --> 00:00:41,640
+Well, it's everything, and we humans depend on it for our literal existence, so don't
+
+11
+00:00:41,640 --> 00:00:43,640
+you think you should learn a little more about it?
+
+12
+00:00:43,640 --> 00:00:47,680
+In this series of lessons on environmental science, Miriam and I are going to explore
+
+13
+00:00:47,680 --> 00:00:52,720
+all the ways that humans interact with and rely on the environment.
+
+14
+00:00:52,720 --> 00:00:57,600
+Welcome to the Essentials of Environmental Science.
+
+15
+00:00:57,600 --> 00:01:01,960
+Environmental science is an interdisciplinary scientific approach to studying the Earth's
+
+16
+00:01:01,960 --> 00:01:07,680
+natural systems, human impacts on those systems, and potential solutions to environmental
+
+17
+00:01:07,680 --> 00:01:08,680
+problems.
+
+18
+00:01:08,680 --> 00:01:13,960
+People who work in the field of environmental science draw on aspects of biology, chemistry,
+
+19
+00:01:13,960 --> 00:01:19,900
+economics, politics, human geography, urban planning, the list goes on, all in their
+
+20
+00:01:19,900 --> 00:01:22,080
+study of the natural world.
+
+21
+00:01:22,080 --> 00:01:27,440
+The scope of environmental science has steadily broadened over the last 100 years, starting
+
+22
+00:01:27,440 --> 00:01:33,400
+from anthropocentrism, a human-centered worldview which has its roots in the European
+
+23
+00:01:33,400 --> 00:01:39,880
+societies from which most modern scientific practices descend, then into biocentrism,
+
+24
+00:01:39,880 --> 00:01:45,560
+which ascribes value to human and non-human life, and finally into ecocentrism, which
+
+25
+00:01:45,560 --> 00:01:51,120
+values the well-being of entire ecosystems, including all the living and non-living elements.
+
+26
+00:01:51,120 --> 00:01:56,880
+These three terms, anthropocentrism, biocentrism, and ecocentrism, describe standards of environmental
+
+27
+00:01:56,880 --> 00:01:57,880
+ethics.
+
+28
+00:01:57,880 --> 00:02:01,800
+Depending on a culture's or a scientist's worldview, the environmental ethic will
+
+29
+00:02:01,800 --> 00:02:05,960
+influence what questions are asked and what value we put on the answers.
+
+30
+00:02:05,960 --> 00:02:10,440
+Today's environmental problems, from water pollution to endangered species to
+
+31
+00:02:10,440 --> 00:02:15,720
+climate change, all require us to look for answers through the broadest lens,
+
+32
+00:02:15,720 --> 00:02:18,000
+the ecocentric ethic.
+
+33
+00:02:18,000 --> 00:02:21,960
+Environmental science has had a huge impact on our natural world, especially since the
+
+34
+00:02:21,960 --> 00:02:23,520
+Industrial Revolution.
+
+35
+00:02:23,520 --> 00:02:28,420
+To truly understand environmental systems and human impact, it's important to not
+
+36
+00:02:28,420 --> 00:02:33,680
+simply study an organism like an endangered species or a pollution source like an oil
+
+37
+00:02:33,680 --> 00:02:34,760
+spill in isolation.
+
+38
+00:02:34,760 --> 00:02:39,400
+Instead, we should try to understand natural or human-caused disruptions to the environment
+
+39
+00:02:39,400 --> 00:02:44,200
+from an ecocentric approach by looking at the bigger systems at play.
+
+40
+00:02:44,200 --> 00:02:48,880
+If you learn one thing from watching this series on environmental science, make it
+
+41
+00:02:48,880 --> 00:02:49,880
+this.
+
+42
+00:02:49,880 --> 00:02:54,480
+We humans benefit from the environment, but we're also a part of it.
+
+43
+00:02:54,480 --> 00:02:58,040
+That means our actions can and do affect Earth's systems.
+
+44
+00:02:58,040 --> 00:03:02,800
+So a lot of environmental science focuses on how to protect, preserve, and restore
+
+45
+00:03:02,800 --> 00:03:05,700
+the systems that human activity degrades.
+
+46
+00:03:05,700 --> 00:03:11,240
+One way scientists do this is by constructing models to represent natural systems and all
+
+47
+00:03:11,240 --> 00:03:13,760
+of their interconnected factors.
+
+48
+00:03:13,760 --> 00:03:18,640
+Models are powerful scientific tools with the ability to both explain and predict.
+
+49
+00:03:18,640 --> 00:03:23,040
+A model could be code on a computer that recreates the physical processes of Earth's
+
+50
+00:03:23,040 --> 00:03:26,880
+climate, but it could also just be a chart or a graphic that represents the carbon
+
+51
+00:03:26,880 --> 00:03:27,880
+cycle.
+
+52
+00:03:27,880 --> 00:03:31,520
+Here's a model of the planet's hydrologic cycle.
+
+53
+00:03:31,520 --> 00:03:36,040
+Environmental science helps us to understand how all of the living and non-living components
+
+54
+00:03:36,040 --> 00:03:38,040
+are interrelated.
+
+55
+00:03:38,040 --> 00:03:42,600
+Rain falls, it runs into the surface waters or down into the groundwater, or water
+
+56
+00:03:42,640 --> 00:03:45,480
+can be taken up by plants for photosynthesis.
+
+57
+00:03:45,480 --> 00:03:50,120
+This model represents all of these actions with squiggly lines and raindrops.
+
+58
+00:03:50,120 --> 00:03:53,280
+However, like any scientific model, it's not perfect.
+
+59
+00:03:53,280 --> 00:03:57,720
+It cannot possibly represent everything going on at any one time.
+
+60
+00:03:57,720 --> 00:04:00,680
+The only thing that can do that is the Earth itself.
+
+61
+00:04:00,680 --> 00:04:05,040
+But even though we can't run global scale experiments, a model does allow
+
+62
+00:04:05,040 --> 00:04:08,880
+us to predict what would happen if something in the system changed.
+
+63
+00:04:08,880 --> 00:04:14,400
+For example, if humans clear cut a forest, this model would predict there will be less
+
+64
+00:04:14,400 --> 00:04:18,360
+evapotranspiration from the trees into the atmosphere.
+
+65
+00:04:18,360 --> 00:04:23,480
+We could then expect to measure less water vapor in the atmosphere around that location.
+
+66
+00:04:23,480 --> 00:04:26,480
+So models help us to understand 1.
+
+67
+00:04:26,480 --> 00:04:28,480
+A system, 2.
+
+68
+00:04:28,480 --> 00:04:32,120
+How natural and human disturbances occur, and 3.
+
+69
+00:04:32,120 --> 00:04:34,800
+How where or when to measure those changes.
+
+70
+00:04:35,200 --> 00:04:41,360
+It's through this process that environmental science can analyze and address environmental problems.
+
+71
+00:04:41,360 --> 00:04:46,240
+Now I know that I just said that you don't want to look at a single organism exclusively,
+
+72
+00:04:46,240 --> 00:04:51,840
+but it's probably easier to start thinking about how biotic or living and abiotic or
+
+73
+00:04:51,840 --> 00:04:56,400
+non-living components fit into a system by beginning with one example.
+
+74
+00:04:56,400 --> 00:05:02,240
+Let's use a single white-tailed deer, a member of the species Otocoilius virginianus,
+
+75
+00:05:02,400 --> 00:05:06,400
+to define some terms and look at how an ecosystem works.
+
+76
+00:05:06,400 --> 00:05:11,680
+Biologists define species in a number of ways, but one common definition of species is a
+
+77
+00:05:11,680 --> 00:05:15,360
+group of organisms that can successfully reproduce with each other.
+
+78
+00:05:15,360 --> 00:05:20,400
+A group of individuals of that species of deer living in a particular area is called
+
+79
+00:05:20,400 --> 00:05:21,680
+a population.
+
+80
+00:05:21,680 --> 00:05:25,520
+But this population of deer isn't alone in some empty void, they're hanging out
+
+81
+00:05:25,520 --> 00:05:30,560
+at the same time and the same place with lots of other populations, like pine trees,
+
+82
+00:05:30,560 --> 00:05:32,560
+fungi, squirrels, bats, all that.
+
+83
+00:05:33,120 --> 00:05:39,040
+Together, an ecological community is a group of populations living in one area at a particular
+
+84
+00:05:39,040 --> 00:05:41,120
+time, interacting with one another.
+
+85
+00:05:41,120 --> 00:05:45,760
+If you add in all the abiotic components, like the air, the rocks, the water, even
+
+86
+00:05:45,760 --> 00:05:49,520
+something like the temperature, then you've got an ecosystem.
+
+87
+00:05:50,160 --> 00:05:55,200
+When studying a single species, like a white-tailed deer or an African elephant,
+
+88
+00:05:55,200 --> 00:05:57,280
+nothing works in isolation.
+
+89
+00:05:57,280 --> 00:06:00,080
+Therefore, we can't study anything in isolation.
+
+90
+00:06:00,080 --> 00:06:05,520
+So researchers need to consider all the abiotic and biotic components of that species and
+
+91
+00:06:05,520 --> 00:06:07,760
+its ecosystem together.
+
+92
+00:06:07,760 --> 00:06:08,800
+Think about it.
+
+93
+00:06:08,800 --> 00:06:13,120
+Organisms in a tropical rainforest have adapted to different conditions than those
+
+94
+00:06:13,120 --> 00:06:17,360
+in a savanna or a tundra or a desert or in temperate grasslands.
+
+95
+00:06:17,360 --> 00:06:22,000
+We call all of these different broad regions of the planet that are defined by patterns
+
+96
+00:06:22,000 --> 00:06:24,960
+of rainfall and temperature biomes.
+
+97
+00:06:24,960 --> 00:06:28,720
+Latitude, the distance north or south from the equator, can be a really useful
+
+98
+00:06:28,720 --> 00:06:31,520
+tool in determining where certain biomes exist.
+
+99
+00:06:32,080 --> 00:06:36,720
+It's no surprise that the hot, humid conditions all along the equator created
+
+100
+00:06:36,720 --> 00:06:39,200
+tropical rainforest biomes around the world.
+
+101
+00:06:39,760 --> 00:06:43,360
+At higher latitudes, the cooler parts of the world, you're more likely to find
+
+102
+00:06:43,360 --> 00:06:46,400
+biomes like tundra or the boreal forest.
+
+103
+00:06:46,400 --> 00:06:51,120
+This graph, created by ecologist Robert Whitaker, represents the different major
+
+104
+00:06:51,120 --> 00:06:53,120
+terrestrial biomes.
+
+105
+00:06:53,120 --> 00:06:58,640
+The y-axis is the average precipitation, and the x-axis is average temperature.
+
+106
+00:06:58,960 --> 00:07:03,280
+Whitaker's graph works because terrestrial biomes are mainly defined by their
+
+107
+00:07:03,280 --> 00:07:05,440
+temperature and precipitation patterns.
+
+108
+00:07:05,440 --> 00:07:09,760
+However, this doesn't tell us much about the wide variety of aquatic ecosystems that
+
+109
+00:07:09,760 --> 00:07:14,640
+exist in oceans, rivers, lakes, swamps, coral reefs, and marshes.
+
+110
+00:07:14,640 --> 00:07:19,840
+Aquatic ecosystems are defined by things like salinity, water flow, and depth.
+
+111
+00:07:20,560 --> 00:07:24,800
+This all kind of feels like a bunch of definitions, and it kind of is, but they
+
+112
+00:07:24,880 --> 00:07:29,680
+are important to understand because everything from prehistoric to modern life as we know
+
+113
+00:07:29,680 --> 00:07:32,800
+it was constructed in and around these natural systems.
+
+114
+00:07:33,360 --> 00:07:37,920
+We humans benefit immensely from all aspects of the natural world.
+
+115
+00:07:37,920 --> 00:07:42,160
+We depend on Earth's systems for clean air to breathe, clean water to drink,
+
+116
+00:07:42,160 --> 00:07:44,400
+and fertile soil in which to grow crops.
+
+117
+00:07:44,400 --> 00:07:49,520
+We also place aesthetic and cultural value onto our natural resources through poetry,
+
+118
+00:07:50,080 --> 00:07:54,320
+songs, and paintings dedicated to and inspired by nature.
+
+119
+00:07:54,320 --> 00:07:59,360
+Altogether, this practically endless list of benefits that the natural world provides
+
+120
+00:07:59,360 --> 00:08:01,680
+are called ecosystem services.
+
+121
+00:08:02,240 --> 00:08:05,600
+Here's an example to get your head around ecosystem services.
+
+122
+00:08:05,600 --> 00:08:11,120
+The oceans are full of fish, which is a huge benefit for millions of people around the world.
+
+123
+00:08:11,120 --> 00:08:14,240
+But that isn't the only service that the ocean provides.
+
+124
+00:08:14,240 --> 00:08:17,760
+It absorbs a lot of carbon dioxide from the atmosphere too,
+
+125
+00:08:17,760 --> 00:08:20,720
+helping to regulate the entire planet's climate.
+
+126
+00:08:20,800 --> 00:08:25,920
+And the huge portion of the oxygen that we breathe comes from photosynthetic marine plankton.
+
+127
+00:08:25,920 --> 00:08:30,000
+The ocean also serves as a highway system for transporting goods from country to country
+
+128
+00:08:30,000 --> 00:08:31,360
+on cargo ships.
+
+129
+00:08:31,360 --> 00:08:35,760
+We even harness the energy of waves and tides to generate electricity.
+
+130
+00:08:35,760 --> 00:08:40,720
+Biodiversity, in all its forms, is an area that especially demands protection.
+
+131
+00:08:40,720 --> 00:08:43,360
+There are three main types of biodiversity.
+
+132
+00:08:43,360 --> 00:08:46,480
+One, genetic diversity within a population.
+
+133
+00:08:46,480 --> 00:08:50,640
+Two, species richness, species diversity within an ecosystem.
+
+134
+00:08:50,960 --> 00:08:54,240
+Three, ecosystem diversity in an area.
+
+135
+00:08:54,240 --> 00:08:59,520
+A population with large genetic diversity has greater potential to adapt to environmental
+
+136
+00:08:59,520 --> 00:09:04,560
+changes, whereas high species richness makes an ecosystem more stable and better able
+
+137
+00:09:04,560 --> 00:09:06,640
+to recover from disturbances.
+
+138
+00:09:06,640 --> 00:09:11,520
+Finally, an area with a rich diversity of habitats and ecosystems can support a
+
+139
+00:09:11,520 --> 00:09:14,480
+more robust and stable community of organisms.
+
+140
+00:09:14,560 --> 00:09:20,480
+So, biodiversity overall helps an ecosystem be more resistant and resilient in the face
+
+141
+00:09:20,480 --> 00:09:25,200
+of environmental changes, whether they're natural hazards or human impacts.
+
+142
+00:09:25,200 --> 00:09:30,160
+An ecosystem with high biodiversity is like a giant well-spun spider's web.
+
+143
+00:09:30,160 --> 00:09:32,800
+Lots and lots of interconnected points.
+
+144
+00:09:32,800 --> 00:09:37,280
+If the web has a little rip in one area, it can probably still function because it's
+
+145
+00:09:37,280 --> 00:09:41,440
+supported and held together by hundreds of other strands that are woven together.
+
+146
+00:09:41,440 --> 00:09:46,400
+But if the web is only made of two or three strands, then the same small rip could collapse
+
+147
+00:09:46,400 --> 00:09:47,600
+the entire web.
+
+148
+00:09:48,320 --> 00:09:54,080
+Within that ecosystem web, species constantly interact with each other, and those relationships
+
+149
+00:09:54,080 --> 00:09:56,000
+have shaped those species' evolution.
+
+150
+00:09:56,640 --> 00:10:02,480
+Some of the most important evolutionary relationships are predator-prey relationships.
+
+151
+00:10:02,480 --> 00:10:03,920
+Who's eating who?
+
+152
+00:10:03,920 --> 00:10:08,960
+Food webs and trophic pyramids are both scientific models which represent how predators
+
+153
+00:10:08,960 --> 00:10:12,000
+and their prey interact within an ecosystem.
+
+154
+00:10:12,000 --> 00:10:14,320
+But they emphasize different things.
+
+155
+00:10:14,320 --> 00:10:20,080
+The arrows in a food web map the flow of energy and nutrients within the system,
+
+156
+00:10:20,080 --> 00:10:25,280
+which in general goes from plants to primary consumers to secondary consumers.
+
+157
+00:10:25,840 --> 00:10:30,960
+On the other hand, the pyramid helps to quantify how energy moves between
+
+158
+00:10:30,960 --> 00:10:36,000
+the different trophic levels, from producers all the way up to apex predators.
+
+159
+00:10:36,160 --> 00:10:41,200
+It emphasizes why there are proportionally fewer species as you move up the pyramid.
+
+160
+00:10:41,200 --> 00:10:45,920
+In other words, why there's always more mice than eagles, and why it takes so much
+
+161
+00:10:45,920 --> 00:10:47,520
+grass to make a cow.
+
+162
+00:10:47,520 --> 00:10:51,280
+Another important ecosystem relationship is competition.
+
+163
+00:10:51,280 --> 00:10:55,840
+Limited resources like food or nesting sites can cause competition.
+
+164
+00:10:55,840 --> 00:11:01,600
+This can be within species, intraspecific competition, or between different species,
+
+165
+00:11:01,600 --> 00:11:03,760
+interspecific competition.
+
+166
+00:11:03,760 --> 00:11:09,440
+Elephants and giraffes may experience interspecific competition for water in an arid climate,
+
+167
+00:11:09,440 --> 00:11:14,320
+whereas two trees of the same species can experience intraspecific competition
+
+168
+00:11:14,320 --> 00:11:17,200
+for the sunlight that's needed for photosynthesis.
+
+169
+00:11:17,200 --> 00:11:22,800
+These competitive pressures for limited resources are really strong driving forces for natural
+
+170
+00:11:22,800 --> 00:11:28,720
+selection, and individuals with the adaptations to get more resources tend to survive better.
+
+171
+00:11:28,720 --> 00:11:32,640
+A final major way in which different species interact is symbiosis.
+
+172
+00:11:33,280 --> 00:11:36,320
+Generally, symbiosis is broken into three categories.
+
+173
+00:11:36,320 --> 00:11:40,480
+One, parasitism, in which one species benefits and the other is harmed,
+
+174
+00:11:40,480 --> 00:11:43,040
+like a tapeworm in a dog's intestine.
+
+175
+00:11:43,040 --> 00:11:47,440
+Two, mutualism, in a mutualistic relationship both species benefit,
+
+176
+00:11:47,440 --> 00:11:49,680
+like bees pollinating flowers.
+
+177
+00:11:49,680 --> 00:11:54,080
+And three, commensalism, where one species benefits and the other isn't
+
+178
+00:11:54,080 --> 00:11:55,680
+really necessarily affected.
+
+179
+00:11:55,680 --> 00:11:58,480
+Whales don't really care about the barnacles on their skin,
+
+180
+00:11:58,480 --> 00:12:00,640
+but the barnacles rely on the whales for a lot.
+
+181
+00:12:01,360 --> 00:12:06,000
+All these types of interactions, predator-prey, competition, symbiosis,
+
+182
+00:12:06,000 --> 00:12:08,480
+they influence how a population grows.
+
+183
+00:12:08,480 --> 00:12:13,120
+Here's a model representing the growth of a population of squirrels in a city park.
+
+184
+00:12:13,120 --> 00:12:16,000
+If we look at how that population changes over time,
+
+185
+00:12:16,000 --> 00:12:19,120
+we see that it experiences lots of growth early on,
+
+186
+00:12:19,120 --> 00:12:22,640
+when a pair of squirrels first discover this amazing new park.
+
+187
+00:12:23,360 --> 00:12:27,040
+Then, eventually, the population reaches its carrying capacity.
+
+188
+00:12:27,680 --> 00:12:30,960
+Carrying capacity, which is normally written as an uppercase K,
+
+189
+00:12:30,960 --> 00:12:36,160
+is the maximum number of organisms of one species that an area can sustain.
+
+190
+00:12:36,160 --> 00:12:39,760
+In our city park here, the carrying capacity is about 65 squirrels.
+
+191
+00:12:39,760 --> 00:12:41,520
+But if we head underground,
+
+192
+00:12:41,520 --> 00:12:44,960
+the carrying capacity for earthworms is probably in the millions.
+
+193
+00:12:44,960 --> 00:12:50,800
+Food, space, and the threat of predation help to define a population's carrying capacity.
+
+194
+00:12:50,800 --> 00:12:54,960
+Because squirrels and earthworms require totally different resources,
+
+195
+00:12:54,960 --> 00:12:57,920
+that's why they have such different carrying capacities.
+
+196
+00:12:57,920 --> 00:13:01,280
+On the flip side from population growth or upper limits,
+
+197
+00:13:01,280 --> 00:13:05,440
+when the numbers of a particular species are low enough that it might become extinct,
+
+198
+00:13:05,440 --> 00:13:08,160
+we consider that species endangered.
+
+199
+00:13:08,160 --> 00:13:13,680
+Some qualities make certain species more at risk than others of becoming endangered or extinct,
+
+200
+00:13:13,680 --> 00:13:14,560
+like size.
+
+201
+00:13:15,200 --> 00:13:18,720
+Large organisms with big home ranges and habitat needs,
+
+202
+00:13:18,720 --> 00:13:22,640
+like say elephants or grizzly bears, are at greater risk.
+
+203
+00:13:22,640 --> 00:13:24,320
+Or specialization.
+
+204
+00:13:24,320 --> 00:13:28,640
+Super-specialized organisms with specific dietary needs or habitat requirements,
+
+205
+00:13:28,640 --> 00:13:32,240
+like maybe pandas or koalas, are also at greater risk.
+
+206
+00:13:32,240 --> 00:13:34,000
+And reproduction rates.
+
+207
+00:13:34,000 --> 00:13:37,760
+Organisms who reproduce slowly and require many years of parental care,
+
+208
+00:13:37,760 --> 00:13:42,160
+like blue whales or a mountain gorilla, are also at greater risk.
+
+209
+00:13:42,160 --> 00:13:46,000
+Contrast those species with something like a cockroach,
+
+210
+00:13:46,000 --> 00:13:48,720
+which reproduces early and prolifically,
+
+211
+00:13:48,720 --> 00:13:52,400
+and are more generalists than specialists when it comes to diet and habitat.
+
+212
+00:13:53,040 --> 00:13:56,160
+Being able to quickly reproduce is an evolutionary advantage
+
+213
+00:13:56,160 --> 00:13:59,680
+that maximizes the chance that a random genetic mutation
+
+214
+00:13:59,680 --> 00:14:02,560
+will help an individual survive a disturbance.
+
+215
+00:14:02,560 --> 00:14:08,160
+An African elephant with its much slower reproduction rate and very specialized habitat
+
+216
+00:14:08,160 --> 00:14:12,080
+does not have that evolutionary capacity for change on a rapid scale.
+
+217
+00:14:13,360 --> 00:14:16,320
+So some species need more protection than others.
+
+218
+00:14:16,320 --> 00:14:18,000
+So how do we do that?
+
+219
+00:14:18,000 --> 00:14:21,040
+Well in the United States we have the Endangered Species Act,
+
+220
+00:14:21,040 --> 00:14:24,800
+which protects not only the species but also its habitat.
+
+221
+00:14:24,800 --> 00:14:30,160
+This is crucial because without its habitat, that species cannot exist in nature.
+
+222
+00:14:30,160 --> 00:14:33,120
+Hopefully by now I've done my job and showed why it's so important
+
+223
+00:14:33,120 --> 00:14:36,880
+to protect species, habitats, and biodiversity.
+
+224
+00:14:36,880 --> 00:14:39,600
+But what are we protecting biodiversity from?
+
+225
+00:14:41,520 --> 00:14:42,020
+Us.
+
+226
+00:14:42,640 --> 00:14:46,400
+The main anthropogenic or human threat to biodiversity
+
+227
+00:14:46,400 --> 00:14:48,960
+can be summarized by the acronym HIPCO.
+
+228
+00:14:49,600 --> 00:14:54,560
+Habitat destruction, invasive species, population growth, pollution,
+
+229
+00:14:54,560 --> 00:14:57,440
+climate change, and over-exploitation.
+
+230
+00:14:57,440 --> 00:14:59,520
+Starting with habitat loss.
+
+231
+00:14:59,520 --> 00:15:03,600
+Simply put, if an organism loses its habitat, it cannot survive.
+
+232
+00:15:03,600 --> 00:15:08,000
+Related to habitat loss is the concept of habitat fragmentation.
+
+233
+00:15:08,000 --> 00:15:11,600
+Let's say that this snake requires this much area for its habitat,
+
+234
+00:15:11,600 --> 00:15:14,400
+but then people show up and build a road here,
+
+235
+00:15:14,400 --> 00:15:16,960
+a few houses there, a mall over here.
+
+236
+00:15:16,960 --> 00:15:20,640
+Well there's still some patches of our snake friend's natural habitat,
+
+237
+00:15:20,640 --> 00:15:22,720
+but they're separated from each other.
+
+238
+00:15:22,720 --> 00:15:27,760
+This separation reduces the ability of individual organisms to reach each other
+
+239
+00:15:27,760 --> 00:15:30,480
+and will reduce the genetic diversity of the population.
+
+240
+00:15:31,280 --> 00:15:35,760
+Considering habitat loss and fragmentation, we also need to think about scale.
+
+241
+00:15:35,760 --> 00:15:39,040
+Human land use affects different organisms in different ways.
+
+242
+00:15:39,680 --> 00:15:43,760
+Consider the differences in home ranges between a small anoli lizard,
+
+243
+00:15:43,840 --> 00:15:46,080
+maybe no more than 100 square meters,
+
+244
+00:15:46,080 --> 00:15:51,600
+and a grizzly bear, which requires up to 1600 square kilometers of territory.
+
+245
+00:15:51,600 --> 00:15:53,760
+Next, invasive species.
+
+246
+00:15:53,760 --> 00:15:57,760
+Species that are not native to an area but end up there nonetheless,
+
+247
+00:15:57,760 --> 00:16:01,600
+often because of people, are a huge threat to biodiversity.
+
+248
+00:16:02,240 --> 00:16:06,080
+Burmese pythons in the Everglades, lionfish in coral reefs.
+
+249
+00:16:06,080 --> 00:16:09,520
+Both of those are actually a result of humans releasing their pets.
+
+250
+00:16:09,520 --> 00:16:12,160
+Or even kudzu vines in the southeastern US,
+
+251
+00:16:12,160 --> 00:16:15,120
+an imported plant pet that escaped gardens.
+
+252
+00:16:15,120 --> 00:16:17,120
+These are all invasive species.
+
+253
+00:16:17,120 --> 00:16:20,720
+Because they usually don't have natural predators in their new environments,
+
+254
+00:16:20,720 --> 00:16:25,600
+populations of invasive species can explode and outcompete native species.
+
+255
+00:16:25,600 --> 00:16:28,560
+The presence of lionfish can reduce the number of smaller fish
+
+256
+00:16:28,560 --> 00:16:30,480
+in a coral reef by almost 80%.
+
+257
+00:16:31,520 --> 00:16:36,320
+On to pollution, which is both a visible and invisible threat to biodiversity.
+
+258
+00:16:36,320 --> 00:16:40,880
+When you can see an oil spill actively harming wildlife and damaging habitats,
+
+259
+00:16:40,880 --> 00:16:43,520
+but a lot of pollution isn't quite as obvious,
+
+260
+00:16:43,520 --> 00:16:48,080
+like sulfur or lead in the air or pharmaceuticals and toxins in the water.
+
+261
+00:16:48,080 --> 00:16:52,800
+But one of the greatest sources of pollution right now is the use of fossil fuels.
+
+262
+00:16:52,800 --> 00:16:57,280
+When burned, oil, gas, and coal release tons of air pollutants
+
+263
+00:16:57,280 --> 00:17:00,960
+and dangerous greenhouse gases that lead to climate change.
+
+264
+00:17:00,960 --> 00:17:03,840
+Climate change is the focus of this entire channel,
+
+265
+00:17:03,840 --> 00:17:05,920
+and it'll get its own episode in this series,
+
+266
+00:17:06,000 --> 00:17:09,760
+but I want to point out right now that global warming and climate change
+
+267
+00:17:09,760 --> 00:17:12,480
+are affecting more than human lives.
+
+268
+00:17:12,480 --> 00:17:14,880
+Rising temperatures, more acidic oceans,
+
+269
+00:17:14,880 --> 00:17:17,360
+and the many other impacts of climate change
+
+270
+00:17:17,360 --> 00:17:21,280
+are also affecting wildlife biodiversity in a huge way.
+
+271
+00:17:21,280 --> 00:17:24,880
+Coral reefs are bleaching at an increasing rate as warmer ocean temperatures
+
+272
+00:17:24,880 --> 00:17:28,560
+cause tiny coral animals to expel their symbiotic algae
+
+273
+00:17:28,560 --> 00:17:30,800
+and provide them with the majority of their food.
+
+274
+00:17:30,800 --> 00:17:33,520
+After a bleaching event, if the algae don't come back,
+
+275
+00:17:34,160 --> 00:17:35,040
+the coral will die.
+
+276
+00:17:35,920 --> 00:17:40,400
+Finally, using living natural resources at a faster rate than they can reproduce
+
+277
+00:17:40,400 --> 00:17:42,640
+is over-exploitation.
+
+278
+00:17:42,640 --> 00:17:46,560
+Catching fish quicker than they can make baby fish collapses fisheries
+
+279
+00:17:46,560 --> 00:17:48,880
+and the related fishing industry that relies on them.
+
+280
+00:17:48,880 --> 00:17:53,760
+Killing elephants for their ivory will decimate a population quicker than it can repopulate.
+
+281
+00:17:53,760 --> 00:17:57,680
+When environmental science can identify over-exploitation,
+
+282
+00:17:57,680 --> 00:18:00,800
+laws, policies, and international treaties can come in to help
+
+283
+00:18:00,800 --> 00:18:05,520
+regulate our consumption of those resources and protect biodiversity.
+
+284
+00:18:05,600 --> 00:18:10,160
+So as you can see, environmental science is a large and diverse field of study
+
+285
+00:18:10,160 --> 00:18:14,640
+that encompasses many different scientific disciplines at various scales,
+
+286
+00:18:14,640 --> 00:18:17,360
+from the microscopic to the macroscopic.
+
+287
+00:18:17,360 --> 00:18:22,480
+Which is pretty fitting because the environment itself is this thing that is everywhere.
+
+288
+00:18:22,480 --> 00:18:25,440
+And while one of the main lessons you should take from these videos
+
+289
+00:18:25,440 --> 00:18:29,040
+is that humans are not separate from these natural systems,
+
+290
+00:18:29,040 --> 00:18:32,800
+we are in a unique position to study them for two main reasons.
+
+291
+00:18:33,360 --> 00:18:38,000
+One, we rely on ecosystems and the numerous types of services they provide
+
+292
+00:18:38,000 --> 00:18:41,680
+in order to support our own populations and civilizations.
+
+293
+00:18:41,680 --> 00:18:45,120
+And two, as the species with the most influence,
+
+294
+00:18:45,120 --> 00:18:47,840
+and as far as we know, the most intelligence on Earth,
+
+295
+00:18:47,840 --> 00:18:52,000
+we're also in a unique position to study and preserve these ecosystems
+
+296
+00:18:52,000 --> 00:18:53,920
+for the benefit of all species.
+
+297
+00:18:54,560 --> 00:18:57,840
+The rest of this playlist will be a tour through these ecosystems,
+
+298
+00:18:57,840 --> 00:18:59,760
+looking at the services they provide
+
+299
+00:18:59,920 --> 00:19:04,240
+and how human and other living populations interact with all of this.
+
+300
+00:19:04,240 --> 00:19:07,840
+Thanks for watching, and we will see you in the next one.
+

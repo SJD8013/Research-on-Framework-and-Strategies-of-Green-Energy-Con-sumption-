@@ -1,0 +1,952 @@
+1
+00:00:00,000 --> 00:00:03,000
+A solar power system is comprised of three main components.
+
+2
+00:00:03,000 --> 00:00:05,100
+Technically, there is more, but we will get into that.
+
+3
+00:00:05,100 --> 00:00:08,000
+In today's video, we want to break down the three main components,
+
+4
+00:00:08,000 --> 00:00:11,900
+give you a quick analogy and a demonstration to help you fully understand
+
+5
+00:00:11,900 --> 00:00:13,800
+what those components are, how they function,
+
+6
+00:00:13,800 --> 00:00:17,100
+and how they all work together to create a solar power system.
+
+7
+00:00:17,100 --> 00:00:18,600
+So what is up, you guys? Welcome back to the lab.
+
+8
+00:00:18,600 --> 00:00:21,600
+This is the second video in a very short little series playlist
+
+9
+00:00:21,600 --> 00:00:25,200
+that we're putting together for you guys to help you understand the basics of solar.
+
+10
+00:00:25,200 --> 00:00:27,800
+We want you guys to be able to understand the terms and concepts,
+
+11
+00:00:27,800 --> 00:00:32,100
+as well as be able to appropriately size and choose a system or power station
+
+12
+00:00:32,100 --> 00:00:33,900
+that actually fits your needs.
+
+13
+00:00:33,900 --> 00:00:34,700
+So let's get into it.
+
+14
+00:00:34,700 --> 00:00:37,600
+First main component is a solar panel.
+
+15
+00:00:37,600 --> 00:00:40,100
+Now, this obviously is a very tiny solar panel,
+
+16
+00:00:40,100 --> 00:00:43,500
+but the solar panel's job is to capture the energy from the sun
+
+17
+00:00:43,500 --> 00:00:46,200
+and turn it into a usable electricity.
+
+18
+00:00:46,200 --> 00:00:49,800
+In most cases, it's going to turn it into DC or direct current,
+
+19
+00:00:49,800 --> 00:00:51,500
+which we explained in the last video,
+
+20
+00:00:51,500 --> 00:00:53,500
+and solar panels are measured in watts.
+
+21
+00:00:53,500 --> 00:00:58,000
+So this tiny guy right here, for example, is a 25-watt solar panel.
+
+22
+00:00:58,000 --> 00:01:01,400
+And all solar panels on the back will have some sort of cabling
+
+23
+00:01:01,400 --> 00:01:04,500
+that comes off of the panel and has some fittings on it
+
+24
+00:01:04,500 --> 00:01:08,200
+that you're able to then run to your battery bank or your inverter.
+
+25
+00:01:08,200 --> 00:01:10,500
+And solar panels, even though they all look the same,
+
+26
+00:01:10,500 --> 00:01:13,000
+actually come in a ton of different shapes and sizes.
+
+27
+00:01:13,000 --> 00:01:15,000
+So like I said, this is a 25-watt panel.
+
+28
+00:01:15,000 --> 00:01:18,000
+You can get 100-watt panels, 200-watt panels, 400-watt panels.
+
+29
+00:01:18,000 --> 00:01:20,500
+At the end of the day, they all do the exact same job,
+
+30
+00:01:20,500 --> 00:01:21,700
+and what you're trying to focus on
+
+31
+00:01:21,700 --> 00:01:25,200
+is how many watts you are getting from the total amount of panels that you have.
+
+32
+00:01:25,200 --> 00:01:29,700
+The first and most important component on a solar power system is the solar panel.
+
+33
+00:01:29,700 --> 00:01:33,200
+The second main component of a solar power system is your battery.
+
+34
+00:01:33,200 --> 00:01:39,200
+So this, for example, is a 12-volt, 2636-watt hour battery.
+
+35
+00:01:39,200 --> 00:01:41,500
+All batteries are also measured in watt hours,
+
+36
+00:01:41,500 --> 00:01:46,200
+and they store the direct current that your solar panels have produced inside of them.
+
+37
+00:01:46,200 --> 00:01:49,400
+Now, you don't technically need batteries for a solar power system.
+
+38
+00:01:49,400 --> 00:01:53,400
+You could be running a system where you're selling the energy back to the utility company,
+
+39
+00:01:53,400 --> 00:01:56,700
+but in our opinion, systems without batteries just don't make sense.
+
+40
+00:01:56,700 --> 00:02:01,500
+Batteries like solar panels come in a ton of different shapes and sizes and size ratings.
+
+41
+00:02:01,500 --> 00:02:05,600
+So this is a small little 12-volt, 2600-watt hour battery.
+
+42
+00:02:05,600 --> 00:02:10,700
+Right here, these are bigger 48-volt, 5000-watt hour batteries.
+
+43
+00:02:10,700 --> 00:02:13,200
+These fit nicely into a system that they call a server rack,
+
+44
+00:02:13,200 --> 00:02:14,500
+which is just how you stack them all up.
+
+45
+00:02:14,500 --> 00:02:17,000
+These would take up more of a footprint on the floor.
+
+46
+00:02:17,000 --> 00:02:20,700
+There's a ton of different options and sizes and voltages for batteries,
+
+47
+00:02:20,700 --> 00:02:23,800
+but for the most part, you just need to be focused on what the capacity is,
+
+48
+00:02:23,800 --> 00:02:26,800
+and once you find a kit that suits your needs,
+
+49
+00:02:26,800 --> 00:02:29,600
+you can figure out different battery types if you need to.
+
+50
+00:02:29,600 --> 00:02:33,000
+And the final main component for a power system is your inverter.
+
+51
+00:02:33,000 --> 00:02:36,600
+So inverters, again, come in all different shapes and sizes.
+
+52
+00:02:36,600 --> 00:02:40,800
+This is what a more typical solar power inverter is going to look like,
+
+53
+00:02:40,800 --> 00:02:43,400
+and the inverter actually plays a role twice.
+
+54
+00:02:43,400 --> 00:02:46,800
+We said initially that the solar panels produce DC current
+
+55
+00:02:46,800 --> 00:02:49,400
+that comes down and gets stored in your batteries.
+
+56
+00:02:49,400 --> 00:02:52,300
+Most of the time, that current passes through your inverter,
+
+57
+00:02:52,300 --> 00:02:55,700
+and your inverter will have a built-in charge controller that monitors
+
+58
+00:02:55,700 --> 00:02:58,700
+and makes sure that all the voltages and everything going into the batteries
+
+59
+00:02:58,700 --> 00:03:00,500
+are stable so you don't blow stuff up.
+
+60
+00:03:00,500 --> 00:03:03,500
+But the main point of your inverter is to take that DC power
+
+61
+00:03:03,500 --> 00:03:05,400
+that has been stored in your batteries,
+
+62
+00:03:05,400 --> 00:03:08,000
+take it into the inverter, switch it over to AC,
+
+63
+00:03:08,000 --> 00:03:10,500
+which you can then use to power all of your stuff,
+
+64
+00:03:10,500 --> 00:03:12,500
+and this is responsible for the conversion process.
+
+65
+00:03:12,500 --> 00:03:15,700
+And again, this is more of like a traditional off-grid style one,
+
+66
+00:03:15,700 --> 00:03:18,400
+but there's also things like this that you guys might see on a boat,
+
+67
+00:03:18,400 --> 00:03:19,900
+or you might even have a tiny version of this
+
+68
+00:03:19,900 --> 00:03:22,500
+that plugs into a 12-volt socket in your car,
+
+69
+00:03:22,500 --> 00:03:24,600
+and you use it to charge your laptop on a road trip.
+
+70
+00:03:24,600 --> 00:03:27,600
+And again, as you can see, clearly, these are measured in watts,
+
+71
+00:03:27,600 --> 00:03:30,000
+like everything else in a solar power system.
+
+72
+00:03:30,000 --> 00:03:31,900
+And the main thing that you need to focus on
+
+73
+00:03:31,900 --> 00:03:33,700
+when you're looking at inverters is the wattage.
+
+74
+00:03:33,700 --> 00:03:34,700
+How much does it output,
+
+75
+00:03:34,700 --> 00:03:37,300
+which will tell you how much stuff you can run off of it,
+
+76
+00:03:37,300 --> 00:03:40,900
+and the solar input is also a key component to that.
+
+77
+00:03:40,900 --> 00:03:43,600
+How much solar power can it actually allow into it
+
+78
+00:03:43,600 --> 00:03:45,500
+and monitor to send to the batteries.
+
+79
+00:03:45,500 --> 00:03:47,300
+And you might also be looking at a unit like this,
+
+80
+00:03:47,300 --> 00:03:49,000
+which is a portable power station.
+
+81
+00:03:49,000 --> 00:03:51,900
+This literally combines the battery and the inverter
+
+82
+00:03:51,900 --> 00:03:54,500
+and makes it super easy and maneuverable to use.
+
+83
+00:03:54,500 --> 00:03:56,700
+These offer a ton of value in different aspects,
+
+84
+00:03:56,700 --> 00:03:58,700
+like they have all the ports and plugs
+
+85
+00:03:58,700 --> 00:04:00,800
+and everything already built right into the front of them.
+
+86
+00:04:00,800 --> 00:04:02,700
+Most of them come with some sort of light,
+
+87
+00:04:02,700 --> 00:04:05,800
+which is nice if you're moving around and taking this thing with you.
+
+88
+00:04:05,800 --> 00:04:10,900
+And they almost all come somewhere with a solar power input,
+
+89
+00:04:10,900 --> 00:04:13,000
+so you can still plug a solar panel directly into this.
+
+90
+00:04:13,100 --> 00:04:15,300
+So everything that you're learning also applies
+
+91
+00:04:15,300 --> 00:04:17,400
+to these smaller portable power stations,
+
+92
+00:04:17,400 --> 00:04:19,400
+even the bigger portable power stations.
+
+93
+00:04:19,400 --> 00:04:20,400
+But to make it all make sense,
+
+94
+00:04:20,400 --> 00:04:22,600
+we're going to break it down into individual components
+
+95
+00:04:22,600 --> 00:04:24,400
+because you can't actually see the inverter
+
+96
+00:04:24,400 --> 00:04:25,900
+or the batteries inside of this thing.
+
+97
+00:04:25,900 --> 00:04:28,700
+And so to give you guys just a quick visual of an actual system,
+
+98
+00:04:28,700 --> 00:04:31,800
+this is just a simple solar power system that we have mounted up
+
+99
+00:04:31,800 --> 00:04:34,300
+to hopefully help you guys understand just a little bit better.
+
+100
+00:04:34,300 --> 00:04:36,000
+And you can see the main components right away.
+
+101
+00:04:36,000 --> 00:04:38,400
+We have our inverter mounted up on the wall.
+
+102
+00:04:38,400 --> 00:04:40,400
+We have our batteries sitting here right here.
+
+103
+00:04:40,400 --> 00:04:42,900
+We obviously need to get them inside of a proper rack.
+
+104
+00:04:42,900 --> 00:04:45,200
+And the solar panels are outside.
+
+105
+00:04:45,200 --> 00:04:47,800
+So right here, you guys can see behind the compressor,
+
+106
+00:04:47,800 --> 00:04:48,800
+it's kind of awkward.
+
+107
+00:04:48,800 --> 00:04:50,900
+You can see these cables coming in from outside.
+
+108
+00:04:50,900 --> 00:04:52,700
+These are our solar power cables.
+
+109
+00:04:52,700 --> 00:04:57,100
+They're bringing the wattage from on the roof down into the house.
+
+110
+00:04:57,100 --> 00:05:00,200
+They run through this, which is basically a safety switch.
+
+111
+00:05:00,200 --> 00:05:03,800
+Now the power is running through these into the inverter.
+
+112
+00:05:03,800 --> 00:05:06,300
+Now it's not, so I can touch them and I won't get electrocuted.
+
+113
+00:05:06,300 --> 00:05:08,800
+That runs up into the bottom of the inverter.
+
+114
+00:05:08,800 --> 00:05:10,900
+The inverter processes the information.
+
+115
+00:05:10,900 --> 00:05:13,000
+It has a built-in solar charge controller,
+
+116
+00:05:13,000 --> 00:05:15,500
+sends the power out through these cables.
+
+117
+00:05:15,500 --> 00:05:18,600
+This is just a glorified version of a bus bar,
+
+118
+00:05:18,600 --> 00:05:22,100
+sends it into the batteries right here where the power is then stored.
+
+119
+00:05:22,100 --> 00:05:24,600
+All that this is doing is giving us the ability
+
+120
+00:05:24,600 --> 00:05:28,200
+to basically have multiple connections coming off of these batteries
+
+121
+00:05:28,200 --> 00:05:30,400
+without having to have a bunch of different leads
+
+122
+00:05:30,400 --> 00:05:32,800
+bolted onto the battery terminals themselves.
+
+123
+00:05:32,800 --> 00:05:34,200
+It just keeps it a little bit cleaner.
+
+124
+00:05:34,200 --> 00:05:36,300
+You can see right here, these are our AC plugs.
+
+125
+00:05:36,300 --> 00:05:39,000
+They come out from the AC port on the inverter.
+
+126
+00:05:39,000 --> 00:05:41,100
+So this is a 3,000 watt inverter,
+
+127
+00:05:41,100 --> 00:05:44,100
+and it's spitting out a cable right here that goes down to some plugs.
+
+128
+00:05:44,100 --> 00:05:47,300
+We have access to 3,000 watts of power right there.
+
+129
+00:05:47,300 --> 00:05:48,300
+And when we're using those,
+
+130
+00:05:48,300 --> 00:05:51,400
+it's just going to be pulling power back from these batteries
+
+131
+00:05:51,400 --> 00:05:55,100
+through the cables up into the inverter, converting it to AC,
+
+132
+00:05:55,100 --> 00:05:58,900
+because up until this point, it's been DC power, converting it to AC,
+
+133
+00:05:58,900 --> 00:06:01,700
+and then spitting it out down here so we can charge drill batteries.
+
+134
+00:06:01,700 --> 00:06:03,000
+That's all we've been doing so far.
+
+135
+00:06:03,000 --> 00:06:05,600
+And like that, it's very, very simple.
+
+136
+00:06:05,600 --> 00:06:08,400
+This inverter also has the option for AC in.
+
+137
+00:06:08,400 --> 00:06:12,000
+So this is a cord that runs down over to here.
+
+138
+00:06:12,000 --> 00:06:14,800
+And if I plug this guy right here into the wall,
+
+139
+00:06:14,800 --> 00:06:18,100
+you end up putting 120 volts of power from the wall
+
+140
+00:06:18,100 --> 00:06:20,600
+through this cable through the inverter.
+
+141
+00:06:20,600 --> 00:06:24,900
+It inverts it from AC to DC, because now we're putting AC in,
+
+142
+00:06:24,900 --> 00:06:27,300
+and then it sends it over to the batteries for storage.
+
+143
+00:06:27,300 --> 00:06:29,700
+So an analogy that we like to use to make this make sense
+
+144
+00:06:29,700 --> 00:06:31,900
+is literally just your bank account.
+
+145
+00:06:31,900 --> 00:06:34,300
+Your bank account is like your battery bank.
+
+146
+00:06:34,300 --> 00:06:36,800
+Your paycheck is like your solar input,
+
+147
+00:06:36,800 --> 00:06:39,000
+and your spending habits are like your inverter.
+
+148
+00:06:39,000 --> 00:06:42,900
+And so to put numbers to this, say you had $2,000 in your bank account,
+
+149
+00:06:42,900 --> 00:06:45,000
+that's equivalent to your battery bank.
+
+150
+00:06:45,000 --> 00:06:47,200
+And if you have a 1500-watt inverter
+
+151
+00:06:47,200 --> 00:06:50,600
+or a $1,500 spending habit every two weeks,
+
+152
+00:06:50,600 --> 00:06:53,700
+you know that for the next two weeks, you're going to spend about $1,500.
+
+153
+00:06:53,700 --> 00:06:55,600
+You're going to have $500 left.
+
+154
+00:06:55,600 --> 00:06:57,900
+And that's good news, because every two weeks,
+
+155
+00:06:57,900 --> 00:07:01,100
+your solar panels produce another $2,000 paycheck
+
+156
+00:07:01,100 --> 00:07:03,100
+right into your bank account, and you're good to go.
+
+157
+00:07:03,100 --> 00:07:06,600
+And just like everybody's financial situation being completely different,
+
+158
+00:07:06,600 --> 00:07:08,800
+everybody's solar kit could be completely different.
+
+159
+00:07:08,800 --> 00:07:13,200
+You could have a tiny amount of solar, but you get paid every single day.
+
+160
+00:07:13,200 --> 00:07:17,800
+Or you could have a massive solar array that gives you a huge paycheck,
+
+161
+00:07:17,800 --> 00:07:19,100
+but you live somewhere like we do,
+
+162
+00:07:19,100 --> 00:07:21,100
+where you might go three weeks in the winter
+
+163
+00:07:21,100 --> 00:07:22,800
+without getting a paycheck at all.
+
+164
+00:07:22,800 --> 00:07:25,000
+So what you need to make sure is that that battery bank
+
+165
+00:07:25,000 --> 00:07:27,100
+or your checking account has enough money in it,
+
+166
+00:07:27,100 --> 00:07:29,000
+and your spending habits are good enough
+
+167
+00:07:29,000 --> 00:07:31,200
+that you're always going to have enough money in your bank
+
+168
+00:07:31,200 --> 00:07:32,500
+to go do whatever you want
+
+169
+00:07:32,500 --> 00:07:35,500
+while you're waiting for that next paycheck to come from your solar panels.
+
+170
+00:07:35,500 --> 00:07:36,500
+And like I said at the beginning,
+
+171
+00:07:36,500 --> 00:07:38,500
+there is just a few extra components
+
+172
+00:07:38,500 --> 00:07:41,300
+that are not necessarily main components, but are worth noting,
+
+173
+00:07:41,300 --> 00:07:43,300
+because you're probably going to see them in other people's videos
+
+174
+00:07:43,300 --> 00:07:46,400
+or in descriptions for kits or products that you're looking at.
+
+175
+00:07:46,400 --> 00:07:48,900
+And the first one is a charge controller.
+
+176
+00:07:48,900 --> 00:07:51,200
+Now, this is kind of becoming a little more obsolete
+
+177
+00:07:51,200 --> 00:07:53,900
+as a lot of inverters like this one on the wall
+
+178
+00:07:53,900 --> 00:07:55,700
+and the MPP one that I already showed you guys
+
+179
+00:07:55,700 --> 00:07:58,000
+has a charge controller built directly into it.
+
+180
+00:07:58,000 --> 00:08:01,900
+So the solar comes from the panels through the inverter to the batteries.
+
+181
+00:08:01,900 --> 00:08:02,900
+You don't have to worry about it.
+
+182
+00:08:02,900 --> 00:08:06,400
+But what this does here is it takes all of the wonky voltage
+
+183
+00:08:06,400 --> 00:08:08,300
+that's coming out of your solar panels,
+
+184
+00:08:08,300 --> 00:08:11,000
+because as the sun comes in and out behind clouds,
+
+185
+00:08:11,000 --> 00:08:13,100
+your panels are producing more and less voltage.
+
+186
+00:08:13,100 --> 00:08:16,800
+This takes it, smooths it all out, and sends it to your batteries,
+
+187
+00:08:16,800 --> 00:08:19,000
+and makes sure that there's not going to be any overloading
+
+188
+00:08:19,000 --> 00:08:19,900
+or anything like that.
+
+189
+00:08:19,900 --> 00:08:21,500
+You're not going to blow your battery bank up.
+
+190
+00:08:21,500 --> 00:08:23,900
+And that is his main job.
+
+191
+00:08:23,900 --> 00:08:28,100
+Like I said, most inverters nowadays have a solar charge controller built in.
+
+192
+00:08:28,100 --> 00:08:31,700
+But if not, that is one extra component that you might be seeing.
+
+193
+00:08:31,700 --> 00:08:33,800
+You also might be seeing something like this,
+
+194
+00:08:33,900 --> 00:08:36,100
+which is a distributor or even a bigger version
+
+195
+00:08:36,100 --> 00:08:38,600
+like this Lynx distributor right here.
+
+196
+00:08:38,600 --> 00:08:40,900
+You may also know this as a bus bar.
+
+197
+00:08:40,900 --> 00:08:42,800
+And what this does is it basically just makes it
+
+198
+00:08:42,800 --> 00:08:45,800
+so that you don't have to have a bunch of connections on your batteries.
+
+199
+00:08:45,800 --> 00:08:48,200
+So what you can do with a bus bar like this
+
+200
+00:08:48,200 --> 00:08:51,700
+is you can run positive wire from your battery to one post,
+
+201
+00:08:51,700 --> 00:08:55,300
+which then because they're all on the same piece of metal right here,
+
+202
+00:08:55,300 --> 00:08:57,400
+gives power to all of these posts.
+
+203
+00:08:57,400 --> 00:08:59,500
+So you could have your battery coming in
+
+204
+00:08:59,500 --> 00:09:02,600
+and then you could have from this post going out to your inverter,
+
+205
+00:09:02,700 --> 00:09:04,600
+from this post goes to another inverter,
+
+206
+00:09:04,600 --> 00:09:06,700
+and from this post goes to your charge controller.
+
+207
+00:09:06,700 --> 00:09:09,800
+So they all get power and it's all very clean and easy to understand
+
+208
+00:09:09,800 --> 00:09:12,500
+and you could just take one off at a time, something like that.
+
+209
+00:09:12,500 --> 00:09:14,900
+Similarly to how if you look at this system right here,
+
+210
+00:09:14,900 --> 00:09:17,900
+there's some open spaces because we don't have it completely jammed up.
+
+211
+00:09:17,900 --> 00:09:19,400
+But if we wanted to expand that system,
+
+212
+00:09:19,400 --> 00:09:22,600
+we can do so without having to add a bunch of connections and wires
+
+213
+00:09:22,600 --> 00:09:24,600
+directly to the terminal on the battery.
+
+214
+00:09:24,600 --> 00:09:27,700
+You also might see a PV array isolator.
+
+215
+00:09:27,700 --> 00:09:29,700
+And basically what that is is just a switch.
+
+216
+00:09:29,700 --> 00:09:31,100
+We have one right here.
+
+217
+00:09:31,100 --> 00:09:34,100
+And that switch has your solar coming in from the roof
+
+218
+00:09:34,100 --> 00:09:36,000
+and then it runs over to your inverter.
+
+219
+00:09:36,000 --> 00:09:38,900
+And that switch basically just disconnects those wires,
+
+220
+00:09:38,900 --> 00:09:40,700
+which makes it safe to work on your system.
+
+221
+00:09:40,700 --> 00:09:43,000
+So if I was actually going to do any kind of servicing
+
+222
+00:09:43,000 --> 00:09:45,100
+or rewiring of this inverter behind me,
+
+223
+00:09:45,100 --> 00:09:47,800
+I would just kill the switch, which disconnects the power.
+
+224
+00:09:47,800 --> 00:09:50,800
+And now any live power that's coming from the panels on my roof,
+
+225
+00:09:50,800 --> 00:09:53,100
+which are producing voltage in the sun,
+
+226
+00:09:53,100 --> 00:09:54,900
+isn't going to the rest of the wiring
+
+227
+00:09:54,900 --> 00:09:56,800
+and it's safe for me to touch it and change it
+
+228
+00:09:56,800 --> 00:09:58,000
+and do all that kind of stuff.
+
+229
+00:09:58,000 --> 00:09:59,800
+And so that is it. That is the fundamentals
+
+230
+00:09:59,800 --> 00:10:02,000
+and the main components of a solar power system
+
+231
+00:10:02,000 --> 00:10:04,200
+and how all the components work together.
+
+232
+00:10:04,200 --> 00:10:06,900
+I hope this video made sense and I hope it helped some of you guys.
+
+233
+00:10:06,900 --> 00:10:08,700
+If it did, make sure you share it with some friends
+
+234
+00:10:08,700 --> 00:10:11,100
+and help some more people understand some technology
+
+235
+00:10:11,100 --> 00:10:13,800
+that can actually help to better all of our lives.
+
+236
+00:10:13,800 --> 00:10:15,900
+Otherwise, I will catch you guys in the next one.
+
+237
+00:10:15,900 --> 00:10:17,200
+Thank you guys so much for watching.
+
+238
+00:10:17,200 --> 00:10:19,000
+Peace out and stay charged.
+

@@ -1,0 +1,488 @@
+1
+00:00:00,000 --> 00:00:04,000
+Solar energy is pretty amazing.
+
+2
+00:00:04,000 --> 00:00:08,000
+Its generation is emissions-free and it's really cheap.
+
+3
+00:00:08,000 --> 00:00:14,000
+But if something sounds too good to be true, there's gotta be a catch, right?
+
+4
+00:00:14,000 --> 00:00:18,000
+You need to make the solar panels that has a carbon footprint.
+
+5
+00:00:18,000 --> 00:00:24,000
+But solar panels will constitute over double the tonnage of all of today's global plastic waste.
+
+6
+00:00:24,000 --> 00:00:29,000
+Well, that all sounds like solar energy is not as green as a lot of us might think.
+
+7
+00:00:30,000 --> 00:00:32,000
+Is that really true?
+
+8
+00:00:32,000 --> 00:00:36,000
+We'll take a look at three big criticisms solar energy faces.
+
+9
+00:00:36,000 --> 00:00:40,000
+Plus we'll tell you why you might be walking on old solar panels
+
+10
+00:00:40,000 --> 00:00:43,000
+and what all of this has to do with Breaking Bad.
+
+11
+00:00:43,000 --> 00:00:45,000
+Let's get going.
+
+12
+00:00:50,000 --> 00:00:54,000
+First, let's take a look at solar energy's impact on the climate.
+
+13
+00:00:55,000 --> 00:00:59,000
+Solar panels produce electricity without creating emissions,
+
+14
+00:00:59,000 --> 00:01:03,000
+which sounds pretty awesome, but it's also not the whole story.
+
+15
+00:01:05,000 --> 00:01:08,000
+Producing them in particular uses lots of energy.
+
+16
+00:01:08,000 --> 00:01:14,000
+Raw materials have to be mined, transported, processed, then the whole thing has to be assembled.
+
+17
+00:01:14,000 --> 00:01:19,000
+And as our economies still largely run on fossil fuel, all this means greenhouse gas emissions.
+
+18
+00:01:19,000 --> 00:01:22,000
+But the question is, how much?
+
+19
+00:01:22,000 --> 00:01:25,000
+And how much is that compared to other sources of energy?
+
+20
+00:01:25,000 --> 00:01:28,000
+Well, to answer that, there's a thing called...
+
+21
+00:01:28,000 --> 00:01:30,000
+Life-cycle assessment.
+
+22
+00:01:30,000 --> 00:01:33,000
+This is Gavin Heath, who's been studying this for many years,
+
+23
+00:01:33,000 --> 00:01:35,000
+so we'll just let him explain how it works.
+
+24
+00:01:35,000 --> 00:01:37,000
+In the context of electricity generation,
+
+25
+00:01:37,000 --> 00:01:41,000
+the service that's being provided is the generation of a kilowatt hour.
+
+26
+00:01:41,000 --> 00:01:48,000
+The role of life-cycle assessment is to do as comprehensive and complete
+
+27
+00:01:48,000 --> 00:01:54,000
+an accounting of, for instance, the greenhouse gas emissions that are emitted
+
+28
+00:01:54,000 --> 00:01:57,000
+that are attributable to that kilowatt hour.
+
+29
+00:01:57,000 --> 00:01:59,000
+The results are this.
+
+30
+00:01:59,000 --> 00:02:05,000
+On average, solar energy emits around 40 grams of CO2 equivalent per kilowatt hour it produces,
+
+31
+00:02:05,000 --> 00:02:13,000
+which is really, really low compared to fossil fuels like natural gas at 500 grams or coal at 1,000.
+
+32
+00:02:13,000 --> 00:02:18,000
+But then again, sun power does emit a little bit more CO2 than wind power.
+
+33
+00:02:18,000 --> 00:02:20,000
+What do we make of that?
+
+34
+00:02:20,000 --> 00:02:25,000
+It shouldn't really be a choice at this point of life-cycle greenhouse gas emissions
+
+35
+00:02:25,000 --> 00:02:27,000
+between different renewables.
+
+36
+00:02:27,000 --> 00:02:31,000
+They all provide significant benefit when displacing conventional.
+
+37
+00:02:31,000 --> 00:02:35,000
+What's more is that solar energy has been becoming more and more efficient,
+
+38
+00:02:35,000 --> 00:02:38,000
+which could further push down life-cycle emissions.
+
+39
+00:02:38,000 --> 00:02:43,000
+In future, there might even be completely new solar technologies like perovskite modules.
+
+40
+00:02:43,000 --> 00:02:49,000
+These promise to use less energy in production and to convert even more sunlight into electricity.
+
+41
+00:02:49,000 --> 00:02:52,000
+And then there's a kind of snowball effect.
+
+42
+00:02:52,000 --> 00:02:56,000
+The more solar gets deployed, the cleaner it will become to produce even more.
+
+43
+00:02:56,000 --> 00:03:01,000
+So, yes, strictly speaking, solar energy isn't completely emissions-free,
+
+44
+00:03:01,000 --> 00:03:05,000
+but it is already one of the climate-friendliest energy sources we have.
+
+45
+00:03:08,000 --> 00:03:13,000
+Next up, let's take a look at what actually goes into making all these panels.
+
+46
+00:03:15,000 --> 00:03:19,000
+To produce solar cells, you need quite a few chemical substances.
+
+47
+00:03:19,000 --> 00:03:25,000
+For example, the process of refining the silicon produces silicon tetrachloride.
+
+48
+00:03:25,000 --> 00:03:31,000
+It can be recycled and then reused, but it's not really clear whether manufacturers always do that.
+
+49
+00:03:31,000 --> 00:03:37,000
+If it ends up in the water, it can have devastating effects on the environment and people's health.
+
+50
+00:03:37,000 --> 00:03:42,000
+Or take hydrofluoric acid, which is needed to clean the solar wafers during production.
+
+51
+00:03:42,000 --> 00:03:46,000
+It's a highly corrosive acid that needs to be handled very carefully.
+
+52
+00:03:46,000 --> 00:03:51,000
+By the way, it's the same stuff that Walt and Jesse use in Breaking Bad to dissolve their enemies,
+
+53
+00:03:51,000 --> 00:03:54,000
+but that's just a side note here.
+
+54
+00:03:55,000 --> 00:04:01,000
+We have a lot of hazardous chemicals of concern that are used to make solar panels.
+
+55
+00:04:01,000 --> 00:04:05,000
+This is Sheila Davis of the Silicon Valley Toxics Coalition.
+
+56
+00:04:05,000 --> 00:04:09,000
+She developed the Solar Scorecard that ranks manufacturers by their sustainability.
+
+57
+00:04:10,000 --> 00:04:16,000
+We don't want to solve the climate problem at the expense of other important environmental issues
+
+58
+00:04:16,000 --> 00:04:25,000
+like hazardous waste issues or resource issues or chemical issues that are toxic issues.
+
+59
+00:04:25,000 --> 00:04:31,000
+And that's pretty much the problem with solar.
+
+60
+00:04:31,000 --> 00:04:34,000
+So it is green, but it's only green in one phase.
+
+61
+00:04:34,000 --> 00:04:37,000
+We want to make sure it's green throughout its life cycle.
+
+62
+00:04:37,000 --> 00:04:41,000
+Another problem is that, depending on the type of solar cell and manufacturer,
+
+63
+00:04:41,000 --> 00:04:46,000
+hazardous materials like lead, cadmium or arsenic can end up in the modules.
+
+64
+00:04:46,000 --> 00:04:49,000
+But increasingly there are also alternatives.
+
+65
+00:04:49,000 --> 00:04:54,000
+And one of the key components of finding safer alternatives is being able to perform
+
+66
+00:04:54,000 --> 00:04:57,000
+what they call an alternative chemical assessment.
+
+67
+00:04:57,000 --> 00:05:02,000
+And luckily right now we have the capacity to do this.
+
+68
+00:05:02,000 --> 00:05:09,000
+Ten years ago we might not, but now we have artificial intelligence, we have machine learning,
+
+69
+00:05:09,000 --> 00:05:15,000
+we have the Internet of Things, all these computer enabling technologies
+
+70
+00:05:15,000 --> 00:05:21,000
+that allow us to find safer alternatives much cheaper.
+
+71
+00:05:21,000 --> 00:05:25,000
+So yes, the chemicals needed to make solar cells are problematic.
+
+72
+00:05:25,000 --> 00:05:29,000
+There really needs to be pressure on the industry to come up with alternatives
+
+73
+00:05:29,000 --> 00:05:31,000
+and make the switch once they find them.
+
+74
+00:05:32,000 --> 00:05:37,000
+And finally, let's take a look at where all these panels go to die.
+
+75
+00:05:37,000 --> 00:05:41,000
+Solar panels last around 30 years, often even longer.
+
+76
+00:05:41,000 --> 00:05:44,000
+But at some point they reach the end of their life.
+
+77
+00:05:44,000 --> 00:05:48,000
+As of now the waste heap of discarded panels is still relatively low,
+
+78
+00:05:48,000 --> 00:05:51,000
+about 250,000 metric tons.
+
+79
+00:05:51,000 --> 00:05:56,000
+But by 2050 it's expected to grow up to 78 million metric tons.
+
+80
+00:05:56,000 --> 00:06:01,000
+That would be more than 200 Empire State buildings of old solar panels.
+
+81
+00:06:02,000 --> 00:06:07,000
+Well, you know, now we can see that it's going to be a problem,
+
+82
+00:06:07,000 --> 00:06:12,000
+that of course in the next 10 years or 15 years it's going to be a major crisis.
+
+83
+00:06:12,000 --> 00:06:17,000
+Where old panels would pile onto the mountains of e-waste we are already struggling to deal with.
+
+84
+00:06:17,000 --> 00:06:23,000
+The good news is that solar panels are recyclable and it's already being done, mainly in the EU.
+
+85
+00:06:23,000 --> 00:06:29,000
+Governments here made it compulsory for manufacturers to make sure their used panels get recycled.
+
+86
+00:06:30,000 --> 00:06:34,000
+Facilities like this one already recover a good chunk of the materials.
+
+87
+00:06:34,000 --> 00:06:37,000
+But there's also some bad news.
+
+88
+00:06:37,000 --> 00:06:40,000
+The recovered silicon, for example, isn't of high purity yet,
+
+89
+00:06:40,000 --> 00:06:44,000
+which means we can't really use it to make new solar panels.
+
+90
+00:06:44,000 --> 00:06:48,000
+Instead it goes into other stuff like shoe soles.
+
+91
+00:06:48,000 --> 00:06:51,000
+And then there's another problem.
+
+92
+00:06:53,000 --> 00:06:56,000
+The cost of recycling is relatively high.
+
+93
+00:06:56,000 --> 00:07:03,000
+And that's partially at least because there's not yet that many modules to recycle.
+
+94
+00:07:03,000 --> 00:07:07,000
+This means in places without legislation, like the USA or China,
+
+95
+00:07:07,000 --> 00:07:10,000
+it's still cheaper to throw old modules into landfills,
+
+96
+00:07:10,000 --> 00:07:13,000
+including all the valuable materials they're made with.
+
+97
+00:07:13,000 --> 00:07:18,000
+Recycling needs to become profitable or we might have a real problem in our hands.
+
+98
+00:07:18,000 --> 00:07:21,000
+There would be many, many, many solar panels that are landfilled.
+
+99
+00:07:21,000 --> 00:07:23,000
+I cannot imagine that.
+
+100
+00:07:24,000 --> 00:07:27,000
+Yun Luo is the CEO of Rosy Solar,
+
+101
+00:07:27,000 --> 00:07:30,000
+a French startup that's come up with a new recycling process
+
+102
+00:07:30,000 --> 00:07:34,000
+and focuses on recovering the most valuable materials at high purity.
+
+103
+00:07:34,000 --> 00:07:38,000
+Actually, the economic return of the glass is not that high.
+
+104
+00:07:38,000 --> 00:07:43,000
+So we try to integrate also how much value that has to be recycled.
+
+105
+00:07:43,000 --> 00:07:51,000
+So silicon and silver together, it's about 3% of the total weight only.
+
+106
+00:07:51,000 --> 00:07:56,000
+It has 70, even more than 70% of the economic value.
+
+107
+00:07:57,000 --> 00:08:01,000
+With their recycling method, the company says these materials could be recovered at a profit
+
+108
+00:08:01,000 --> 00:08:04,000
+and then go back into making more solar panels.
+
+109
+00:08:04,000 --> 00:08:08,000
+They're currently working on opening their first plant at the end of 2022.
+
+110
+00:08:10,000 --> 00:08:13,000
+In principle, if we can really establish a circular economy,
+
+111
+00:08:13,000 --> 00:08:20,000
+we will not need to redo or re-manufacture all these raw materials.
+
+112
+00:08:20,000 --> 00:08:23,000
+So the good news is that solar panels can be recycled.
+
+113
+00:08:23,000 --> 00:08:26,000
+The bad news is that lots of them aren't yet.
+
+114
+00:08:26,000 --> 00:08:28,000
+So what does all this mean?
+
+115
+00:08:28,000 --> 00:08:31,000
+Well, yes, solar power is not entirely green.
+
+116
+00:08:31,000 --> 00:08:34,000
+But that definitely doesn't mean we should turn our backs on it.
+
+117
+00:08:34,000 --> 00:08:36,000
+Its benefits are way too great for that.
+
+118
+00:08:36,000 --> 00:08:41,000
+Instead, we should openly address its problems and figure out how we can fix them.
+
+119
+00:08:42,000 --> 00:08:44,000
+Now, we'd like to hear your thoughts on this.
+
+120
+00:08:44,000 --> 00:08:48,000
+How should we deal with the not-so-green sides of green technologies?
+
+121
+00:08:48,000 --> 00:08:49,000
+Let us know in the comments.
+
+122
+00:08:49,000 --> 00:08:54,000
+And if you like this video, please hit subscribe because we have more coming out for you every Friday.
+

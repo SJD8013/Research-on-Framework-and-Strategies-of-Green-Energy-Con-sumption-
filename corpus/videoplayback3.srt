@@ -1,0 +1,444 @@
+1
+00:00:00,000 --> 00:00:04,800
+Renewable energy, like wind and solar, has created a hidden infrastructure problem.
+
+2
+00:00:04,800 --> 00:00:08,880
+The issue is that power grids, which carry electricity to homes and businesses,
+
+3
+00:00:08,880 --> 00:00:10,800
+weren't designed for wind and solar.
+
+4
+00:00:10,800 --> 00:00:14,960
+And even though renewables have become a larger part of the overall power supply,
+
+5
+00:00:14,960 --> 00:00:17,520
+grid infrastructure hasn't kept up.
+
+6
+00:00:17,520 --> 00:00:21,040
+It's why some grid experts say renewables contributed to the
+
+7
+00:00:21,040 --> 00:00:24,560
+severity of the blackout across Spain and Portugal in April.
+
+8
+00:00:24,560 --> 00:00:29,200
+So we asked a mechanical engineer with over 15 years of experience to explain
+
+9
+00:00:29,200 --> 00:00:34,320
+the hidden risks of renewables and three ways to make the grid more resilient to disruptions.
+
+10
+00:00:35,120 --> 00:00:39,920
+Renewable power, wind and solar specifically, don't provide something we call
+
+11
+00:00:39,920 --> 00:00:43,920
+inherent rotational inertia, which is something that has provided stability
+
+12
+00:00:43,920 --> 00:00:47,600
+to the grid for decades since basically it was first invented.
+
+13
+00:00:48,160 --> 00:00:53,280
+Conventional power plants like coal and natural gas have inertia built into their design.
+
+14
+00:00:53,840 --> 00:00:57,200
+This is a 3D printed model of a gas turbine.
+
+15
+00:00:57,200 --> 00:01:02,720
+So we burn the natural gas here and it creates this large spinning piece of rotating machinery.
+
+16
+00:01:02,720 --> 00:01:06,000
+And this thing, this whole deal, is connected to a generator
+
+17
+00:01:06,000 --> 00:01:08,720
+that might be sitting over here that produces our electricity.
+
+18
+00:01:08,720 --> 00:01:13,120
+All conventional power plants produce electricity that matches the frequency on the grid,
+
+19
+00:01:13,120 --> 00:01:14,960
+which is 60 hertz in the U.S.
+
+20
+00:01:14,960 --> 00:01:18,160
+And all the power generators, they all need to be in sync.
+
+21
+00:01:18,160 --> 00:01:21,600
+If a power plant goes down, the inertia provides buffer time
+
+22
+00:01:21,600 --> 00:01:23,840
+for other energy sources to jump in.
+
+23
+00:01:23,920 --> 00:01:27,600
+Imagine how if you're riding a bike and you stop pedaling,
+
+24
+00:01:27,600 --> 00:01:29,280
+you continue to move forward.
+
+25
+00:01:29,280 --> 00:01:30,240
+That's inertia.
+
+26
+00:01:30,240 --> 00:01:34,640
+The momentum that you have would help you get up the initial portion of that hill.
+
+27
+00:01:34,640 --> 00:01:38,080
+The grid can only tolerate a small change in frequency.
+
+28
+00:01:38,080 --> 00:01:41,520
+Anything too drastic and power plants will disconnect from the grid
+
+29
+00:01:41,520 --> 00:01:43,600
+to protect themselves from damage.
+
+30
+00:01:43,600 --> 00:01:47,120
+Using more renewable energy and fewer conventional power sources
+
+31
+00:01:47,120 --> 00:01:49,760
+means there's less inherent inertia in the network,
+
+32
+00:01:49,760 --> 00:01:52,560
+which can increase the risk of widespread blackouts.
+
+33
+00:01:52,560 --> 00:01:55,760
+Solar, by its nature, is not actually rotating.
+
+34
+00:01:55,760 --> 00:01:58,240
+And wind turbines, even though they are spinning,
+
+35
+00:01:58,240 --> 00:02:01,440
+don't rotate at speeds that match the frequency of the grid.
+
+36
+00:02:01,440 --> 00:02:05,920
+So one of the best solutions to address the lack of inherent rotational inertia
+
+37
+00:02:05,920 --> 00:02:08,960
+is to use a grid-forming inverter.
+
+38
+00:02:08,960 --> 00:02:13,600
+This technology essentially provides renewable energy with synthetic inertia.
+
+39
+00:02:13,600 --> 00:02:17,600
+Most inverters at renewable power plants today are grid following,
+
+40
+00:02:17,600 --> 00:02:20,320
+meaning they rely on the grid's voltage and frequency.
+
+41
+00:02:20,320 --> 00:02:24,560
+So if there's an outage, the inverter loses its reference and can't function.
+
+42
+00:02:24,560 --> 00:02:26,960
+Grid-forming inverters are more advanced.
+
+43
+00:02:26,960 --> 00:02:30,640
+They can operate independently and support the grid when there's a disruption.
+
+44
+00:02:30,640 --> 00:02:31,760
+Here's how they work.
+
+45
+00:02:31,760 --> 00:02:34,560
+The solar panel produces direct current.
+
+46
+00:02:34,560 --> 00:02:37,520
+You could imagine it as sort of a constant supply of current
+
+47
+00:02:37,520 --> 00:02:38,800
+coming out of the solar panel.
+
+48
+00:02:38,800 --> 00:02:41,600
+But our grid operates on alternating current.
+
+49
+00:02:41,600 --> 00:02:43,840
+And so we need to take this blue line
+
+50
+00:02:43,840 --> 00:02:49,440
+and we need to turn it into a waveform that's operating at 60 hertz.
+
+51
+00:02:49,440 --> 00:02:51,440
+That's what a grid-forming inverter does.
+
+52
+00:02:51,440 --> 00:02:53,920
+And because it's adjusting everything electronically,
+
+53
+00:02:53,920 --> 00:02:58,080
+it can react to frequency changes much faster than a conventional generator.
+
+54
+00:02:58,080 --> 00:03:01,120
+It also has an endless supply of synthetic inertia.
+
+55
+00:03:01,120 --> 00:03:03,840
+Grid-forming inverters are really, really great
+
+56
+00:03:03,840 --> 00:03:06,880
+at allowing us to, say, build a microgrid.
+
+57
+00:03:06,880 --> 00:03:09,760
+So imagine a military installation, for instance.
+
+58
+00:03:09,760 --> 00:03:13,920
+But Todd says they're not as effective when it comes to managing a larger region.
+
+59
+00:03:13,920 --> 00:03:18,400
+You could imagine you've got all these different regions of some state
+
+60
+00:03:18,480 --> 00:03:19,760
+that are all connected.
+
+61
+00:03:19,760 --> 00:03:22,160
+They all now need to be synchronized.
+
+62
+00:03:22,160 --> 00:03:25,680
+With rotational inertia, we have decades and decades
+
+63
+00:03:25,680 --> 00:03:30,000
+of understanding and history of managing across large regions.
+
+64
+00:03:30,000 --> 00:03:32,400
+With an increasing penetration of renewables,
+
+65
+00:03:32,400 --> 00:03:36,240
+we find ourselves in a new world where we have new challenges to address.
+
+66
+00:03:36,240 --> 00:03:39,440
+Grid-forming inverters also require additional measurements,
+
+67
+00:03:39,440 --> 00:03:41,760
+like voltage, frequency, and temperature.
+
+68
+00:03:41,760 --> 00:03:43,760
+And that can be done by imagining, say,
+
+69
+00:03:43,760 --> 00:03:47,040
+we put in a whole bunch of instrumentation all over the grid
+
+70
+00:03:47,840 --> 00:03:51,680
+to make sure that we've got awareness on what's happening
+
+71
+00:03:51,680 --> 00:03:55,360
+at each location or within the transmission line on the grid.
+
+72
+00:03:55,360 --> 00:03:59,360
+Todd's second solution to renewable energy's lack of inherent inertia
+
+73
+00:03:59,360 --> 00:04:01,680
+is something called a synchronous condenser.
+
+74
+00:04:01,680 --> 00:04:06,320
+I am a mechanical engineer, and so I'm a bit of a sucker for rotational machines.
+
+75
+00:04:06,320 --> 00:04:09,200
+And a synchronous condenser is just that, a large,
+
+76
+00:04:09,200 --> 00:04:13,520
+spinning piece of machinery similar to the gas turbine model you saw earlier.
+
+77
+00:04:13,520 --> 00:04:17,360
+Instead of actually injecting natural gas into this system,
+
+78
+00:04:17,360 --> 00:04:20,240
+we actually take electricity from the solar panel
+
+79
+00:04:20,240 --> 00:04:24,480
+and we get this large spinning mass that provides additional rotational inertia.
+
+80
+00:04:24,480 --> 00:04:28,000
+He says, ideally, this should be paired with a grid-forming inverter
+
+81
+00:04:28,000 --> 00:04:29,520
+to get the best of both worlds.
+
+82
+00:04:29,520 --> 00:04:31,600
+There is a trade-off that we have to acknowledge.
+
+83
+00:04:31,600 --> 00:04:34,880
+Not all that electricity is being sold into the marketplace.
+
+84
+00:04:34,880 --> 00:04:39,520
+Instead, some of that electricity needs to go into spinning this large piece of steel.
+
+85
+00:04:39,520 --> 00:04:41,520
+It's essentially like buying insurance.
+
+86
+00:04:41,520 --> 00:04:46,800
+It's a cost that is incurred, but it provides some level of risk adjustment benefit
+
+87
+00:04:46,800 --> 00:04:50,800
+to the overall grid so that it ensures that it continues to operate reliably.
+
+88
+00:04:51,360 --> 00:04:55,360
+So our third opportunity to improve the resilience of the grid
+
+89
+00:04:55,360 --> 00:04:57,600
+would be to have backup power supply.
+
+90
+00:04:57,600 --> 00:05:01,520
+What we call Battery Energy Storage Systems, or BESS.
+
+91
+00:05:01,520 --> 00:05:04,720
+So there's a transmission tower that's out here in the distance,
+
+92
+00:05:04,720 --> 00:05:07,280
+and we provide power along these transmission lines,
+
+93
+00:05:07,280 --> 00:05:11,840
+and then eventually it gets dropped down to this battery energy storage system.
+
+94
+00:05:11,840 --> 00:05:17,040
+It stores power in one location, and it has a large set of inverters in another location.
+
+95
+00:05:17,040 --> 00:05:21,360
+And so the battery, this fills up with energy over time,
+
+96
+00:05:21,360 --> 00:05:23,440
+and then it gets provided to these inverters,
+
+97
+00:05:23,440 --> 00:05:28,800
+and then those inverters eventually will feed back power into the grid when it is needed.
+
+98
+00:05:28,800 --> 00:05:30,560
+If there's an unexpected outage,
+
+99
+00:05:30,560 --> 00:05:34,000
+batteries can deploy excess energy to stabilize the grid.
+
+100
+00:05:34,000 --> 00:05:39,440
+The use of battery energy storage systems has been increasing at a significant rate
+
+101
+00:05:39,440 --> 00:05:41,040
+over the last handful of years.
+
+102
+00:05:41,040 --> 00:05:44,720
+But prior to that, the cost of batteries were very high.
+
+103
+00:05:44,720 --> 00:05:48,400
+Now the cost of batteries have declined so dramatically
+
+104
+00:05:48,400 --> 00:05:50,880
+that this is a solution set that is being brought to bear
+
+105
+00:05:50,880 --> 00:05:54,320
+in significant quantities all across the world.
+
+106
+00:05:54,320 --> 00:05:58,960
+As renewable energy becomes more prevalent, Todd says the key to reducing the risk of
+
+107
+00:05:58,960 --> 00:06:03,520
+widespread outages is to keep building and improving the infrastructure supporting it.
+
+108
+00:06:03,520 --> 00:06:05,440
+All energy sources have trade-offs.
+
+109
+00:06:05,440 --> 00:06:06,720
+There is no silver bullet.
+
+110
+00:06:06,720 --> 00:06:08,960
+It's critical for us to keep thinking about
+
+111
+00:06:08,960 --> 00:06:13,280
+how do we design in a way that we best balance all of these trade-offs.
+

@@ -1,0 +1,2880 @@
+1
+00:00:00,000 --> 00:00:03,580
+We need to think about the problem in all its breadth.
+
+2
+00:00:03,580 --> 00:00:08,520
+We need the existing economically viable pieces, and then how can governments help to grease
+
+3
+00:00:08,520 --> 00:00:12,600
+the skids for some of those maybe more challenging technologies?
+
+4
+00:00:12,600 --> 00:00:18,400
+Hi, I'm Dean Somerville, and welcome back to Energy in Conversation, the podcast that
+
+5
+00:00:18,400 --> 00:00:22,640
+takes a look into our energy future through the eyes of people leading the way.
+
+6
+00:00:22,640 --> 00:00:26,120
+This season, we're featuring young energy professionals on the podcast as part of
+
+7
+00:00:26,120 --> 00:00:28,240
+our Generation 2050 initiative.
+
+8
+00:00:28,800 --> 00:00:32,520
+They'll be the industry's leaders in 2050, when the world will look very different from
+
+9
+00:00:32,520 --> 00:00:33,520
+today.
+
+10
+00:00:33,520 --> 00:00:37,560
+The world's commitment to hold global temperature rise to well below 2 degrees C is going
+
+11
+00:00:37,560 --> 00:00:41,160
+to involve big changes to large-scale infrastructure.
+
+12
+00:00:41,160 --> 00:00:43,080
+But how are we going to pay for it?
+
+13
+00:00:43,080 --> 00:00:48,040
+Global investment in the low-carbon energy transition hit $500 billion in 2020, but
+
+14
+00:00:48,040 --> 00:00:51,840
+we need to go much further and faster to reach our targets.
+
+15
+00:00:51,840 --> 00:00:56,640
+On this episode, Lawrence Slade, who leads the Global Infrastructure Investor Association,
+
+16
+00:00:56,640 --> 00:01:01,280
+talks with two young energy professionals who understand all the ins and outs of financing
+
+17
+00:01:01,280 --> 00:01:03,800
+forward-looking energy projects.
+
+18
+00:01:03,800 --> 00:01:06,440
+A few notes before we jump into the conversation.
+
+19
+00:01:06,440 --> 00:01:11,520
+You'll hear our guests talk about ESG, or environmental, social, and corporate governance.
+
+20
+00:01:11,520 --> 00:01:15,280
+These are terms for measuring the environmental and social impacts of a company, as well
+
+21
+00:01:15,280 --> 00:01:16,840
+as how it's managed.
+
+22
+00:01:16,840 --> 00:01:21,040
+Specific to this conversation, many companies are taking a stance on issues like climate
+
+23
+00:01:21,040 --> 00:01:24,600
+change or social justice, and changing how they operate.
+
+24
+00:01:24,600 --> 00:01:29,440
+This has been motivated by employees, customers, and investors, and is an important driver of
+
+25
+00:01:29,440 --> 00:01:31,840
+investment in the low-carbon transition.
+
+26
+00:01:31,840 --> 00:01:37,280
+They also discuss the United Nations Sustainable Development Goals, or SDGs.
+
+27
+00:01:37,280 --> 00:01:42,400
+These 17 goals for 2030 range from ending poverty and hunger, to taking urgent action
+
+28
+00:01:42,400 --> 00:01:46,360
+to combat climate change, and all these goals are interconnected.
+
+29
+00:01:46,360 --> 00:01:51,200
+And a final note, for those of you not familiar with CCS or CCUS, that's
+
+30
+00:01:51,800 --> 00:01:59,160
+Basically, it involves collecting carbon dioxide from a source and either using it for another
+
+31
+00:01:59,160 --> 00:02:03,200
+purpose or storing it for as long as possible away from the atmosphere, lessening its
+
+32
+00:02:03,200 --> 00:02:04,480
+effect on the climate.
+
+33
+00:02:04,480 --> 00:02:07,640
+If you're interested in the topic, please check out episode two from this season
+
+34
+00:02:07,640 --> 00:02:09,680
+of our podcast for more.
+
+35
+00:02:09,680 --> 00:02:13,880
+Without further ado, enjoy the conversation on financing the low-carbon transition.
+
+36
+00:02:13,880 --> 00:02:21,200
+So, welcome everyone to the Energy in Conversation podcast.
+
+37
+00:02:21,200 --> 00:02:25,840
+We're going to focus today on financing the low-carbon transition.
+
+38
+00:02:25,840 --> 00:02:30,560
+And I think what we're really picking up on is just how much money is going to be
+
+39
+00:02:30,560 --> 00:02:35,920
+needed to be spent to deliver our net zero ambitions by 2050.
+
+40
+00:02:35,920 --> 00:02:40,920
+The key question, I think, is how industry governments and investors can use green finance
+
+41
+00:02:40,920 --> 00:02:43,440
+to enable that low-carbon transition.
+
+42
+00:02:43,480 --> 00:02:46,320
+For those of you who don't know me, my name is Lawrence Slade.
+
+43
+00:02:46,320 --> 00:02:51,600
+I'm the chief executive of the Global Infrastructure Investor Association.
+
+44
+00:02:51,600 --> 00:02:56,360
+And I'm really delighted to be joined this afternoon by two experts on the topic.
+
+45
+00:02:56,360 --> 00:03:00,200
+So, to kick things off, I'm going to ask Anne and Falco to just quickly introduce
+
+46
+00:03:00,200 --> 00:03:03,760
+themselves. So, perhaps I can go to you first, Anne.
+
+47
+00:03:03,760 --> 00:03:08,840
+Yep. So, my name is Anne Munoretto, and I'm a senior manager in EY's
+
+48
+00:03:08,840 --> 00:03:11,440
+Climate Change and Sustainability Services Practice.
+
+49
+00:03:11,440 --> 00:03:16,240
+And so, what that means is that every day I support clients on topics like how do I
+
+50
+00:03:16,240 --> 00:03:20,360
+navigate all these different environmental, social and governance issues, which are most
+
+51
+00:03:20,360 --> 00:03:23,720
+important to my business, my stakeholders, what we do about them.
+
+52
+00:03:23,720 --> 00:03:27,160
+And I've been focusing specifically on climate risk for the last several years.
+
+53
+00:03:27,160 --> 00:03:29,760
+I'm a certified public accountant based in Chicago.
+
+54
+00:03:30,440 --> 00:03:32,600
+Great stuff. Thanks very much, Anne. Over to you, Falco.
+
+55
+00:03:32,600 --> 00:03:34,600
+Yeah. Hello, my name is Falco van Wisse.
+
+56
+00:03:34,600 --> 00:03:38,800
+I'm working with Neptune as a head of asset management and business development
+
+57
+00:03:38,800 --> 00:03:41,120
+in the Netherlands. Neptune is basically one of the leading
+
+58
+00:03:41,120 --> 00:03:46,000
+independent E&P companies in the North Sea, also in northern parts of Africa and Asia
+
+59
+00:03:46,000 --> 00:03:50,440
+Pacific. And in my role, it's basically consisting of two focus areas.
+
+60
+00:03:50,440 --> 00:03:54,840
+One is strategy and optimization of strategic decision making for our existing
+
+61
+00:03:54,840 --> 00:03:58,480
+portfolio of assets. And on the other hand, I'm also focusing on business
+
+62
+00:03:58,480 --> 00:04:02,960
+development of exploration and production and also new energy activities.
+
+63
+00:04:02,960 --> 00:04:07,600
+And in the Netherlands, we primarily focus on CO2 storage and hydrogen.
+
+64
+00:04:07,600 --> 00:04:13,040
+You both come from a finance business background, obviously with an energy focus.
+
+65
+00:04:13,040 --> 00:04:18,840
+How do you find that sustainability and environmental concerns are making an impact?
+
+66
+00:04:18,840 --> 00:04:23,120
+And has that changed in the last year or during the course of your career?
+
+67
+00:04:23,120 --> 00:04:27,040
+When I was studying in school, I was studying accounting, but also environmental studies.
+
+68
+00:04:27,040 --> 00:04:30,360
+And at the time, people said, well, that's a really odd combination.
+
+69
+00:04:30,360 --> 00:04:32,760
+This was now, you know, 10 or 12 years ago.
+
+70
+00:04:32,760 --> 00:04:36,760
+The difference is that people now say, well, naturally, of course, we're going to need
+
+71
+00:04:36,800 --> 00:04:39,320
+accounting in environmental studies, in energy.
+
+72
+00:04:39,320 --> 00:04:41,680
+We're going to need all sorts of disciplines to help tackle this.
+
+73
+00:04:41,680 --> 00:04:46,320
+It's de facto that now ESG climate risk are just part of how companies,
+
+74
+00:04:46,320 --> 00:04:50,200
+how industry, how governments have to think about solving these problems together.
+
+75
+00:04:50,200 --> 00:04:54,320
+Turning to you, Falco, you mentioned strategic decision making,
+
+76
+00:04:54,320 --> 00:04:57,760
+looking at the business development aspects in your role.
+
+77
+00:04:57,760 --> 00:05:01,600
+How do you see the changing risks and rewards for investors when you're
+
+78
+00:05:01,600 --> 00:05:03,960
+looking at your business growth plans?
+
+79
+00:05:04,000 --> 00:05:07,440
+My career isn't that long, so it's a bit less than a decade.
+
+80
+00:05:07,440 --> 00:05:12,520
+But in that time, sustainability really became a whole topic within the field of finance.
+
+81
+00:05:12,520 --> 00:05:14,600
+For most businesses, this is quite new.
+
+82
+00:05:14,600 --> 00:05:19,120
+So it's a complex environment when thinking about new business models,
+
+83
+00:05:19,120 --> 00:05:22,920
+for example, where we're working around carbon capture and storage and hydrogen.
+
+84
+00:05:22,920 --> 00:05:25,600
+It's important to understand the risks and, of course,
+
+85
+00:05:25,600 --> 00:05:28,120
+the reward that is coming from those projects.
+
+86
+00:05:28,120 --> 00:05:31,320
+I think it's key, basically, to differentiate the operational risk
+
+87
+00:05:31,320 --> 00:05:33,640
+that we would have in any course of business.
+
+88
+00:05:33,680 --> 00:05:36,040
+We have to understand the maturity of the technology.
+
+89
+00:05:36,040 --> 00:05:39,480
+That could be different when you're comparing hydrogen projects to offshore wind,
+
+90
+00:05:39,480 --> 00:05:43,800
+for example, which is already there for a while now and that really starts to mature.
+
+91
+00:05:43,800 --> 00:05:46,960
+The risk profile basically changes over time.
+
+92
+00:05:46,960 --> 00:05:53,000
+What do you sense that CEOs and CFOs should be doing in their roles as leaders?
+
+93
+00:05:53,000 --> 00:05:56,240
+As you say, ESG has become much, much more important.
+
+94
+00:05:56,240 --> 00:05:58,320
+We also have the UNSDGs, of course.
+
+95
+00:05:58,320 --> 00:06:00,640
+If I'm a CEO and you're advising me,
+
+96
+00:06:00,680 --> 00:06:03,800
+what's the sort of the package of advice you're giving at the moment?
+
+97
+00:06:04,440 --> 00:06:07,160
+On the side of the pond, we're trying to catch up to you guys a little.
+
+98
+00:06:07,160 --> 00:06:10,040
+But even in the US, just a year and a half ago,
+
+99
+00:06:10,040 --> 00:06:13,120
+one in four assets under professional management
+
+100
+00:06:13,120 --> 00:06:16,440
+were in some sort of investing scheme related to ESG.
+
+101
+00:06:16,440 --> 00:06:19,440
+And now it's up to one in three assets under professional management.
+
+102
+00:06:19,440 --> 00:06:22,640
+And so more and more, we're starting to see all sorts of investors
+
+103
+00:06:22,640 --> 00:06:26,480
+and increasingly governments looking at companies to understand
+
+104
+00:06:26,480 --> 00:06:28,560
+their climate related risks and opportunities.
+
+105
+00:06:28,600 --> 00:06:31,720
+What are the physical risks associated with climate change?
+
+106
+00:06:31,720 --> 00:06:34,720
+So when we think about those, we think about sea level rise,
+
+107
+00:06:34,720 --> 00:06:38,200
+increasing inclement of storms, hurricanes, etc.
+
+108
+00:06:38,200 --> 00:06:40,880
+And then also, what are those transition risks associated with climate change?
+
+109
+00:06:40,880 --> 00:06:42,960
+As we transition to a lower carbon economy,
+
+110
+00:06:42,960 --> 00:06:45,240
+which parts of our business are likely to go down?
+
+111
+00:06:45,240 --> 00:06:47,160
+Which parts of our business are likely to co-op?
+
+112
+00:06:47,160 --> 00:06:49,920
+How can we go ahead and position ourselves to be more resilient
+
+113
+00:06:49,920 --> 00:06:51,680
+and also kind of seize those opportunities?
+
+114
+00:06:51,680 --> 00:06:55,120
+Along with that, what are you as an organization doing
+
+115
+00:06:55,120 --> 00:06:56,640
+is becoming increasingly important?
+
+116
+00:06:56,680 --> 00:06:59,160
+Certain companies, their own greenhouse gas emissions
+
+117
+00:06:59,160 --> 00:07:00,880
+might not be the most important piece.
+
+118
+00:07:00,880 --> 00:07:03,480
+It's still important to kind of measure your greenhouse gas emissions
+
+119
+00:07:03,480 --> 00:07:05,840
+and then chart a path towards decarbonization,
+
+120
+00:07:05,840 --> 00:07:09,760
+ideally tied to science-based targets or the Paris Accords
+
+121
+00:07:09,760 --> 00:07:10,880
+or something like that.
+
+122
+00:07:10,880 --> 00:07:13,080
+How are you going to be resilient in the future
+
+123
+00:07:13,080 --> 00:07:17,320
+and how can you go ahead and communicate that to your shareholders?
+
+124
+00:07:17,320 --> 00:07:21,520
+Fanko, in your role as economics and business developer at NetTube,
+
+125
+00:07:21,520 --> 00:07:24,920
+how do you feel that aspect coming in in terms of an operator
+
+126
+00:07:25,000 --> 00:07:26,760
+and looking at hard decisions?
+
+127
+00:07:26,760 --> 00:07:29,320
+You mentioned, I think, CCS earlier.
+
+128
+00:07:29,320 --> 00:07:31,880
+So I'm really excited to be part of that.
+
+129
+00:07:31,880 --> 00:07:33,600
+I think if I look at the activities
+
+130
+00:07:33,600 --> 00:07:37,320
+that we currently undertake with Neptune in my current role,
+
+131
+00:07:37,320 --> 00:07:38,760
+and that's mainly, in my case,
+
+132
+00:07:38,760 --> 00:07:40,920
+focusing on CO2 storage and hydrogen,
+
+133
+00:07:40,920 --> 00:07:43,800
+it's very much about thinking about new business models.
+
+134
+00:07:43,800 --> 00:07:44,840
+And we're learning a lot.
+
+135
+00:07:44,840 --> 00:07:47,760
+We also see that with other parties that we talk with,
+
+136
+00:07:47,760 --> 00:07:51,360
+everyone tried to basically find the right balance there
+
+137
+00:07:51,360 --> 00:07:54,160
+and come up with cost-effective solutions, basically,
+
+138
+00:07:54,200 --> 00:07:56,000
+and try to make it work.
+
+139
+00:07:56,000 --> 00:07:58,840
+What types of projects and technologies
+
+140
+00:07:58,840 --> 00:08:01,240
+are being financed in order to reach net zero?
+
+141
+00:08:01,240 --> 00:08:03,040
+And I wonder if you've got any examples
+
+142
+00:08:03,040 --> 00:08:05,840
+of how financing has sped up the deployment
+
+143
+00:08:05,840 --> 00:08:08,760
+or development of low-carbon technologies.
+
+144
+00:08:08,760 --> 00:08:11,600
+We're starting to see really significant cash flow
+
+145
+00:08:11,600 --> 00:08:14,600
+into some of those low-carbon technologies
+
+146
+00:08:14,600 --> 00:08:17,480
+that are already what we can kind of call economically viable.
+
+147
+00:08:17,480 --> 00:08:20,640
+A lot of the automakers now are fully in on electric vehicle.
+
+148
+00:08:20,640 --> 00:08:23,240
+A lot of utilities are fully in on renewable energy.
+
+149
+00:08:23,280 --> 00:08:24,600
+We're seeing investors kind of flock
+
+150
+00:08:24,600 --> 00:08:26,560
+to those kinds of technology.
+
+151
+00:08:26,560 --> 00:08:28,160
+And then there's kind of what I would call
+
+152
+00:08:28,160 --> 00:08:30,600
+the not very sexy stuff, but still important stuff.
+
+153
+00:08:30,600 --> 00:08:32,120
+Think of like energy efficiency.
+
+154
+00:08:32,120 --> 00:08:34,240
+This is gonna be a huge piece to helping us achieve
+
+155
+00:08:34,240 --> 00:08:36,640
+that hopefully 1.5-degree C world
+
+156
+00:08:36,640 --> 00:08:38,120
+because they're already economically viable.
+
+157
+00:08:38,120 --> 00:08:39,840
+These make good sense for business.
+
+158
+00:08:39,840 --> 00:08:41,520
+There's a big market there.
+
+159
+00:08:41,520 --> 00:08:43,040
+Placing an internal price on carbon
+
+160
+00:08:43,040 --> 00:08:45,160
+or existing carbon pricing schemes
+
+161
+00:08:45,160 --> 00:08:47,080
+is gonna help them drive what I would say
+
+162
+00:08:47,080 --> 00:08:48,000
+is the right behavior,
+
+163
+00:08:48,000 --> 00:08:50,240
+or kind of that preference for low-carbon technologies.
+
+164
+00:08:50,240 --> 00:08:52,800
+Some other favorites that are continuing to be pretty hot
+
+165
+00:08:52,800 --> 00:08:53,680
+are green bonds.
+
+166
+00:08:53,680 --> 00:08:55,840
+I think two of my clients came to me to talk about,
+
+167
+00:08:55,840 --> 00:08:57,160
+we're gonna wanna do a green bond.
+
+168
+00:08:57,160 --> 00:08:58,360
+Here's what we wanna put in it.
+
+169
+00:08:58,360 --> 00:09:00,600
+This is basically where you are going to go ahead
+
+170
+00:09:00,600 --> 00:09:03,400
+and raise capital and spend it on something
+
+171
+00:09:03,400 --> 00:09:05,000
+within a criteria that you define,
+
+172
+00:09:05,000 --> 00:09:06,080
+but something kind of related
+
+173
+00:09:06,080 --> 00:09:07,920
+to maybe energy efficiency products
+
+174
+00:09:07,920 --> 00:09:10,000
+or wind farms or something like that.
+
+175
+00:09:10,000 --> 00:09:12,960
+And then PPPAs, so virtual power purchase agreements.
+
+176
+00:09:12,960 --> 00:09:15,440
+So this is the way that EY, for example,
+
+177
+00:09:15,440 --> 00:09:17,920
+we were able to kind of source 100% renewable energy.
+
+178
+00:09:17,920 --> 00:09:19,920
+We built a couple of huge wind farms in Texas.
+
+179
+00:09:19,920 --> 00:09:22,040
+And that's nice because it allows corporations
+
+180
+00:09:22,040 --> 00:09:26,080
+to be able to say, we provide additionality.
+
+181
+00:09:26,080 --> 00:09:27,240
+Here's these two wind farms
+
+182
+00:09:27,240 --> 00:09:29,440
+that wouldn't exist necessarily without us.
+
+183
+00:09:29,440 --> 00:09:31,800
+And then also kind of take credit
+
+184
+00:09:31,800 --> 00:09:33,800
+for all that good renewable energy.
+
+185
+00:09:33,800 --> 00:09:35,200
+But yeah, it is kind of,
+
+186
+00:09:35,200 --> 00:09:37,640
+how do we get some technologies
+
+187
+00:09:37,640 --> 00:09:39,920
+to that point of almost Moore's law?
+
+188
+00:09:39,920 --> 00:09:42,040
+How are we able to every year improve
+
+189
+00:09:42,040 --> 00:09:43,200
+so that they go from,
+
+190
+00:09:43,200 --> 00:09:44,320
+this kind of makes sense to,
+
+191
+00:09:44,320 --> 00:09:46,000
+no, this is a slam dunk.
+
+192
+00:09:46,000 --> 00:09:48,640
+Falco, if I can bring you back into the conversation,
+
+193
+00:09:48,640 --> 00:09:51,640
+I know Neptune are involved with CCS
+
+194
+00:09:51,960 --> 00:09:54,560
+and hydrogen and the rather cleverly named
+
+195
+00:09:54,560 --> 00:09:56,480
+Poseidon project.
+
+196
+00:09:56,480 --> 00:09:58,280
+I think I've just about got that right.
+
+197
+00:09:58,280 --> 00:10:00,960
+How are Neptune approaching this in terms of risk?
+
+198
+00:10:00,960 --> 00:10:03,160
+Obviously some of these early stage projects
+
+199
+00:10:03,160 --> 00:10:04,720
+are not profitable yet.
+
+200
+00:10:04,720 --> 00:10:07,000
+So what's the overall approach from the company
+
+201
+00:10:07,000 --> 00:10:11,240
+in terms of bringing some of these projects forward?
+
+202
+00:10:11,240 --> 00:10:12,400
+I think that Poseidon project
+
+203
+00:10:12,400 --> 00:10:13,960
+is really sort of a pilot project
+
+204
+00:10:13,960 --> 00:10:15,080
+in the field of hydrogen.
+
+205
+00:10:15,080 --> 00:10:17,440
+So what we see as a future business
+
+206
+00:10:17,440 --> 00:10:19,640
+is hydrogen potentially on a bigger scale
+
+207
+00:10:19,680 --> 00:10:23,080
+and connecting it potentially to offshore wind farms.
+
+208
+00:10:23,080 --> 00:10:25,600
+And with Poseidon as a pilot project,
+
+209
+00:10:25,600 --> 00:10:28,080
+I think there's raised quite some attention
+
+210
+00:10:28,080 --> 00:10:30,640
+in the last couple of months, even worldwide.
+
+211
+00:10:30,640 --> 00:10:32,360
+So it's really a unique project
+
+212
+00:10:32,360 --> 00:10:33,840
+that we're trying to employ here.
+
+213
+00:10:33,840 --> 00:10:36,400
+I think what makes it a good environment basically
+
+214
+00:10:36,400 --> 00:10:38,400
+for this project is a platform
+
+215
+00:10:38,400 --> 00:10:40,080
+on which we are running this project.
+
+216
+00:10:40,080 --> 00:10:42,680
+So that's a Q13A platform in the Netherlands
+
+217
+00:10:42,680 --> 00:10:44,320
+and that's quite close to shore.
+
+218
+00:10:44,320 --> 00:10:46,480
+It's already electrified via power cable.
+
+219
+00:10:46,480 --> 00:10:48,200
+And what we try to do is basically
+
+220
+00:10:48,240 --> 00:10:50,160
+to capture the learnings of this pilot
+
+221
+00:10:50,160 --> 00:10:53,280
+to further understand how electrolysis can work offshore
+
+222
+00:10:53,280 --> 00:10:54,880
+and how we can use those learnings
+
+223
+00:10:54,880 --> 00:10:57,000
+for follow-up projects further offshore.
+
+224
+00:10:57,000 --> 00:10:58,440
+So what you see in the Netherlands
+
+225
+00:10:58,440 --> 00:11:01,840
+is that they're making plans for wind farms
+
+226
+00:11:01,840 --> 00:11:02,680
+further offshore.
+
+227
+00:11:02,680 --> 00:11:05,800
+And we think that there are sort of limited space
+
+228
+00:11:05,800 --> 00:11:06,640
+in the area.
+
+229
+00:11:06,640 --> 00:11:08,760
+And as wind farms are being developed
+
+230
+00:11:08,760 --> 00:11:09,960
+further and further offshore,
+
+231
+00:11:09,960 --> 00:11:12,880
+there becomes a certain threshold distance
+
+232
+00:11:12,880 --> 00:11:14,440
+where it could be more interesting
+
+233
+00:11:14,440 --> 00:11:17,560
+to actually transform the electricity into hydrogen
+
+234
+00:11:17,560 --> 00:11:19,440
+and transport molecules to shore.
+
+235
+00:11:19,440 --> 00:11:20,840
+So coming back to Poseidon,
+
+236
+00:11:20,840 --> 00:11:23,640
+so this is really now an important pilot project for us.
+
+237
+00:11:23,640 --> 00:11:25,840
+So we are teaming up with different parties
+
+238
+00:11:25,840 --> 00:11:28,640
+and this project will be primarily equity finance
+
+239
+00:11:28,640 --> 00:11:29,880
+by the consortium partners.
+
+240
+00:11:29,880 --> 00:11:31,840
+So that's basically how we try to mature this.
+
+241
+00:11:31,840 --> 00:11:32,800
+And hopefully in the future,
+
+242
+00:11:32,800 --> 00:11:35,360
+we can establish larger scale hydrogen projects
+
+243
+00:11:35,360 --> 00:11:37,160
+by using existing infrastructure
+
+244
+00:11:37,160 --> 00:11:38,520
+that we have on the North Sea.
+
+245
+00:11:38,520 --> 00:11:40,280
+And then we hope to attract also
+
+246
+00:11:40,280 --> 00:11:41,440
+different forms of funding.
+
+247
+00:11:41,440 --> 00:11:42,960
+We're trying to capture the learnings here
+
+248
+00:11:42,960 --> 00:11:46,560
+and try to understand also the business model
+
+249
+00:11:46,560 --> 00:11:47,600
+for the future.
+
+250
+00:11:47,600 --> 00:11:49,960
+Investors looking of course at the risk return profile
+
+251
+00:11:49,960 --> 00:11:52,120
+but also at the cashflow profile basically.
+
+252
+00:11:52,120 --> 00:11:54,160
+And I think hydrogen could be an attractive
+
+253
+00:11:54,160 --> 00:11:55,480
+investment opportunity.
+
+254
+00:11:55,480 --> 00:11:56,720
+There's a big debate isn't there
+
+255
+00:11:56,720 --> 00:11:58,760
+within the European Union and the UK
+
+256
+00:11:58,760 --> 00:12:01,440
+around the use of hydrogen and future of hydrogen.
+
+257
+00:12:01,440 --> 00:12:03,760
+How is that playing out over in the States
+
+258
+00:12:03,760 --> 00:12:06,400
+and are you seeing similar levels of debate around that
+
+259
+00:12:06,400 --> 00:12:08,400
+or as I think you touched on earlier,
+
+260
+00:12:08,400 --> 00:12:10,040
+a little bit further behind?
+
+261
+00:12:10,040 --> 00:12:12,840
+Yeah, so I think we're very interested in hydrogen.
+
+262
+00:12:12,840 --> 00:12:15,040
+I think it'll take a little bit of time
+
+263
+00:12:15,040 --> 00:12:18,640
+for us to figure out exactly where those applications are.
+
+264
+00:12:18,640 --> 00:12:21,200
+Some other technologies are a little bit further along.
+
+265
+00:12:21,200 --> 00:12:24,080
+Like when we think about electrification of transportation,
+
+266
+00:12:24,080 --> 00:12:25,400
+to what extent is that gonna be
+
+267
+00:12:25,400 --> 00:12:27,280
+through just kind of batteries
+
+268
+00:12:27,280 --> 00:12:29,920
+and that kind of thing versus a hydrogen model.
+
+269
+00:12:29,920 --> 00:12:31,440
+I think that kind of remains to be seen.
+
+270
+00:12:31,440 --> 00:12:32,640
+But then when we talk,
+
+271
+00:12:32,640 --> 00:12:34,800
+some of those like harder to abate sectors,
+
+272
+00:12:34,800 --> 00:12:37,480
+you think about air travel, shipping.
+
+273
+00:12:37,480 --> 00:12:40,720
+I do think that we're gonna see hydrogen play a role.
+
+274
+00:12:40,720 --> 00:12:42,360
+There is still ongoing debate.
+
+275
+00:12:42,360 --> 00:12:44,200
+That's just one point of view.
+
+276
+00:12:44,240 --> 00:12:45,800
+One for both of you, I think.
+
+277
+00:12:45,800 --> 00:12:47,960
+We've seen Falco, the sort of great explanation
+
+278
+00:12:47,960 --> 00:12:50,360
+you gave around CCS and its role in hydrogen
+
+279
+00:12:50,360 --> 00:12:52,840
+and the projects the NetTuner working on.
+
+280
+00:12:52,840 --> 00:12:55,600
+How do you sense that public and private sectors
+
+281
+00:12:55,600 --> 00:12:56,880
+are working together?
+
+282
+00:12:56,880 --> 00:12:58,200
+Something like CCS,
+
+283
+00:12:58,200 --> 00:13:00,240
+where it's gonna need a bit of government input,
+
+284
+00:13:00,240 --> 00:13:03,360
+maybe support funding models through to,
+
+285
+00:13:03,360 --> 00:13:05,440
+and you mentioned sort of how we decarbonize
+
+286
+00:13:05,440 --> 00:13:07,520
+the aviation sector, et cetera.
+
+287
+00:13:07,520 --> 00:13:10,160
+How do you sense the private and public sectors
+
+288
+00:13:10,160 --> 00:13:11,800
+are working together here?
+
+289
+00:13:11,800 --> 00:13:14,480
+Do you think that we've got suitable regulatory
+
+290
+00:13:14,480 --> 00:13:16,800
+and policy frameworks in place
+
+291
+00:13:16,800 --> 00:13:18,920
+or is there more to come?
+
+292
+00:13:18,920 --> 00:13:21,760
+And obviously, this is gonna be a major conversation
+
+293
+00:13:21,760 --> 00:13:24,560
+in the run-up to COP26 later this year
+
+294
+00:13:24,560 --> 00:13:26,080
+and the finance summit
+
+295
+00:13:26,080 --> 00:13:28,120
+that will be happening just before that.
+
+296
+00:13:28,120 --> 00:13:30,320
+I think government really play a crucial role in this
+
+297
+00:13:30,320 --> 00:13:32,200
+by means of allocating resources,
+
+298
+00:13:32,200 --> 00:13:35,440
+but also indeed the establishment of a regulatory
+
+299
+00:13:35,440 --> 00:13:37,320
+and economic sound environment
+
+300
+00:13:37,320 --> 00:13:40,240
+and especially a stable environment on the long term
+
+301
+00:13:40,240 --> 00:13:42,240
+to facilitate investments,
+
+302
+00:13:42,240 --> 00:13:44,480
+attract private investors in the future.
+
+303
+00:13:44,480 --> 00:13:47,000
+But in the end, I think the private sector is key here
+
+304
+00:13:47,000 --> 00:13:50,280
+to find the fastest and most cost-effective solution
+
+305
+00:13:50,280 --> 00:13:52,320
+for some of the issues that we face.
+
+306
+00:13:52,320 --> 00:13:53,960
+I think if you look at carbon capture storage,
+
+307
+00:13:53,960 --> 00:13:54,840
+for example,
+
+308
+00:13:54,840 --> 00:13:57,600
+I think we already had the EU ETS system
+
+309
+00:13:57,600 --> 00:13:59,240
+implemented a couple of years ago,
+
+310
+00:13:59,240 --> 00:14:01,280
+and you now also see sovereign states
+
+311
+00:14:01,280 --> 00:14:03,640
+increasingly implementing carbon taxation
+
+312
+00:14:03,640 --> 00:14:04,720
+on the national level.
+
+313
+00:14:04,720 --> 00:14:07,000
+You saw that in Norway, the Netherlands follow,
+
+314
+00:14:07,000 --> 00:14:09,200
+and also in the UK, they have a similar scheme.
+
+315
+00:14:09,240 --> 00:14:11,360
+We had really got things moving in the sense
+
+316
+00:14:11,360 --> 00:14:14,640
+that industries start to recognize this issue
+
+317
+00:14:14,640 --> 00:14:17,680
+and they're really facing increasing cost of emissions
+
+318
+00:14:17,680 --> 00:14:19,400
+and they want to contribute
+
+319
+00:14:19,400 --> 00:14:21,800
+basically to a sustainable business environment.
+
+320
+00:14:21,800 --> 00:14:23,680
+Governments should be really thinking about
+
+321
+00:14:23,680 --> 00:14:27,320
+how transformation to market forces will go.
+
+322
+00:14:27,320 --> 00:14:29,520
+Well, you saw that, for example, with offshore wind
+
+323
+00:14:29,520 --> 00:14:32,360
+that really got matured in the past.
+
+324
+00:14:32,360 --> 00:14:35,160
+Governments introduced a contract for different structures
+
+325
+00:14:35,160 --> 00:14:37,440
+and at some point it has to be taken over by the market
+
+326
+00:14:37,440 --> 00:14:38,760
+and then you can think about
+
+327
+00:14:38,920 --> 00:14:41,400
+the power purchase agreements that Anand just described.
+
+328
+00:14:41,400 --> 00:14:43,280
+And I think that that's a critical balance
+
+329
+00:14:43,280 --> 00:14:45,360
+that governments need to find
+
+330
+00:14:45,360 --> 00:14:47,680
+and also bridge to the private sector.
+
+331
+00:14:47,680 --> 00:14:49,400
+I'd like to build on that a little bit
+
+332
+00:14:49,400 --> 00:14:50,720
+with you, Anne, perhaps,
+
+333
+00:14:50,720 --> 00:14:53,120
+and the sort of the stick and carrot approach.
+
+334
+00:14:53,120 --> 00:14:56,000
+Some government policies, contracts for difference,
+
+335
+00:14:56,000 --> 00:14:59,120
+access to capital PPAs, project auctions, et cetera,
+
+336
+00:14:59,120 --> 00:15:00,960
+which are the carrots to get people involved.
+
+337
+00:15:00,960 --> 00:15:02,000
+From your point of view,
+
+338
+00:15:02,000 --> 00:15:04,000
+Falco mentioned in Europe and in the UK,
+
+339
+00:15:04,000 --> 00:15:05,760
+we've got the emissions trading scheme
+
+340
+00:15:05,760 --> 00:15:06,800
+and carbon pricing.
+
+341
+00:15:06,800 --> 00:15:09,880
+What's your sort of overall sense on where we are?
+
+342
+00:15:09,880 --> 00:15:11,680
+Are we on track?
+
+343
+00:15:11,680 --> 00:15:14,640
+Yeah, no, absolutely not.
+
+344
+00:15:14,640 --> 00:15:16,080
+So sometimes I work with my clients
+
+345
+00:15:16,080 --> 00:15:17,280
+on basically thinking through
+
+346
+00:15:17,280 --> 00:15:18,480
+the different climate scenarios
+
+347
+00:15:18,480 --> 00:15:20,120
+and how resilient is their business gonna be
+
+348
+00:15:20,120 --> 00:15:20,960
+in each of those.
+
+349
+00:15:20,960 --> 00:15:22,000
+They're like, well, we don't need to pick
+
+350
+00:15:22,000 --> 00:15:23,400
+the business as usual scenario
+
+351
+00:15:23,400 --> 00:15:26,080
+because aren't we on that path to the Paris Accords?
+
+352
+00:15:26,080 --> 00:15:28,400
+And I'm like, I know, despite what you might hear
+
+353
+00:15:28,400 --> 00:15:30,360
+in the media and all the net zero targets,
+
+354
+00:15:30,360 --> 00:15:32,480
+we are on that business as usual approach.
+
+355
+00:15:32,480 --> 00:15:34,960
+One of my favorite tools I use to kind of show
+
+356
+00:15:34,960 --> 00:15:37,440
+what it's gonna take from a policy perspective
+
+357
+00:15:37,440 --> 00:15:39,680
+to help deliver on that two degree C
+
+358
+00:15:39,680 --> 00:15:41,360
+or 1.5 degree C world
+
+359
+00:15:41,360 --> 00:15:43,280
+is this tool called En-ROADS from MIT
+
+360
+00:15:43,280 --> 00:15:44,160
+and Climate Interactive.
+
+361
+00:15:44,160 --> 00:15:46,280
+So if people have their laptops up in front of them,
+
+362
+00:15:46,280 --> 00:15:48,360
+feel free to go there and play around.
+
+363
+00:15:48,360 --> 00:15:50,600
+Basically, in order to get where we need to be
+
+364
+00:15:50,600 --> 00:15:52,440
+from a low carbon transition perspective,
+
+365
+00:15:52,440 --> 00:15:53,760
+we're gonna have to throw the book at it.
+
+366
+00:15:53,760 --> 00:15:54,640
+There's going to have to be
+
+367
+00:15:54,640 --> 00:15:56,640
+pretty significant carbon pricing.
+
+368
+00:15:56,640 --> 00:16:00,120
+I know the IMF has a position of 75 US dollars
+
+369
+00:16:00,120 --> 00:16:01,680
+per ton by 2030.
+
+370
+00:16:01,680 --> 00:16:03,720
+That's gonna be hard to achieve.
+
+371
+00:16:03,760 --> 00:16:06,320
+If you take a look at some of the IEA scenarios
+
+372
+00:16:06,320 --> 00:16:08,920
+on what that sustainable development scenario looks like
+
+373
+00:16:08,920 --> 00:16:10,760
+in developing economies and developed economies,
+
+374
+00:16:10,760 --> 00:16:14,280
+both of them are significantly higher than we are today.
+
+375
+00:16:14,280 --> 00:16:16,720
+I think what's nice about the price on carbon too
+
+376
+00:16:16,720 --> 00:16:17,960
+is that most of the schemes
+
+377
+00:16:17,960 --> 00:16:19,440
+are what we call revenue neutral.
+
+378
+00:16:19,440 --> 00:16:20,520
+From a government perspective,
+
+379
+00:16:20,520 --> 00:16:21,960
+that means we're not just taking this
+
+380
+00:16:21,960 --> 00:16:23,520
+and using the money for something else.
+
+381
+00:16:23,520 --> 00:16:25,320
+This is something that we're gonna give back
+
+382
+00:16:25,320 --> 00:16:26,600
+through a dividend scheme
+
+383
+00:16:26,600 --> 00:16:28,760
+because when someone admits carbon,
+
+384
+00:16:28,760 --> 00:16:29,840
+it affects someone else.
+
+385
+00:16:29,840 --> 00:16:32,120
+Governments right now are doing a lot of cleanup
+
+386
+00:16:32,120 --> 00:16:34,200
+because of natural disasters, et cetera,
+
+387
+00:16:34,200 --> 00:16:35,800
+caused by industry.
+
+388
+00:16:35,800 --> 00:16:37,040
+We have to throw the book at it, right?
+
+389
+00:16:37,040 --> 00:16:39,160
+So what are we doing around incentives
+
+390
+00:16:39,160 --> 00:16:40,640
+to energy efficiency?
+
+391
+00:16:40,640 --> 00:16:42,760
+How are we helping to activate the economy
+
+392
+00:16:42,760 --> 00:16:44,040
+from an electrification perspective?
+
+393
+00:16:44,040 --> 00:16:45,160
+What are we doing from incentives
+
+394
+00:16:45,160 --> 00:16:47,160
+to help make it a little bit easier?
+
+395
+00:16:47,160 --> 00:16:48,880
+Government's not gonna be able to do it alone
+
+396
+00:16:48,880 --> 00:16:50,440
+and the private sector,
+
+397
+00:16:50,440 --> 00:16:51,840
+it's a little bit too much to ask.
+
+398
+00:16:51,840 --> 00:16:53,120
+They are running businesses.
+
+399
+00:16:53,120 --> 00:16:55,600
+So how can we all work together on this?
+
+400
+00:16:55,600 --> 00:16:57,440
+So it's a real partnership approach
+
+401
+00:16:57,440 --> 00:16:59,160
+is needed effectively there.
+
+402
+00:16:59,200 --> 00:17:02,440
+Do you think government frameworks and policy
+
+403
+00:17:02,440 --> 00:17:06,160
+is sufficient to create something that is investable
+
+404
+00:17:06,160 --> 00:17:07,720
+or is it something that needs to be done
+
+405
+00:17:07,720 --> 00:17:11,640
+at an individual household or business level?
+
+406
+00:17:11,640 --> 00:17:13,480
+I think that really depends on the technology.
+
+407
+00:17:13,480 --> 00:17:14,720
+I think, for example,
+
+408
+00:17:14,720 --> 00:17:16,600
+we mentioned earlier onshore wind.
+
+409
+00:17:16,600 --> 00:17:18,360
+That's a good example where we really saw
+
+410
+00:17:18,360 --> 00:17:20,240
+stringent technology and the market
+
+411
+00:17:20,240 --> 00:17:23,040
+supported by effective government support.
+
+412
+00:17:23,040 --> 00:17:24,280
+I think at the same time,
+
+413
+00:17:24,280 --> 00:17:26,080
+you see with some new technologies.
+
+414
+00:17:26,080 --> 00:17:27,680
+If you look, for example, at hydrogen,
+
+415
+00:17:27,680 --> 00:17:29,880
+I think at the moment that's still quite difficult
+
+416
+00:17:29,880 --> 00:17:32,240
+for private investors to really invest
+
+417
+00:17:32,240 --> 00:17:34,080
+large sums of capital.
+
+418
+00:17:34,080 --> 00:17:35,480
+And I think there are two reasons for that.
+
+419
+00:17:35,480 --> 00:17:37,880
+One is that basically the regulatory framework
+
+420
+00:17:37,880 --> 00:17:39,120
+is not yet clear.
+
+421
+00:17:39,120 --> 00:17:41,160
+And I'm talking then about green hydrogen
+
+422
+00:17:41,160 --> 00:17:43,640
+and blue hydrogen in combination with CCS.
+
+423
+00:17:43,640 --> 00:17:44,480
+On the other side,
+
+424
+00:17:44,480 --> 00:17:46,120
+the market is not established well enough.
+
+425
+00:17:46,120 --> 00:17:48,640
+Of course, if you want to build through your supply side,
+
+426
+00:17:48,640 --> 00:17:50,160
+there needs to be a certain demand.
+
+427
+00:17:50,160 --> 00:17:51,240
+There are huge ambitions.
+
+428
+00:17:51,240 --> 00:17:53,440
+Key point here is that we should be careful
+
+429
+00:17:53,440 --> 00:17:56,520
+that policy building is not basically lagging behind
+
+430
+00:17:56,560 --> 00:17:58,840
+with the developments that we see within the sector.
+
+431
+00:17:58,840 --> 00:18:00,440
+And over to you on that one.
+
+432
+00:18:00,440 --> 00:18:03,160
+So your thoughts on energy efficiency,
+
+433
+00:18:03,160 --> 00:18:05,480
+but then also I'm going to promote you
+
+434
+00:18:05,480 --> 00:18:06,680
+into the government
+
+435
+00:18:06,680 --> 00:18:08,840
+and you're looking at building back better
+
+436
+00:18:08,840 --> 00:18:10,160
+coming out of the pandemic.
+
+437
+00:18:10,160 --> 00:18:12,280
+What would you be concentrating on?
+
+438
+00:18:12,280 --> 00:18:15,520
+How would you get a sort of a similarly rapid response
+
+439
+00:18:15,520 --> 00:18:18,080
+to the climate crisis as to COVID-19?
+
+440
+00:18:18,080 --> 00:18:19,680
+Thank you so much for the promotion.
+
+441
+00:18:19,680 --> 00:18:22,160
+Definitely very deserved.
+
+442
+00:18:22,160 --> 00:18:25,040
+If you can see me, I'm waving my arms quite wide.
+
+443
+00:18:25,040 --> 00:18:27,880
+We need to think about the problem in all of its breadth.
+
+444
+00:18:27,880 --> 00:18:29,440
+And so you mentioned energy efficiency.
+
+445
+00:18:29,440 --> 00:18:31,880
+That is going to be one piece that needs to be tackled.
+
+446
+00:18:31,880 --> 00:18:33,480
+We also need all of the pieces
+
+447
+00:18:33,480 --> 00:18:34,840
+that Falco is talking about.
+
+448
+00:18:34,840 --> 00:18:37,600
+We need the existing economically viable pieces.
+
+449
+00:18:37,600 --> 00:18:40,720
+And then how can governments help to grease the skids
+
+450
+00:18:40,720 --> 00:18:43,520
+for some of those maybe more challenging technologies.
+
+451
+00:18:43,520 --> 00:18:46,000
+And then when it comes to building back better,
+
+452
+00:18:46,000 --> 00:18:47,640
+I think it's trying to invest where we can
+
+453
+00:18:47,640 --> 00:18:48,480
+out of all those options
+
+454
+00:18:48,480 --> 00:18:52,240
+at the intersection of jobs and social justice.
+
+455
+00:18:52,240 --> 00:18:53,520
+If I'm getting that last bit,
+
+456
+00:18:53,560 --> 00:18:56,400
+it's making sure that where we're using government funding,
+
+457
+00:18:56,400 --> 00:18:59,040
+it's being directed at those who need it most
+
+458
+00:18:59,040 --> 00:19:01,240
+as opposed to those who are able to pay,
+
+459
+00:19:01,240 --> 00:19:04,240
+but that you're also creating the stable frameworks
+
+460
+00:19:04,240 --> 00:19:07,400
+and policies that will ease in private finance
+
+461
+00:19:07,400 --> 00:19:09,960
+to combine with government dollars
+
+462
+00:19:09,960 --> 00:19:14,120
+to create more opportunities and deliver more faster.
+
+463
+00:19:14,120 --> 00:19:16,240
+Yeah, no, I think those are valid points.
+
+464
+00:19:16,240 --> 00:19:17,800
+I think with COVID-19,
+
+465
+00:19:17,800 --> 00:19:20,800
+what you saw is really impacted global energy investments
+
+466
+00:19:20,800 --> 00:19:23,520
+so that really went down substantially last year
+
+467
+00:19:23,520 --> 00:19:26,600
+and particularly also for the oil and gas investments
+
+468
+00:19:26,600 --> 00:19:27,840
+which fell sharply.
+
+469
+00:19:27,840 --> 00:19:28,880
+At the same time,
+
+470
+00:19:28,880 --> 00:19:31,520
+you saw that clean energy investments went up a bit
+
+471
+00:19:31,520 --> 00:19:33,880
+but still remains far behind what we need
+
+472
+00:19:33,880 --> 00:19:35,800
+in order to basically reach our target.
+
+473
+00:19:35,800 --> 00:19:36,680
+As part of that,
+
+474
+00:19:36,680 --> 00:19:39,360
+you see that also the spending on energy networks
+
+475
+00:19:39,360 --> 00:19:41,320
+and infrastructure lags behind.
+
+476
+00:19:41,320 --> 00:19:43,280
+I think that's actually a crucial point
+
+477
+00:19:43,280 --> 00:19:45,000
+because I think infrastructure and grids
+
+478
+00:19:45,000 --> 00:19:48,280
+really form the backbone of scalable energy systems.
+
+479
+00:19:48,280 --> 00:19:49,120
+And as such,
+
+480
+00:19:49,120 --> 00:19:51,400
+it's key to ramp up investment levels there
+
+481
+00:19:51,400 --> 00:19:53,360
+to secure these future power systems
+
+482
+00:19:53,360 --> 00:19:55,400
+and getting back to capital efficiency.
+
+483
+00:19:55,400 --> 00:19:58,160
+I think it's also very much about creative solutions.
+
+484
+00:19:58,160 --> 00:20:01,040
+One key point in relation to this infrastructure piece
+
+485
+00:20:01,040 --> 00:20:02,960
+is that we should really make smart use
+
+486
+00:20:02,960 --> 00:20:05,280
+of the existing infrastructure that's already there.
+
+487
+00:20:05,280 --> 00:20:08,720
+And I think that can really boost capital efficiency.
+
+488
+00:20:08,720 --> 00:20:09,960
+I think that's the important part.
+
+489
+00:20:09,960 --> 00:20:11,920
+It's easy to get carried away by the idea
+
+490
+00:20:11,920 --> 00:20:13,760
+that it's all about new infrastructure.
+
+491
+00:20:13,760 --> 00:20:15,520
+Using our current infrastructure
+
+492
+00:20:15,520 --> 00:20:18,160
+in the smartest possible way is really key
+
+493
+00:20:18,160 --> 00:20:19,480
+in making sure that investment
+
+494
+00:20:19,480 --> 00:20:22,200
+can flow into existing infrastructure.
+
+495
+00:20:22,200 --> 00:20:24,360
+As we're sort of moving to the end now,
+
+496
+00:20:24,360 --> 00:20:28,080
+do you think the costs of the energy transition
+
+497
+00:20:28,080 --> 00:20:29,400
+are being shared fairly
+
+498
+00:20:29,400 --> 00:20:32,840
+or actually can they be shared fairly?
+
+499
+00:20:32,840 --> 00:20:36,080
+The part that really keeps me up at night is jobs.
+
+500
+00:20:36,080 --> 00:20:37,600
+So on a personal note,
+
+501
+00:20:37,600 --> 00:20:39,400
+my husband is a union pipe fitter,
+
+502
+00:20:39,400 --> 00:20:41,640
+whether it's a nuclear energy plant,
+
+503
+00:20:41,640 --> 00:20:44,000
+facility making food products and oil refinery,
+
+504
+00:20:44,000 --> 00:20:44,840
+they're the ones that are kind of
+
+505
+00:20:44,840 --> 00:20:46,680
+taking the engineering design plans
+
+506
+00:20:46,680 --> 00:20:49,000
+and cutting pipes and welding and that kind of thing.
+
+507
+00:20:49,000 --> 00:20:51,800
+And he and his cohorts of union brothers and sisters
+
+508
+00:20:51,800 --> 00:20:53,160
+are not the only ones
+
+509
+00:20:53,160 --> 00:20:55,800
+that are currently delivering on that infrastructure
+
+510
+00:20:55,800 --> 00:20:57,600
+every day to make sure that we've got
+
+511
+00:20:57,600 --> 00:21:00,400
+internal combustion engines and brown power.
+
+512
+00:21:00,400 --> 00:21:01,560
+We need to make sure that
+
+513
+00:21:01,560 --> 00:21:03,280
+when we talk about this energy transition,
+
+514
+00:21:03,280 --> 00:21:04,920
+a huge piece is this jobs piece.
+
+515
+00:21:04,920 --> 00:21:06,720
+And I run into it with my automotive clients,
+
+516
+00:21:06,720 --> 00:21:08,360
+I run into it with my energy clients.
+
+517
+00:21:08,360 --> 00:21:10,000
+Part of it from a corporate perspective
+
+518
+00:21:10,000 --> 00:21:12,480
+is how are you attracting the right talent?
+
+519
+00:21:12,480 --> 00:21:13,880
+But also how do you go ahead
+
+520
+00:21:13,880 --> 00:21:14,720
+and find the employees
+
+521
+00:21:14,720 --> 00:21:16,200
+that wanna make that transition too?
+
+522
+00:21:16,200 --> 00:21:18,840
+And how are you providing them with the training?
+
+523
+00:21:18,840 --> 00:21:20,800
+And obviously there's that government element to you.
+
+524
+00:21:20,800 --> 00:21:22,840
+How do we support that retraining?
+
+525
+00:21:22,840 --> 00:21:25,360
+And to some extent, it has to involve high pay.
+
+526
+00:21:25,360 --> 00:21:27,800
+If you think of like a coal miner, for example,
+
+527
+00:21:27,800 --> 00:21:29,320
+they've got a really nice paycheck
+
+528
+00:21:29,320 --> 00:21:30,920
+in part because they're compensated
+
+529
+00:21:30,920 --> 00:21:32,200
+for very dangerous work.
+
+530
+00:21:32,200 --> 00:21:34,560
+They don't necessarily wanna take a 50% pay cut.
+
+531
+00:21:34,560 --> 00:21:35,760
+They might sit it out for a while,
+
+532
+00:21:35,760 --> 00:21:37,200
+wait for that job to come back.
+
+533
+00:21:37,200 --> 00:21:39,920
+So when we think about this energy transition,
+
+534
+00:21:39,920 --> 00:21:42,720
+we're gonna have to really double down on jobs.
+
+535
+00:21:42,720 --> 00:21:44,160
+There's other aspects too, right?
+
+536
+00:21:44,200 --> 00:21:45,360
+Small island nations,
+
+537
+00:21:45,360 --> 00:21:48,640
+there's folks in kind of that lower socioeconomic perspective
+
+538
+00:21:48,640 --> 00:21:50,680
+that are hit by the physical impacts of climate change
+
+539
+00:21:50,680 --> 00:21:52,640
+and how are we kind of supporting them through there.
+
+540
+00:21:52,640 --> 00:21:55,480
+Lots of discuss in this area, a huge issue,
+
+541
+00:21:55,480 --> 00:21:57,400
+really that intersection of kind of environmental
+
+542
+00:21:57,400 --> 00:21:58,640
+and social.
+
+543
+00:21:58,640 --> 00:22:00,880
+So one quick question to both of you
+
+544
+00:22:00,880 --> 00:22:02,760
+as young professionals in the sector,
+
+545
+00:22:02,760 --> 00:22:05,600
+what would you say the skills and qualities
+
+546
+00:22:05,600 --> 00:22:07,600
+that people looking to join the sector
+
+547
+00:22:07,600 --> 00:22:10,440
+would need to be able to work in this area
+
+548
+00:22:10,440 --> 00:22:13,520
+and how can organizations facilitate that?
+
+549
+00:22:13,520 --> 00:22:15,720
+So I think this energy transition is a whole new world
+
+550
+00:22:15,720 --> 00:22:17,680
+for many of us and I think young professionals
+
+551
+00:22:17,680 --> 00:22:21,440
+can really give us new energy basically to organizations.
+
+552
+00:22:21,440 --> 00:22:23,280
+I think it's not only about young professionals,
+
+553
+00:22:23,280 --> 00:22:26,040
+basically every professional can have a huge impact
+
+554
+00:22:26,040 --> 00:22:27,680
+with having the right mindset at least.
+
+555
+00:22:27,680 --> 00:22:30,120
+And I think being entrepreneurial is very important,
+
+556
+00:22:30,120 --> 00:22:31,920
+innovative, out of the box thinking,
+
+557
+00:22:31,920 --> 00:22:33,720
+that's what can bring us further.
+
+558
+00:22:33,720 --> 00:22:35,560
+And indeed we want to reach these targets
+
+559
+00:22:35,560 --> 00:22:37,880
+as efficient and as fast as possible.
+
+560
+00:22:37,880 --> 00:22:41,240
+It's very important that organizations embrace this change
+
+561
+00:22:41,240 --> 00:22:44,480
+and maybe also reshape a bit the way of working
+
+562
+00:22:44,480 --> 00:22:46,800
+or maybe focus a bit more on project-based work.
+
+563
+00:22:46,800 --> 00:22:49,160
+Also really focus on sharing knowledge
+
+564
+00:22:49,160 --> 00:22:51,760
+and working together across different departments
+
+565
+00:22:51,760 --> 00:22:53,360
+within organization.
+
+566
+00:22:53,360 --> 00:22:55,240
+On the other hand, I think opportunities
+
+567
+00:22:55,240 --> 00:22:57,440
+are sometimes plenty and it's important
+
+568
+00:22:57,440 --> 00:23:00,200
+that organizations also really keep the focus
+
+569
+00:23:00,200 --> 00:23:02,480
+and see what really best fits basically
+
+570
+00:23:02,480 --> 00:23:04,560
+within the strategy of companies.
+
+571
+00:23:04,560 --> 00:23:06,760
+It's either really embracing change
+
+572
+00:23:06,760 --> 00:23:08,920
+and looking at the opportunities out of the box.
+
+573
+00:23:08,920 --> 00:23:13,240
+On the other hand, focus and the strategy in mind basically.
+
+574
+00:23:13,240 --> 00:23:14,440
+Great answer.
+
+575
+00:23:14,440 --> 00:23:16,040
+Anne, over to you.
+
+576
+00:23:16,040 --> 00:23:17,640
+I'm gonna cover this kind of from three different ways.
+
+577
+00:23:17,640 --> 00:23:20,240
+The first is, yes, you can kind of get a job
+
+578
+00:23:20,240 --> 00:23:21,960
+like Falco or like me,
+
+579
+00:23:21,960 --> 00:23:25,480
+where you're doing this 100% of your time every day.
+
+580
+00:23:25,480 --> 00:23:26,960
+So I work with asset managers
+
+581
+00:23:26,960 --> 00:23:28,680
+that are analyzing corporate reporting
+
+582
+00:23:28,680 --> 00:23:30,240
+from a climate risk perspective.
+
+583
+00:23:30,240 --> 00:23:31,680
+You can work in corporations
+
+584
+00:23:31,680 --> 00:23:33,880
+that are considering climate risks and opportunities,
+
+585
+00:23:33,880 --> 00:23:36,080
+working on decarbonization pathways.
+
+586
+00:23:36,080 --> 00:23:37,880
+You can do consulting like me.
+
+587
+00:23:37,880 --> 00:23:39,200
+You can also work in finance,
+
+588
+00:23:39,200 --> 00:23:40,840
+supporting that low carbon transition,
+
+589
+00:23:40,840 --> 00:23:42,920
+helping to make sure that financing
+
+590
+00:23:42,920 --> 00:23:44,840
+is going to the right kinds of projects.
+
+591
+00:23:44,840 --> 00:23:45,760
+So all those are kind of like
+
+592
+00:23:45,760 --> 00:23:47,680
+what I'd call like 100% jobs.
+
+593
+00:23:47,680 --> 00:23:50,040
+But then Falco, you already touched on it.
+
+594
+00:23:50,040 --> 00:23:51,040
+We need to switch from,
+
+595
+00:23:51,040 --> 00:23:52,280
+this is what other people do
+
+596
+00:23:52,280 --> 00:23:53,960
+to this is what everybody does.
+
+597
+00:23:53,960 --> 00:23:55,760
+I was talking with my colleague and he was a teacher.
+
+598
+00:23:55,760 --> 00:23:57,320
+He said, I tell my students,
+
+599
+00:23:57,320 --> 00:23:58,640
+take a look at the United Nations
+
+600
+00:23:58,640 --> 00:23:59,920
+Sustainable Development Goals.
+
+601
+00:23:59,920 --> 00:24:00,960
+There are 17 of them.
+
+602
+00:24:00,960 --> 00:24:02,720
+Figure out which ones you're passionate about.
+
+603
+00:24:02,720 --> 00:24:03,800
+Maybe it's climate change.
+
+604
+00:24:03,800 --> 00:24:05,160
+Maybe it's alleviating poverty.
+
+605
+00:24:05,160 --> 00:24:06,880
+Find a way to incorporate that
+
+606
+00:24:06,920 --> 00:24:08,640
+into your job in some way.
+
+607
+00:24:08,640 --> 00:24:11,960
+The third piece is you can use your voice.
+
+608
+00:24:11,960 --> 00:24:13,120
+Look at your investments.
+
+609
+00:24:13,120 --> 00:24:15,360
+How are you tying those to an ESG specific fund,
+
+610
+00:24:15,360 --> 00:24:16,640
+a low carbon fund?
+
+611
+00:24:16,640 --> 00:24:17,960
+Use your voice as an employee.
+
+612
+00:24:17,960 --> 00:24:20,080
+Go tell your bosses and your bosses' bosses
+
+613
+00:24:20,080 --> 00:24:22,800
+and your CEO that this matters to you.
+
+614
+00:24:22,800 --> 00:24:24,760
+I think that kind of with all three of those together,
+
+615
+00:24:24,760 --> 00:24:27,080
+hopefully we'll be a little bit on the right path.
+
+616
+00:24:27,080 --> 00:24:29,320
+Really nice point there in terms of using your voice.
+
+617
+00:24:29,320 --> 00:24:30,600
+I think that's really important.
+
+618
+00:24:30,600 --> 00:24:32,080
+And if I may, I'll just add one
+
+619
+00:24:32,080 --> 00:24:34,840
+and that's use your networks and grow your network
+
+620
+00:24:34,880 --> 00:24:36,920
+and use bodies like the Energy Institute
+
+621
+00:24:36,920 --> 00:24:39,960
+and local sections, et cetera, to do just that.
+
+622
+00:24:39,960 --> 00:24:41,880
+And I think that's a really key part actually.
+
+623
+00:24:41,880 --> 00:24:43,560
+The Energy Institute has a huge part to play
+
+624
+00:24:43,560 --> 00:24:46,600
+in terms of the skills and transition into other areas.
+
+625
+00:24:46,600 --> 00:24:47,920
+But I think it's something that
+
+626
+00:24:47,920 --> 00:24:49,800
+when we're looking at financing new projects,
+
+627
+00:24:49,800 --> 00:24:51,040
+we also need to be looking about
+
+628
+00:24:51,040 --> 00:24:53,440
+how we're bringing in new people into the sector
+
+629
+00:24:53,440 --> 00:24:55,200
+and we're supporting new careers
+
+630
+00:24:55,200 --> 00:24:56,720
+and helping people transition
+
+631
+00:24:56,720 --> 00:24:58,120
+and what the role is for government
+
+632
+00:24:58,120 --> 00:24:59,400
+and for the private sector.
+
+633
+00:24:59,400 --> 00:25:00,640
+Falco, if I can come to you
+
+634
+00:25:00,640 --> 00:25:02,600
+and the sort of question of the season, if you like,
+
+635
+00:25:02,600 --> 00:25:04,360
+when you look back on your career
+
+636
+00:25:04,360 --> 00:25:05,600
+and you mentioned at the start,
+
+637
+00:25:05,600 --> 00:25:08,000
+you're sort of coming up to 10 years into your careers.
+
+638
+00:25:08,000 --> 00:25:09,800
+What would you have liked to have seen happen
+
+639
+00:25:09,800 --> 00:25:11,040
+in the energy system?
+
+640
+00:25:11,040 --> 00:25:13,320
+And what would you like to be remembered for
+
+641
+00:25:13,320 --> 00:25:15,840
+in terms of your contribution to that?
+
+642
+00:25:15,840 --> 00:25:17,320
+Well, that's a question.
+
+643
+00:25:17,320 --> 00:25:19,360
+I think really this energy transition
+
+644
+00:25:19,360 --> 00:25:21,760
+is one of the bigger challenges of our generation.
+
+645
+00:25:21,760 --> 00:25:24,160
+I think in my role as a business developer,
+
+646
+00:25:24,160 --> 00:25:26,880
+I really like and enjoying contributing
+
+647
+00:25:26,880 --> 00:25:28,640
+to being a bridge between those parties
+
+648
+00:25:28,640 --> 00:25:30,600
+and bringing those market parties together.
+
+649
+00:25:30,600 --> 00:25:33,080
+I think some of the parties we're talking to now
+
+650
+00:25:33,080 --> 00:25:34,920
+were maybe not parties,
+
+651
+00:25:34,920 --> 00:25:36,400
+which were a natural match before,
+
+652
+00:25:36,400 --> 00:25:38,280
+basically with previous businesses.
+
+653
+00:25:38,280 --> 00:25:39,160
+And for me personally,
+
+654
+00:25:39,160 --> 00:25:42,080
+it's really about creation of new things together
+
+655
+00:25:42,080 --> 00:25:44,080
+and I'm really excited to be part of it.
+
+656
+00:25:44,080 --> 00:25:44,920
+Great stuff.
+
+657
+00:25:44,920 --> 00:25:47,360
+Okay, same question to you, Anne.
+
+658
+00:25:47,360 --> 00:25:49,880
+So based on science, based on the Paris Accords,
+
+659
+00:25:49,880 --> 00:25:51,600
+I want us to be well on that path
+
+660
+00:25:51,600 --> 00:25:53,280
+to 1.5 degrees C world.
+
+661
+00:25:53,280 --> 00:25:54,160
+Huge change.
+
+662
+00:25:54,160 --> 00:25:55,400
+I like the way that you said that, Falco.
+
+663
+00:25:55,400 --> 00:25:57,560
+This is kind of our generation's challenge.
+
+664
+00:25:57,560 --> 00:26:01,000
+From an energy perspective, electricity renewable,
+
+665
+00:26:01,040 --> 00:26:03,280
+electrification of our transportation system,
+
+666
+00:26:03,280 --> 00:26:04,600
+massive advancements on those kind of
+
+667
+00:26:04,600 --> 00:26:06,160
+harder to abate sectors.
+
+668
+00:26:06,160 --> 00:26:08,640
+And then when I think about what I want to do
+
+669
+00:26:08,640 --> 00:26:09,640
+as part of this,
+
+670
+00:26:09,640 --> 00:26:11,520
+some of the fun things I get to do,
+
+671
+00:26:11,520 --> 00:26:13,440
+when I work with clients, once they trust me,
+
+672
+00:26:13,440 --> 00:26:14,920
+I'm like, you should add that you support
+
+673
+00:26:14,920 --> 00:26:16,760
+a price on carbon to your positions, right?
+
+674
+00:26:16,760 --> 00:26:18,240
+So I get to kind of help them think,
+
+675
+00:26:18,240 --> 00:26:21,280
+here's what we should do around a net zero target.
+
+676
+00:26:21,280 --> 00:26:23,040
+So I love kind of being able to do that.
+
+677
+00:26:23,040 --> 00:26:25,240
+But when I think about the energy transition,
+
+678
+00:26:25,240 --> 00:26:27,520
+at this point, I feel like it's purely economics.
+
+679
+00:26:27,520 --> 00:26:28,880
+I know it's going to happen.
+
+680
+00:26:28,880 --> 00:26:30,720
+And so then the questions are,
+
+681
+00:26:30,720 --> 00:26:32,200
+how quickly is it going to happen?
+
+682
+00:26:32,200 --> 00:26:35,360
+Is it going to happen in time to really avoid
+
+683
+00:26:35,360 --> 00:26:37,800
+the irreversible impacts of climate change?
+
+684
+00:26:37,800 --> 00:26:39,840
+And then will it happen prior to major
+
+685
+00:26:39,840 --> 00:26:41,720
+geopolitical disruptions as well?
+
+686
+00:26:41,720 --> 00:26:43,760
+I want my legacy to be focused on helping
+
+687
+00:26:43,760 --> 00:26:45,760
+making this as quick as possible
+
+688
+00:26:45,760 --> 00:26:47,960
+and helping to make it just too.
+
+689
+00:26:47,960 --> 00:26:50,200
+So I want to help my clients navigate this
+
+690
+00:26:50,200 --> 00:26:52,000
+in a just manner for their workers,
+
+691
+00:26:52,000 --> 00:26:54,160
+for their customers, for their investors,
+
+692
+00:26:54,160 --> 00:26:56,320
+and make it as quick as possible.
+
+693
+00:26:56,320 --> 00:26:57,160
+I think that's great.
+
+694
+00:26:57,160 --> 00:26:58,720
+And I think listening to the two of you
+
+695
+00:26:58,720 --> 00:27:00,400
+talking about all the issues around
+
+696
+00:27:00,400 --> 00:27:02,480
+financing the low carbon transition,
+
+697
+00:27:02,480 --> 00:27:04,920
+I'm going to leave this podcast much more optimistic
+
+698
+00:27:04,920 --> 00:27:05,840
+than I was at the start.
+
+699
+00:27:05,840 --> 00:27:07,560
+So thank you very much, both of you.
+
+700
+00:27:07,560 --> 00:27:10,080
+I think it's been a really engaging conversation.
+
+701
+00:27:10,080 --> 00:27:11,520
+Thanks, Falco. Thanks, Ann.
+
+702
+00:27:13,640 --> 00:27:15,200
+A big thank you to today's guests,
+
+703
+00:27:15,200 --> 00:27:18,600
+Ann Munoretto, Falco Van Vissen, and Lawrence Slade.
+
+704
+00:27:18,600 --> 00:27:20,000
+To find out more about our guests,
+
+705
+00:27:20,000 --> 00:27:21,600
+or if you'd like to explore resources
+
+706
+00:27:21,600 --> 00:27:23,160
+on financing the transition,
+
+707
+00:27:23,160 --> 00:27:28,160
+visit our website, energy-inst.org slash podcast.
+
+708
+00:27:28,160 --> 00:27:29,160
+You can also find out more
+
+709
+00:27:29,160 --> 00:27:31,640
+about our Generation 2050 initiative.
+
+710
+00:27:31,640 --> 00:27:33,040
+As always, we'd love to hear from you.
+
+711
+00:27:33,040 --> 00:27:36,160
+Please get in touch by tweeting to at energy institute
+
+712
+00:27:36,160 --> 00:27:37,720
+and tune in next time when we'll discuss
+
+713
+00:27:37,720 --> 00:27:40,480
+the future of flight in a low carbon world.
+
+714
+00:27:40,480 --> 00:27:42,000
+Energy in Conversation is brought to you
+
+715
+00:27:42,000 --> 00:27:43,640
+by the Energy Institute.
+
+716
+00:27:43,640 --> 00:27:44,720
+This episode was produced
+
+717
+00:27:44,720 --> 00:27:47,080
+by Martin Begley and Daniel DeVesa.
+
+718
+00:27:47,080 --> 00:27:48,440
+Music is by Jack Keeney.
+
+719
+00:27:49,400 --> 00:27:50,880
+I'm your host, Dean Somerville.
+
+720
+00:27:50,880 --> 00:27:51,920
+Thanks for listening.
+
